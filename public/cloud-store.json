@@ -20414,8 +20414,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795901390855,
+  "updatedAt": 1795904347021,
   "members": [
+    {
+      "id": "bayi-1795904346098",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5076674049",
+      "city": "",
+      "password": "HR230624",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795901388959",
       "companyName": "Ebru",
