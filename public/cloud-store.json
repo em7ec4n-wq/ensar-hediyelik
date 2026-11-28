@@ -12991,12 +12991,12 @@
       "id": "yilbasi-9103-001",
       "sku": "9103-001",
       "slug": "yilbasi-sapka-yaldizli-9103-001",
-      "name": "Yılbaşı Şapka Yaldızlı",
-      "shortName": "Yılbaşı Şapka Yaldızlı",
+      "name": "Yılbaşı Şapka Yaldızlı paket 12 li",
+      "shortName": "Yılbaşı Şapka Yaldızlı paket 12 li",
       "categorySlug": "yilbasi",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 69.5,
+      "price": 840,
       "stock": null,
       "published": true,
       "image": "/ensar-yilbasi/gorseller/aksesuarlar/9103-001-01.webp",
@@ -20414,7 +20414,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795906145338,
+  "updatedAt": 1795906181771,
   "members": [
     {
       "id": "bayi-1795904793596",
