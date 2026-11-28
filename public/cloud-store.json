@@ -13520,12 +13520,12 @@
       "id": "yilbasi-1550-s",
       "sku": "1550 S",
       "slug": "karton-canta-23-18-1550-s",
-      "name": "Karton Çanta 23*18",
-      "shortName": "Karton Çanta 23*18",
+      "name": "Karton Çanta 23*18 paket 12 şi",
+      "shortName": "Karton Çanta 23*18 paket 12 şi",
       "categorySlug": "yilbasi",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 27.8,
+      "price": 360,
       "stock": null,
       "published": true,
       "image": "/ensar-yilbasi/gorseller/hediye-cantalari/1550-s-01.webp",
@@ -20414,7 +20414,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795906397180,
+  "updatedAt": 1795906408952,
   "members": [
     {
       "id": "bayi-1795904793596",
