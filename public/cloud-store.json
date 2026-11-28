@@ -20215,8 +20215,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795871935164,
+  "updatedAt": 1795873070130,
   "members": [
+    {
+      "id": "bayi-1795873068735",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05541217695",
+      "city": "",
+      "password": "",
+      "createdAt": "28.11.2026"
+    },
     {
       "id": "bayi-1795871933721",
       "companyName": "Masal bijuteri",
