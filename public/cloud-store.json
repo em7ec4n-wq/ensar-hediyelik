@@ -20414,8 +20414,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795897879708,
+  "updatedAt": 1795901390855,
   "members": [
+    {
+      "id": "bayi-1795901388959",
+      "companyName": "Ebru",
+      "contactName": "Sayın Cebe",
+      "phone": "5057844456",
+      "email": "",
+      "city": "Konya",
+      "password": "6116930",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795897876970",
       "companyName": "Toptan Bayi",
