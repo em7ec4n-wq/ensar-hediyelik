@@ -13026,12 +13026,12 @@
       "id": "yilbasi-9103-002",
       "sku": "9103-002",
       "slug": "yilbasi-sapka-isikli-9103-002",
-      "name": "Yılbaşı Şapka Işıklı",
-      "shortName": "Yılbaşı Şapka Işıklı",
+      "name": "Yılbaşı Şapka Işıklı paket 12 li",
+      "shortName": "Yılbaşı Şapka Işıklı paket 12 li",
       "categorySlug": "yilbasi",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 55,
+      "price": 660,
       "stock": null,
       "published": true,
       "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/9103-002-01.webp",
@@ -20414,7 +20414,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795906181771,
+  "updatedAt": 1795906204118,
   "members": [
     {
       "id": "bayi-1795904793596",
