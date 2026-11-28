@@ -440,6 +440,35 @@
   ],
   "products": [
     {
+      "id": "custom-1795884697411",
+      "sku": "ENS-0EBA",
+      "slug": "isikli-denge-balans-topu",
+      "name": "ışıklı denge balans topu",
+      "shortName": "ışıklı denge balans topu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 310,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884659406-nf456-IMG_4954.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884659406-nf456-IMG_4954.webp",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884660807-1n3og-IMG_4955.webp"
+      ],
+      "imageAlt": "ışıklı denge balans topu (ENS-0EBA)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795884619972",
       "sku": "ENS-0JRY",
       "slug": "denge-balansi",
@@ -20244,7 +20273,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795884621959,
+  "updatedAt": 1795884699020,
   "members": [
     {
       "id": "bayi-1795875607266",
