@@ -12746,12 +12746,12 @@
       "id": "yilbasi-yj25-227",
       "sku": "YJ25-227",
       "slug": "yilbasi-tac-yj25-227",
-      "name": "Yılbaşı Taç",
-      "shortName": "Yılbaşı Taç",
+      "name": "Yılbaşı Taç paket 12 adet",
+      "shortName": "Yılbaşı Taç paket 12 adet",
       "categorySlug": "yilbasi",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 99,
+      "price": 1120,
       "stock": null,
       "published": true,
       "image": "/ensar-yilbasi/gorseller/aksesuarlar/yj25-227-01.webp",
@@ -20414,7 +20414,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795904795646,
+  "updatedAt": 1795906113135,
   "members": [
     {
       "id": "bayi-1795904793596",
