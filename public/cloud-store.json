@@ -13345,12 +13345,12 @@
       "id": "yilbasi-7390-m",
       "sku": "7390 M",
       "slug": "karton-canta-32-26-7390-m",
-      "name": "Karton Çanta 32*26",
-      "shortName": "Karton Çanta 32*26",
+      "name": "Karton Çanta 32*26 paket 12 li",
+      "shortName": "Karton Çanta 32*26 paket 12 li",
       "categorySlug": "yilbasi",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 39,
+      "price": 480,
       "stock": null,
       "published": true,
       "image": "/ensar-yilbasi/gorseller/hediye-cantalari/7390-m-01.webp",
@@ -20414,7 +20414,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795906318954,
+  "updatedAt": 1795906335125,
   "members": [
     {
       "id": "bayi-1795904793596",
