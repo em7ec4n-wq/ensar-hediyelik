@@ -13485,12 +13485,12 @@
       "id": "yilbasi-1544-l",
       "sku": "1544 L",
       "slug": "karton-canta-40-30-1544-l",
-      "name": "Karton Çanta 40*30",
-      "shortName": "Karton Çanta 40*30",
+      "name": "Karton Çanta 40*30 paket 12 li",
+      "shortName": "Karton Çanta 40*30 paket 12 li",
       "categorySlug": "yilbasi",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 49.5,
+      "price": 600,
       "stock": null,
       "published": true,
       "image": "/ensar-yilbasi/gorseller/hediye-cantalari/1544-l-01.webp",
@@ -20414,7 +20414,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795906386164,
+  "updatedAt": 1795906397180,
   "members": [
     {
       "id": "bayi-1795904793596",
