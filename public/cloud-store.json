@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795884976019",
+      "sku": "ENS-OAMI",
+      "slug": "aynali-denge-balans-topu-orta",
+      "name": "aynalı denge balans topu orta",
+      "shortName": "aynalı denge balans topu orta",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884934947-f6jim-IMG_4960.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884934947-f6jim-IMG_4960.webp"
+      ],
+      "imageAlt": "aynalı denge balans topu orta (ENS-OAMI)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795884908931",
       "sku": "ENS-8KQ5",
       "slug": "metalik-denge-balans-topu",
@@ -20358,7 +20386,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795884909988,
+  "updatedAt": 1795884978399,
   "members": [
     {
       "id": "bayi-1795875607266",
