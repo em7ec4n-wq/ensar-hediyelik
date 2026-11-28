@@ -440,6 +440,35 @@
   ],
   "products": [
     {
+      "id": "custom-1795884619972",
+      "sku": "ENS-0JRY",
+      "slug": "denge-balansi",
+      "name": "denge balansı",
+      "shortName": "denge balansı",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 525,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884604901-jas8m-IMG_4946.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884604901-jas8m-IMG_4946.webp",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884606183-svdzo-IMG_4947.webp"
+      ],
+      "imageAlt": "denge balansı (ENS-0JRY)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795801103021",
       "sku": "ENS-SXTL",
       "slug": "sevgili-lux-isikli-ahsap",
@@ -20215,7 +20244,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795875611351,
+  "updatedAt": 1795884621959,
   "members": [
     {
       "id": "bayi-1795875607266",
