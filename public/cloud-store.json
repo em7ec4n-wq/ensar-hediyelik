@@ -20215,8 +20215,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795873070130,
+  "updatedAt": 1795875611351,
   "members": [
+    {
+      "id": "bayi-1795875607266",
+      "companyName": "Sabır çeyiz dunyası",
+      "contactName": "Kamuran koktekin",
+      "phone": "05451359840",
+      "email": "",
+      "city": "Patnos",
+      "password": "123r",
+      "createdAt": "28.11.2026"
+    },
     {
       "id": "bayi-1795873068735",
       "companyName": "Toptan Bayi",
