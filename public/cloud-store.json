@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795884908931",
+      "sku": "ENS-8KQ5",
+      "slug": "metalik-denge-balans-topu",
+      "name": "metalik denge balans topu",
+      "shortName": "metalik denge balans topu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 455,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884894553-wgwhl-IMG_4959.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884894553-wgwhl-IMG_4959.webp"
+      ],
+      "imageAlt": "metalik denge balans topu (ENS-8KQ5)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795884838894",
       "sku": "ENS-6XU7",
       "slug": "denge-balans-topu-1",
@@ -20330,7 +20358,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795884840851,
+  "updatedAt": 1795884909988,
   "members": [
     {
       "id": "bayi-1795875607266",
