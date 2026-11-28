@@ -20215,8 +20215,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795867625711,
+  "updatedAt": 1795871935164,
   "members": [
+    {
+      "id": "bayi-1795871933721",
+      "companyName": "Masal bijuteri",
+      "contactName": "Büşra KENDİR",
+      "phone": "5376682584",
+      "email": "",
+      "city": "Konya",
+      "password": "110596Eb",
+      "createdAt": "28.11.2026"
+    },
     {
       "id": "bayi-1795867623972",
       "companyName": "Toptan Bayi",
