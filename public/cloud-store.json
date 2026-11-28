@@ -20414,8 +20414,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795886550174,
+  "updatedAt": 1795887135619,
   "members": [
+    {
+      "id": "bayi-1795887132214",
+      "companyName": "Yılbaşı Pazari",
+      "contactName": "Sena Tan Bekdik",
+      "phone": "5558963739",
+      "email": "",
+      "city": "Eskişehir",
+      "password": "bekdik12.",
+      "createdAt": "28.11.2026"
+    },
     {
       "id": "bayi-1795886548472",
       "companyName": "Toptan Bayi",
