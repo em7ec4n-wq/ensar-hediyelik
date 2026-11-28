@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795884838894",
+      "sku": "ENS-6XU7",
+      "slug": "denge-balans-topu-1",
+      "name": "denge balans topu 1",
+      "shortName": "denge balans topu 1",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 355,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884812016-69dkd-IMG_4958.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884812016-69dkd-IMG_4958.webp"
+      ],
+      "imageAlt": "denge balans topu 1 (ENS-6XU7)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795884785201",
       "sku": "ENS-99IH",
       "slug": "isikli-denge-balans-topu-orta",
@@ -20302,7 +20330,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795884787019,
+  "updatedAt": 1795884840851,
   "members": [
     {
       "id": "bayi-1795875607266",
