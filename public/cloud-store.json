@@ -450,7 +450,7 @@
         "denge-toplari-ve-balanslar"
       ],
       "description": "",
-      "price": 0,
+      "price": 225,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945382449-2ceod-IMG_4991.webp",
@@ -21087,7 +21087,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945396074,
+  "updatedAt": 1795945402958,
   "members": [
     {
       "id": "bayi-1795937964827",
