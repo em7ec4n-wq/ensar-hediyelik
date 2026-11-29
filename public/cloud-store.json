@@ -8071,7 +8071,7 @@
       "categorySlug": "isikli-hediyeler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 0,
+      "price": 250,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615368222-woufz-d110b659-4ba9-4a8a-89d8-16bfc0c21f1f.jpeg",
@@ -21199,7 +21199,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795946011270,
+  "updatedAt": 1795946455102,
   "members": [
     {
       "id": "bayi-1795937964827",
