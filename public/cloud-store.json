@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795944929810",
+      "sku": "ENS-YVDR",
+      "slug": "donme-dolap-gold-balans",
+      "name": "dönme dolap gold balans",
+      "shortName": "dönme dolap gold balans",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944899738-ejstm-IMG_4979.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944899738-ejstm-IMG_4979.webp"
+      ],
+      "imageAlt": "dönme dolap gold balans (ENS-YVDR)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795944878606",
       "sku": "ENS-MSS7",
       "slug": "metalik-denge-balansi-pilli-3",
@@ -20834,7 +20862,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795944880063,
+  "updatedAt": 1795944931397,
   "members": [
     {
       "id": "bayi-1795937964827",
