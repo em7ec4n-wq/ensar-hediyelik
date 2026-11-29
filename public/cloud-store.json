@@ -20414,8 +20414,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795908467773,
+  "updatedAt": 1795933764783,
   "members": [
+    {
+      "id": "bayi-1795933762745",
+      "companyName": "Azra züccaciye",
+      "contactName": "Pelin tornacı",
+      "phone": "5076240769",
+      "email": "",
+      "city": "Hatay",
+      "password": "2238232",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795908465923",
       "companyName": "BY CONCEPT",
