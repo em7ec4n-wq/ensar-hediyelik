@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795943658820",
+      "sku": "ENS-GMM9",
+      "slug": "orta-denge-balans-topu",
+      "name": "orta denge balans topu",
+      "shortName": "orta denge balans topu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 155,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943632570-908fj-IMG_4965.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943632570-908fj-IMG_4965.webp"
+      ],
+      "imageAlt": "orta denge balans topu (ENS-GMM9)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795943625228",
       "sku": "ENS-UTGS",
       "slug": "buyuk-denge-basans-topu",
@@ -20442,7 +20470,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795943626869,
+  "updatedAt": 1795943660329,
   "members": [
     {
       "id": "bayi-1795937964827",
