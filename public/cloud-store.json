@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795945300870",
+      "sku": "ENS-XOT1",
+      "slug": "denge-balansi-pilli-11",
+      "name": "denge balansı pilli 11",
+      "shortName": "denge balansı pilli 11",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945282467-olk09-IMG_4988.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945282467-olk09-IMG_4988.webp"
+      ],
+      "imageAlt": "denge balansı pilli 11 (ENS-XOT1)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795945274822",
       "sku": "ENS-OFV2",
       "slug": "denge-balansi-pilli-10",
@@ -21003,7 +21031,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945275672,
+  "updatedAt": 1795945301763,
   "members": [
     {
       "id": "bayi-1795937964827",
