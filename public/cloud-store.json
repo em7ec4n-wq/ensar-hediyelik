@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795945519029",
+      "sku": "ENS-815N",
+      "slug": "denge-balansi-top-byk",
+      "name": "denge balansı top byk",
+      "shortName": "denge balansı top byk",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 265,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945458663-pvusa-IMG_4992.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945458663-pvusa-IMG_4992.webp"
+      ],
+      "imageAlt": "denge balansı top byk (ENS-815N)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795945395298",
       "sku": "ENS-S1YH",
       "slug": "gold-denge-balansi-2",
@@ -21087,7 +21115,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945402958,
+  "updatedAt": 1795945520510,
   "members": [
     {
       "id": "bayi-1795937964827",
