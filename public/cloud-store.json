@@ -471,8 +471,8 @@
       "id": "custom-1795943625228",
       "sku": "ENS-UTGS",
       "slug": "buyuk-denge-basans-topu",
-      "name": "büyük denge başans topu",
-      "shortName": "büyük denge başans topu",
+      "name": "büyük denge balans topu",
+      "shortName": "büyük denge balans topu",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
         "denge-toplari-ve-balanslar"
@@ -20470,7 +20470,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795943660329,
+  "updatedAt": 1795943670751,
   "members": [
     {
       "id": "bayi-1795937964827",
