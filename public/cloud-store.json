@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795944999121",
+      "sku": "ENS-HDSA",
+      "slug": "denge-balansi-pilli-8",
+      "name": "denge balansı pilli 8",
+      "shortName": "denge balansı pilli 8",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 185,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944978785-38jv0-IMG_4981.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944978785-38jv0-IMG_4981.webp"
+      ],
+      "imageAlt": "denge balansı pilli 8 (ENS-HDSA)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795944966143",
       "sku": "ENS-PJ0Q",
       "slug": "metalik-denge-balansi-pilli-7",
@@ -20890,7 +20918,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795944967737,
+  "updatedAt": 1795945000754,
   "members": [
     {
       "id": "bayi-1795937964827",
