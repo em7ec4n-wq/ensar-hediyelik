@@ -8616,7 +8616,9 @@
       "name": "çelik kupa 11",
       "shortName": "çelik kupa 11",
       "categorySlug": "ilginc-kupalar",
-      "extraCategorySlugs": [],
+      "extraCategorySlugs": [
+        "hediyelik-urunler"
+      ],
       "description": "",
       "price": 0,
       "stock": 99,
@@ -21201,7 +21203,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795946569081,
+  "updatedAt": 1795946582197,
   "members": [
     {
       "id": "bayi-1795937964827",
