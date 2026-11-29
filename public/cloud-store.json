@@ -21086,8 +21086,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795987727558,
+  "updatedAt": 1795987811506,
   "members": [
+    {
+      "id": "bayi-1795987808198",
+      "companyName": "Orion",
+      "contactName": "Hasan Sevindir",
+      "phone": "5350215678",
+      "email": "",
+      "city": "Kayseri talas",
+      "password": "hastug1607",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1795986323768",
       "companyName": "Özdemir kırtasiye",
