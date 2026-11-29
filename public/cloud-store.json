@@ -21203,8 +21203,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795955427754,
+  "updatedAt": 1795955760899,
   "members": [
+    {
+      "id": "bayi-1795955759109",
+      "companyName": "Gülenyüz kitabevi",
+      "contactName": "Bilal canayakın",
+      "phone": "05438056656",
+      "email": "",
+      "city": "Kastamonu / merkez",
+      "password": "148586",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795955425445",
       "companyName": "Koza avm",
