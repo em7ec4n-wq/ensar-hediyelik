@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795945274822",
+      "sku": "ENS-OFV2",
+      "slug": "denge-balansi-pilli-10",
+      "name": "denge balansı pilli 10",
+      "shortName": "denge balansı pilli 10",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945256958-9fdhm-IMG_4987.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945256958-9fdhm-IMG_4987.webp"
+      ],
+      "imageAlt": "denge balansı pilli 10 (ENS-OFV2)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795945250595",
       "sku": "ENS-N896",
       "slug": "yunuslu-denge-balansi-2",
@@ -20975,7 +21003,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945252096,
+  "updatedAt": 1795945275672,
   "members": [
     {
       "id": "bayi-1795937964827",
