@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795943891997",
+      "sku": "ENS-HSMK",
+      "slug": "denge-balansi-pilli-renkli-2",
+      "name": "denge balansı pilli renkli 2",
+      "shortName": "denge balansı pilli renkli 2",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 240,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943872473-yp4jp-IMG_4971.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943872473-yp4jp-IMG_4971.webp"
+      ],
+      "imageAlt": "denge balansı pilli renkli 2 (ENS-HSMK)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795943865931",
       "sku": "ENS-2BY7",
       "slug": "denge-balansi-pilli-renkli-1",
@@ -20610,7 +20638,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795943867433,
+  "updatedAt": 1795943892784,
   "members": [
     {
       "id": "bayi-1795937964827",
