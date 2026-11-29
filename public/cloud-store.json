@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795944510757",
+      "sku": "ENS-0UH5",
+      "slug": "denge-balansi-5",
+      "name": "denge balansı 5",
+      "shortName": "denge balansı 5",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 235,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944477370-dq0cy-IMG_4974.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944477370-dq0cy-IMG_4974.webp"
+      ],
+      "imageAlt": "denge balansı 5 (ENS-0UH5)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795944454804",
       "sku": "ENS-2H36",
       "slug": "denge-balansi-pilli-4",
@@ -20694,7 +20722,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795944456317,
+  "updatedAt": 1795944512332,
   "members": [
     {
       "id": "bayi-1795937964827",
