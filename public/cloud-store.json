@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795944846342",
+      "sku": "ENS-IFJ5",
+      "slug": "metalik-denge-balansi-pilli-2",
+      "name": "metalik denge balansı pilli 2",
+      "shortName": "metalik denge balansı pilli 2",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944825980-cgii3-IMG_4977.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944825980-cgii3-IMG_4977.webp"
+      ],
+      "imageAlt": "metalik denge balansı pilli 2 (ENS-IFJ5)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795944817963",
       "sku": "ENS-XHCU",
       "slug": "metalik-denge-balansi-pilli",
@@ -20778,7 +20806,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795944819691,
+  "updatedAt": 1795944847164,
   "members": [
     {
       "id": "bayi-1795937964827",
