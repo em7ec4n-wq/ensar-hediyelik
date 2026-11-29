@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795945652915",
+      "sku": "ENS-ZU10",
+      "slug": "denge-balans-topu-new",
+      "name": "denge balans topu new",
+      "shortName": "denge balans topu new",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 355,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945616901-0l87q-IMG_4996.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945616901-0l87q-IMG_4996.webp"
+      ],
+      "imageAlt": "denge balans topu new (ENS-ZU10)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795945593874",
       "sku": "ENS-YAU0",
       "slug": "metal-denge-balansi",
@@ -21171,7 +21199,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945595405,
+  "updatedAt": 1795945654534,
   "members": [
     {
       "id": "bayi-1795937964827",
