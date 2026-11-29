@@ -21203,8 +21203,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795955762877,
+  "updatedAt": 1795966055500,
   "members": [
+    {
+      "id": "bayi-1795966053356",
+      "companyName": "Bilge seramik ve hediyelik",
+      "contactName": "Ergün Hakimoğlu",
+      "phone": "05305633979",
+      "email": "",
+      "city": "Kütahya merkez",
+      "password": "2765_2765e",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795955759329",
       "companyName": "KAYRA züccaciye",
