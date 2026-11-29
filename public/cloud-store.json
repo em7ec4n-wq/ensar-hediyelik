@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795943824560",
+      "sku": "ENS-XFIF",
+      "slug": "denge-balansi-pilli-1",
+      "name": "denge balansı pilli 1",
+      "shortName": "denge balansı pilli 1",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 220,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943801508-svahe-IMG_4969.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943801508-svahe-IMG_4969.webp"
+      ],
+      "imageAlt": "denge balansı pilli 1 (ENS-XFIF)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795943795819",
       "sku": "ENS-A7JT",
       "slug": "denge-balansi-pilli",
@@ -20554,7 +20582,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795943796469,
+  "updatedAt": 1795943825348,
   "members": [
     {
       "id": "bayi-1795937964827",
