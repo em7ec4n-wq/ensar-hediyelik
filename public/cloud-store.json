@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795944758684",
+      "sku": "ENS-N9IF",
+      "slug": "denge-bakansi-6",
+      "name": "denge bakansı 6",
+      "shortName": "denge bakansı 6",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944530639-24nu5-IMG_4975.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944530639-24nu5-IMG_4975.webp"
+      ],
+      "imageAlt": "denge bakansı 6 (ENS-N9IF)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795944510757",
       "sku": "ENS-0UH5",
       "slug": "denge-balansi-5",
@@ -20722,7 +20750,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795944512332,
+  "updatedAt": 1795944760584,
   "members": [
     {
       "id": "bayi-1795937964827",
