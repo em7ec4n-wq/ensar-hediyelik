@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795945374911",
+      "sku": "ENS-UPOU",
+      "slug": "gold-denge-balansi-1",
+      "name": "gold denge balansı 1",
+      "shortName": "gold denge balansı 1",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945346562-99fvc-IMG_4990.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945346562-99fvc-IMG_4990.webp"
+      ],
+      "imageAlt": "gold denge balansı 1 (ENS-UPOU)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795945300870",
       "sku": "ENS-XOT1",
       "slug": "denge-balansi-pilli-11",
@@ -21031,7 +21059,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945301763,
+  "updatedAt": 1795945376365,
   "members": [
     {
       "id": "bayi-1795937964827",
