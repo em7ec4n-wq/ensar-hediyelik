@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795945547767",
+      "sku": "ENS-N37K",
+      "slug": "denge-balansii-toplu",
+      "name": "denge balansıı toplu",
+      "shortName": "denge balansıı toplu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 85,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945532117-2av3o-IMG_4993.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945532117-2av3o-IMG_4993.webp"
+      ],
+      "imageAlt": "denge balansıı toplu (ENS-N37K)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795945519029",
       "sku": "ENS-815N",
       "slug": "denge-balansi-top-byk",
@@ -21115,7 +21143,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945520510,
+  "updatedAt": 1795945548588,
   "members": [
     {
       "id": "bayi-1795937964827",
