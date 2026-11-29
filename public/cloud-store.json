@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795943795819",
+      "sku": "ENS-A7JT",
+      "slug": "denge-balansi-pilli",
+      "name": "Denge balansı pilli",
+      "shortName": "Denge balansı pilli",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 220,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943774430-e6aru-IMG_4968.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943774430-e6aru-IMG_4968.webp"
+      ],
+      "imageAlt": "Denge balansı pilli (ENS-A7JT)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795943739783",
       "sku": "ENS-EFLU",
       "slug": "denge-balansi-kuck",
@@ -20526,7 +20554,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795943740472,
+  "updatedAt": 1795943796469,
   "members": [
     {
       "id": "bayi-1795937964827",
