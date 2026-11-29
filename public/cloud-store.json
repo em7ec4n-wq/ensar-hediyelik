@@ -440,6 +440,35 @@
   ],
   "products": [
     {
+      "id": "custom-1795945198450",
+      "sku": "ENS-N9JV",
+      "slug": "denge-balansi-pilli-9",
+      "name": "Denge balansı pilli 9",
+      "shortName": "Denge balansı pilli 9",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945176079-07io8-IMG_4973.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945176079-07io8-IMG_4973.webp",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945177136-elsv2-IMG_4983.webp"
+      ],
+      "imageAlt": "Denge balansı pilli 9 (ENS-N9JV)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795944999121",
       "sku": "ENS-HDSA",
       "slug": "denge-balansi-pilli-8",
@@ -20918,7 +20947,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945000754,
+  "updatedAt": 1795945200211,
   "members": [
     {
       "id": "bayi-1795937964827",
