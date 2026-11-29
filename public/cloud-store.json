@@ -21203,8 +21203,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795969365015,
+  "updatedAt": 1795969952984,
   "members": [
+    {
+      "id": "bayi-1795969952163",
+      "companyName": "Bilecik çiçekçisi",
+      "contactName": "Mustafa Akkaş",
+      "phone": "5497111191",
+      "email": "",
+      "city": "Bilecik merkez",
+      "password": "123456789mu",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795969363874",
       "companyName": "Toptan Bayi",
