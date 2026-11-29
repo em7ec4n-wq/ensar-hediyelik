@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795943707009",
+      "sku": "ENS-3RWA",
+      "slug": "kucuk-denge-balans-topu",
+      "name": "küçük denge balans topu",
+      "shortName": "küçük denge balans topu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 85,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943675646-hpujm-IMG_4966.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943675646-hpujm-IMG_4966.webp"
+      ],
+      "imageAlt": "küçük denge balans topu (ENS-3RWA)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795943658820",
       "sku": "ENS-GMM9",
       "slug": "orta-denge-balans-topu",
@@ -20470,7 +20498,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795943670751,
+  "updatedAt": 1795943708708,
   "members": [
     {
       "id": "bayi-1795937964827",
