@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795945250595",
+      "sku": "ENS-N896",
+      "slug": "yunuslu-denge-balansi-2",
+      "name": "yunuslu denge balansı 2",
+      "shortName": "yunuslu denge balansı 2",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 220,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945223954-ygeku-IMG_4986.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945223954-ygeku-IMG_4986.webp"
+      ],
+      "imageAlt": "yunuslu denge balansı 2 (ENS-N896)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795945198450",
       "sku": "ENS-N9JV",
       "slug": "denge-balansi-pilli-9",
@@ -20947,7 +20975,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795945200211,
+  "updatedAt": 1795945252096,
   "members": [
     {
       "id": "bayi-1795937964827",
