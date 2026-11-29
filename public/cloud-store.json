@@ -20414,8 +20414,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795935305321,
+  "updatedAt": 1795937968839,
   "members": [
+    {
+      "id": "bayi-1795937964827",
+      "companyName": "BEYAZ KIRTASİYE",
+      "contactName": "YAVUZ SELİM ÇELİK",
+      "phone": "05354666075",
+      "email": "",
+      "city": "Gaziantep",
+      "password": "Beyaz.321123",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795935302876",
       "companyName": "Toptan Bayi",
