@@ -21203,8 +21203,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795946582197,
+  "updatedAt": 1795955427754,
   "members": [
+    {
+      "id": "bayi-1795955425445",
+      "companyName": "Koza avm",
+      "contactName": "Cemal Eyüboğlu",
+      "phone": "5327210961",
+      "email": "",
+      "city": "Bursa/Nilüfer",
+      "password": "187261",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795937964827",
       "companyName": "BEYAZ KIRTASİYE",
