@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795943739783",
+      "sku": "ENS-EFLU",
+      "slug": "denge-balansi-kuck",
+      "name": "denge balansı küçk",
+      "shortName": "denge balansı küçk",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 85,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943722689-ibtf8-IMG_4967.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943722689-ibtf8-IMG_4967.webp"
+      ],
+      "imageAlt": "denge balansı küçk (ENS-EFLU)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795943707009",
       "sku": "ENS-3RWA",
       "slug": "kucuk-denge-balans-topu",
@@ -20498,7 +20526,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795943708708,
+  "updatedAt": 1795943740472,
   "members": [
     {
       "id": "bayi-1795937964827",
