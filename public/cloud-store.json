@@ -21203,8 +21203,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795972053429,
+  "updatedAt": 1795972154950,
   "members": [
+    {
+      "id": "bayi-1795972152162",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05058050376",
+      "city": "",
+      "password": "Ykalhan155",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795972050207",
       "companyName": "Ege home diyarbakir",
