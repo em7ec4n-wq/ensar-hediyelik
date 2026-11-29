@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795944817963",
+      "sku": "ENS-XHCU",
+      "slug": "metalik-denge-balansi-pilli",
+      "name": "metalik denge balansı pilli",
+      "shortName": "metalik denge balansı pilli",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944784355-590qy-IMG_4976.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944784355-590qy-IMG_4976.webp"
+      ],
+      "imageAlt": "metalik denge balansı pilli (ENS-XHCU)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795944758684",
       "sku": "ENS-N9IF",
       "slug": "denge-bakansi-6",
@@ -20750,7 +20778,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795944771228,
+  "updatedAt": 1795944819691,
   "members": [
     {
       "id": "bayi-1795937964827",
