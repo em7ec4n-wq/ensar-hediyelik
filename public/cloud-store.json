@@ -20414,8 +20414,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795933764783,
+  "updatedAt": 1795935305321,
   "members": [
+    {
+      "id": "bayi-1795935302876",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05462501983",
+      "city": "",
+      "password": "hs1983",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795933762745",
       "companyName": "Azra züccaciye",
