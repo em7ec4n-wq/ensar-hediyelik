@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1795944966143",
+      "sku": "ENS-PJ0Q",
+      "slug": "metalik-denge-balansi-pilli-7",
+      "name": "metalik denge balansı pilli 7",
+      "shortName": "metalik denge balansı pilli 7",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "denge-toplari-ve-balanslar"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944941641-8n747-IMG_4980.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944941641-8n747-IMG_4980.webp"
+      ],
+      "imageAlt": "metalik denge balansı pilli 7 (ENS-PJ0Q)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795944929810",
       "sku": "ENS-YVDR",
       "slug": "donme-dolap-gold-balans",
@@ -20862,7 +20890,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795944931397,
+  "updatedAt": 1795944967737,
   "members": [
     {
       "id": "bayi-1795937964827",
