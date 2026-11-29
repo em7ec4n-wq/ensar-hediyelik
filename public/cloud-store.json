@@ -21086,8 +21086,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1795978244610,
+  "updatedAt": 1795978480181,
   "members": [
+    {
+      "id": "bayi-1795978478542",
+      "companyName": "Miskokuludusler parti çiçek",
+      "contactName": "Elif Doğanay",
+      "phone": "5069843203",
+      "email": "",
+      "city": "Sincan",
+      "password": "elif1991",
+      "createdAt": "29.11.2026"
+    },
     {
       "id": "bayi-1795972784921",
       "companyName": "Toptan Bayi",
