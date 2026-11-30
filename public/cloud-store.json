@@ -21194,8 +21194,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796058051646,
+  "updatedAt": 1796059600444,
   "members": [
+    {
+      "id": "bayi-1796059596461",
+      "companyName": "Sakura Çiçekçilik",
+      "contactName": "Sinan Şen",
+      "phone": "5342854253",
+      "email": "",
+      "city": "Çerkezköy",
+      "password": "852369",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796058048428",
       "companyName": "Toptan Bayi",
