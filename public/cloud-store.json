@@ -21086,8 +21086,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796023873915,
+  "updatedAt": 1796024869534,
   "members": [
+    {
+      "id": "bayi-1796024866827",
+      "companyName": "Çözüm home hırdavat züccaciye",
+      "contactName": "Serpil sözeri",
+      "phone": "5445964966",
+      "email": "",
+      "city": "Merkezefendi",
+      "password": "162020",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796023359529",
       "companyName": "Toptan Bayi",
