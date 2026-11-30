@@ -21086,8 +21086,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796022776391,
+  "updatedAt": 1796022809652,
   "members": [
+    {
+      "id": "bayi-1796022808068",
+      "companyName": "Şuayip Cangür (Cangür organizasyon)",
+      "contactName": "Şuayip Cangür",
+      "phone": "05459611820",
+      "email": "",
+      "city": "İzmir",
+      "password": "can87gur",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796022447976",
       "companyName": "TARIK ÇAKIROĞLU",
