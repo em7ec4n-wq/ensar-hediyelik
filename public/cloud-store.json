@@ -21086,8 +21086,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796024933770,
+  "updatedAt": 1796026255309,
   "members": [
+    {
+      "id": "bayi-1796026248232",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05343852303",
+      "city": "",
+      "password": "Deniz.6565",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796024866827",
       "companyName": "Çözüm home hırdavat züccaciye",
