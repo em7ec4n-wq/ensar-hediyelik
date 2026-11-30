@@ -21196,8 +21196,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796074617561,
+  "updatedAt": 1796077979001,
   "members": [
+    {
+      "id": "bayi-1796077944764",
+      "companyName": "Boğaziçi destek",
+      "contactName": "Oznur",
+      "phone": "5419739000",
+      "email": "",
+      "city": "İst",
+      "password": "29032011",
+      "createdAt": "01.12.2026"
+    },
     {
       "id": "bayi-1796074612882",
       "companyName": "Detay kırtasiye",
