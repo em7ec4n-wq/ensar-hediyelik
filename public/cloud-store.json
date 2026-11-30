@@ -21086,8 +21086,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796016142537,
+  "updatedAt": 1796018496973,
   "members": [
+    {
+      "id": "bayi-1796018493013",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05325778588",
+      "city": "",
+      "password": "",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1795996036045",
       "companyName": "Minay Kırtasiyr",
