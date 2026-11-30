@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796047487923",
+      "sku": "ENS-Z4Q3",
+      "slug": "sevimli-panda-gece-lambasi-renk-degisir",
+      "name": "sevimli panda gece lambası renk değişir",
+      "shortName": "sevimli panda gece lambası renk değişir",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 300,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047455521-7pnti-IMG_9914.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047455521-7pnti-IMG_9914.jpeg"
+      ],
+      "imageAlt": "sevimli panda gece lambası renk değişir (ENS-Z4Q3)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1795945652915",
       "sku": "ENS-ZU10",
       "slug": "denge-balans-topu-new",
@@ -21086,7 +21114,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796043189570,
+  "updatedAt": 1796047491373,
   "members": [
     {
       "id": "bayi-1796043188639",
