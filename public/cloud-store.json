@@ -21194,8 +21194,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796051865068,
+  "updatedAt": 1796052756833,
   "members": [
+    {
+      "id": "bayi-1796052754914",
+      "companyName": "Florist garden Çiçekçilik",
+      "contactName": "Murat topal",
+      "phone": "05412598370",
+      "email": "",
+      "city": "Karaman",
+      "password": "Fatma.1907",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796048373408",
       "companyName": "AKGHOME&SOLİNGEN",
