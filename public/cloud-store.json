@@ -440,6 +440,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796047653370",
+      "sku": "ENS-1R0T",
+      "slug": "yb-anahtralik-paket-12-li",
+      "name": "yb anahtralık  paket 12 li",
+      "shortName": "yb anahtralık  paket 12 li",
+      "categorySlug": "anahtarliklar",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 324,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047631544-d5e02-IMG_9919.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047631544-d5e02-IMG_9919.jpeg"
+      ],
+      "imageAlt": "yb anahtralık  paket 12 li (ENS-1R0T)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Anahtarlıklar"
+      ]
+    },
+    {
       "id": "custom-1796047618588",
       "sku": "ENS-8EHY",
       "slug": "yb-anahtarlik-paket-12-li",
@@ -21168,7 +21194,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796047620456,
+  "updatedAt": 1796047655243,
   "members": [
     {
       "id": "bayi-1796043188639",
