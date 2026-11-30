@@ -21196,8 +21196,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796065547320,
+  "updatedAt": 1796069425639,
   "members": [
+    {
+      "id": "bayi-1796069421970",
+      "companyName": "İpek züccaciye",
+      "contactName": "İpek turunç",
+      "phone": "5323954317",
+      "email": "",
+      "city": "Hatay",
+      "password": "ipek4317S.",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796059596461",
       "companyName": "Sakura Çiçekçilik",
