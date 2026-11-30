@@ -21194,8 +21194,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796048044539,
+  "updatedAt": 1796048376052,
   "members": [
+    {
+      "id": "bayi-1796048373408",
+      "companyName": "AKGHOME&SOLİNGEN",
+      "contactName": "Özlem Akgöl",
+      "phone": "05373896376",
+      "email": "",
+      "city": "İstanbul pendik",
+      "password": "340378",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796048043183",
       "companyName": "Medusa gift & accessory",
