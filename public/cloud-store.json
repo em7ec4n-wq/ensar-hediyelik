@@ -21086,8 +21086,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796022878802,
+  "updatedAt": 1796022893634,
   "members": [
+    {
+      "id": "bayi-1796022892109",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5452160343",
+      "city": "",
+      "password": "iklim1704",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796022808068",
       "companyName": "Şuayip Cangür (Cangür organizasyon)",
