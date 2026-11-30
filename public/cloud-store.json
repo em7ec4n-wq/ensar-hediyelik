@@ -21194,8 +21194,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796057543839,
+  "updatedAt": 1796057775924,
   "members": [
+    {
+      "id": "bayi-1796057773958",
+      "companyName": "Zafer hediyelik",
+      "contactName": "Zafer dem",
+      "phone": "05387435342",
+      "email": "",
+      "city": "İzmir",
+      "password": "123456",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796054573090",
       "companyName": "Toptan Bayi",
