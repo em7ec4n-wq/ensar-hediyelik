@@ -21086,8 +21086,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796020970877,
+  "updatedAt": 1796020987273,
   "members": [
+    {
+      "id": "bayi-1796020985684",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5528685333",
+      "city": "",
+      "password": "1452first",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796018493013",
       "companyName": "B.YTuncel San.Tic. Ltd. Şti",
