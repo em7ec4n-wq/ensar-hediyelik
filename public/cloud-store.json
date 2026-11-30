@@ -440,6 +440,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796047553277",
+      "sku": "ENS-2O1S",
+      "slug": "sevimli-canavar-gece-lamba",
+      "name": "sevimli canavar gece lamba",
+      "shortName": "sevimli canavar gece lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 300,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047531452-aeopm-IMG_9915.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047531452-aeopm-IMG_9915.jpeg"
+      ],
+      "imageAlt": "sevimli canavar gece lamba (ENS-2O1S)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796047487923",
       "sku": "ENS-Z4Q3",
       "slug": "sevimli-panda-gece-lambasi-renk-degisir",
@@ -21114,7 +21142,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796047491373,
+  "updatedAt": 1796047554350,
   "members": [
     {
       "id": "bayi-1796043188639",
