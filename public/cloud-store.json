@@ -21086,8 +21086,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796022235101,
+  "updatedAt": 1796022241110,
   "members": [
+    {
+      "id": "bayi-1796022240153",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05437352836",
+      "city": "",
+      "password": "violet",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796021549826",
       "companyName": "Hediyelik eşya",
