@@ -21086,14 +21086,15 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796018496973,
+  "updatedAt": 1796018615195,
   "members": [
     {
       "id": "bayi-1796018493013",
-      "companyName": "Toptan Bayi",
-      "contactName": "Bayi Yetkilisi",
+      "companyName": "B.YTuncel San.Tic. Ltd. Şti",
+      "contactName": "Altuğ Tuncel",
       "phone": "05325778588",
-      "city": "",
+      "email": "altug.tuncel@hotmail.com",
+      "city": "merkez",
       "password": "",
       "createdAt": "30.11.2026"
     },
