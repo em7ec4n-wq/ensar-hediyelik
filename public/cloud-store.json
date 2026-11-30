@@ -21086,8 +21086,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796040940174,
+  "updatedAt": 1796043189570,
   "members": [
+    {
+      "id": "bayi-1796043188639",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5438830036",
+      "city": "",
+      "password": "",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796040938236",
       "companyName": "Avm stant",
