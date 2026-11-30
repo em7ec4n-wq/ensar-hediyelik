@@ -21194,8 +21194,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796047655243,
+  "updatedAt": 1796048044539,
   "members": [
+    {
+      "id": "bayi-1796048043183",
+      "companyName": "Medusa gift & accessory",
+      "contactName": "Orhan Cida",
+      "phone": "05456304188",
+      "email": "",
+      "city": "Bursa",
+      "password": "dilekcida01.",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796043188639",
       "companyName": "Toptan Bayi",
