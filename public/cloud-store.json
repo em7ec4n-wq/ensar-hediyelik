@@ -21086,8 +21086,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796028300008,
+  "updatedAt": 1796028711498,
   "members": [
+    {
+      "id": "bayi-1796028708470",
+      "companyName": "Yıldırım Party Shop",
+      "contactName": "Murat YILDIRIM",
+      "phone": "05548152765",
+      "email": "",
+      "city": "ANKARA",
+      "password": "757575",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796028298598",
       "companyName": "İyi günler",
