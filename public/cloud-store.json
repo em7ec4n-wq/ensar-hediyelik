@@ -446,7 +446,9 @@
       "name": "yb anahtralık  paket 12 li",
       "shortName": "yb anahtralık  paket 12 li",
       "categorySlug": "anahtarliklar",
-      "extraCategorySlugs": [],
+      "extraCategorySlugs": [
+        "silikon-anahtarliklar"
+      ],
       "description": "",
       "price": 324,
       "stock": 99,
@@ -21194,7 +21196,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796063568660,
+  "updatedAt": 1796064897153,
   "members": [
     {
       "id": "bayi-1796059596461",
