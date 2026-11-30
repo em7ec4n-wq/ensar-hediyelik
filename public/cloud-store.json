@@ -440,6 +440,60 @@
   ],
   "products": [
     {
+      "id": "custom-1796047618588",
+      "sku": "ENS-8EHY",
+      "slug": "yb-anahtarlik-paket-12-li",
+      "name": "yb anahtarlık  paket 12 li",
+      "shortName": "yb anahtarlık  paket 12 li",
+      "categorySlug": "anahtarliklar",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 324,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047591715-id9rv-IMG_9920.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047591715-id9rv-IMG_9920.jpeg"
+      ],
+      "imageAlt": "yb anahtarlık  paket 12 li (ENS-8EHY)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Anahtarlıklar"
+      ]
+    },
+    {
+      "id": "custom-1796047553277",
+      "sku": "ENS-2O1S",
+      "slug": "sevimli-canavar-gece-lamba",
+      "name": "sevimli canavar gece lamba",
+      "shortName": "sevimli canavar gece lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 300,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047531452-aeopm-IMG_9915.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047531452-aeopm-IMG_9915.jpeg"
+      ],
+      "imageAlt": "sevimli canavar gece lamba (ENS-2O1S)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796047487923",
       "sku": "ENS-Z4Q3",
       "slug": "sevimli-panda-gece-lambasi-renk-degisir",
@@ -21114,18 +21168,8 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796047581094,
+  "updatedAt": 1796047620456,
   "members": [
-    {
-      "id": "bayi-1796047570233",
-      "companyName": "Avokado market",
-      "contactName": "Güven Mehmet köse",
-      "phone": "5327155596",
-      "email": "",
-      "city": "Samsun atakum",
-      "password": "Gmk488365",
-      "createdAt": "30.11.2026"
-    },
     {
       "id": "bayi-1796043188639",
       "companyName": "Toptan Bayi",
