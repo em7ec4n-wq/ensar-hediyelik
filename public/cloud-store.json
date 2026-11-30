@@ -21086,8 +21086,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796040811986,
+  "updatedAt": 1796040818835,
   "members": [
+    {
+      "id": "bayi-1796040817650",
+      "companyName": "lavinya kitap kırtasiye",
+      "contactName": "seda deveci",
+      "phone": "05319043761",
+      "email": "",
+      "city": "ankara beypazarı",
+      "password": "Esd.72638",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796040753805",
       "companyName": "Toptan Bayi",
