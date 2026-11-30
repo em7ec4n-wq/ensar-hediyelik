@@ -21086,8 +21086,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796028711498,
+  "updatedAt": 1796032293238,
   "members": [
+    {
+      "id": "bayi-1796032290987",
+      "companyName": "Lina hediyelik",
+      "contactName": "Engin holat",
+      "phone": "5530936097",
+      "email": "",
+      "city": "Tekirdağ Süleymanpaşa",
+      "password": "130816",
+      "createdAt": "30.11.2026"
+    },
     {
       "id": "bayi-1796028708470",
       "companyName": "Yıldırım Party Shop",
