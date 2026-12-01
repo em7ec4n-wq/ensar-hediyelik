@@ -21196,8 +21196,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796135744370,
+  "updatedAt": 1796136220199,
   "members": [
+    {
+      "id": "bayi-1796136218083",
+      "companyName": "Cep aksesuar",
+      "contactName": "Reyhan Özen",
+      "phone": "5464177808",
+      "email": "",
+      "city": "Ordu merkez",
+      "password": "reyhan5552",
+      "createdAt": "01.12.2026"
+    },
     {
       "id": "bayi-1796128945061",
       "companyName": "Umutcan",
