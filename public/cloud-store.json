@@ -21196,8 +21196,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796112531002,
+  "updatedAt": 1796113212117,
   "members": [
+    {
+      "id": "bayi-1796113209770",
+      "companyName": "İltena",
+      "contactName": "Cihangir tektaş",
+      "phone": "5545599371",
+      "email": "",
+      "city": "İzmir/Bornova",
+      "password": "citek1985.",
+      "createdAt": "01.12.2026"
+    },
     {
       "id": "bayi-1796112529237",
       "companyName": "şeyma şahin",
