@@ -21196,8 +21196,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796142759622,
+  "updatedAt": 1796149859499,
   "members": [
+    {
+      "id": "bayi-1796149855843",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05352126154",
+      "city": "",
+      "password": "Ed2126154#",
+      "createdAt": "01.12.2026"
+    },
     {
       "id": "bayi-1796142757888",
       "companyName": "Doğanşehir hediyelik bujiteri",
