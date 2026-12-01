@@ -21196,16 +21196,15 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796136220199,
+  "updatedAt": 1796138942252,
   "members": [
     {
-      "id": "bayi-1796136218083",
-      "companyName": "Cep aksesuar",
-      "contactName": "Reyhan Özen",
-      "phone": "5464177808",
-      "email": "",
-      "city": "Ordu merkez",
-      "password": "reyhan5552",
+      "id": "bayi-1796138942018",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5517261365",
+      "city": "",
+      "password": "5517261365",
       "createdAt": "01.12.2026"
     },
     {
