@@ -21190,8 +21190,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796200307605,
+  "updatedAt": 1796201218684,
   "members": [
+    {
+      "id": "bayi-1796201215895",
+      "companyName": "Tridex laser workshop",
+      "contactName": "Hülya kızılyaş",
+      "phone": "05469714727",
+      "email": "",
+      "city": "Konya /seydişehir",
+      "password": "Hk.275460",
+      "createdAt": "2.12.2026"
+    },
     {
       "id": "bayi-1796200305857",
       "companyName": "Toptan Bayi",
