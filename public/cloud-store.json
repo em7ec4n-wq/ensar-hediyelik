@@ -460,6 +460,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796225119191",
+      "sku": "ENS-3DSB",
+      "slug": "lux-kolye-set",
+      "name": "lüx kolye set",
+      "shortName": "lüx kolye set",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225049987-tsnjf-EA6C35FB-3162-4D26-8AB8-5FC3CD6B936F.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225049987-tsnjf-EA6C35FB-3162-4D26-8AB8-5FC3CD6B936F.png"
+      ],
+      "imageAlt": "lüx kolye set (ENS-3DSB)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796047653370",
       "sku": "ENS-1R0T",
       "slug": "yb-anahtralik-paket-12-li",
@@ -21210,7 +21238,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796225032375,
+  "updatedAt": 1796225121614,
   "members": [
     {
       "id": "bayi-1796213870899",
