@@ -436,6 +436,16 @@
       "showOnHome": true,
       "homeOrder": 7,
       "isConceptImage": false
+    },
+    {
+      "slug": "bay-bayan-saatli-setler",
+      "name": "Bay bayan saatli setler",
+      "description": "Setler",
+      "image": "/ensar-web/gorseller/kategori-cam-kure.webp",
+      "imageAlt": "Bay bayan saatli setler",
+      "showOnHome": true,
+      "homeOrder": 5,
+      "isConceptImage": false
     }
   ],
   "products": [
@@ -21190,7 +21200,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796213873163,
+  "updatedAt": 1796225002430,
   "members": [
     {
       "id": "bayi-1796213870899",
