@@ -21340,8 +21340,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796227206712,
+  "updatedAt": 1796234311050,
   "members": [
+    {
+      "id": "bayi-1796234308317",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5352126154",
+      "city": "",
+      "password": "Ed2126154#",
+      "createdAt": "2.12.2026"
+    },
     {
       "id": "bayi-1796213870899",
       "companyName": "Pergamon",
