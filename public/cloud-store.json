@@ -460,6 +460,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796226947927",
+      "sku": "ENS-0GPJ",
+      "slug": "erkek-lux-set",
+      "name": "erkek lüx set",
+      "shortName": "erkek lüx set",
+      "categorySlug": "bay-bayan-saatli-setler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796226925959-69in6-5914519A-5F24-4AC8-9DF7-4EF1D34EF218.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796226925959-69in6-5914519A-5F24-4AC8-9DF7-4EF1D34EF218.png"
+      ],
+      "imageAlt": "erkek lüx set (ENS-0GPJ)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796225153727",
       "sku": "ENS-ZRME",
       "slug": "lux-saatli-set",
@@ -21266,7 +21294,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796225155631,
+  "updatedAt": 1796226949795,
   "members": [
     {
       "id": "bayi-1796213870899",
