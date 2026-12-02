@@ -438,16 +438,6 @@
       "isConceptImage": false
     },
     {
-      "slug": "bay-bayan-saatli-setler",
-      "name": "Bay bayan saatli setler",
-      "description": "Setler",
-      "image": "/ensar-web/gorseller/kategori-cam-kure.webp",
-      "imageAlt": "Bay bayan saatli setler",
-      "showOnHome": true,
-      "homeOrder": 5,
-      "isConceptImage": false
-    },
-    {
       "slug": "bay-bayan-saatli-setler-2",
       "name": "Bay bayan saatli setler",
       "description": "Setler",
@@ -465,7 +455,7 @@
       "slug": "erkek-set",
       "name": "erkek set",
       "shortName": "erkek set",
-      "categorySlug": "bay-bayan-saatli-setler",
+      "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
         "sevgililer-gunu"
       ],
@@ -493,7 +483,7 @@
       "slug": "erkek-lux-set",
       "name": "erkek lüx set",
       "shortName": "erkek lüx set",
-      "categorySlug": "bay-bayan-saatli-setler",
+      "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
         "sevgililer-gunu"
       ],
@@ -21322,7 +21312,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796227008604,
+  "updatedAt": 1796227127002,
   "members": [
     {
       "id": "bayi-1796213870899",
