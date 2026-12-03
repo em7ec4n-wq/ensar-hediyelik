@@ -450,6 +450,33 @@
   ],
   "products": [
     {
+      "id": "custom-1796313302464",
+      "sku": "ENS-J8NZ",
+      "slug": "erkek-saatli-set-2",
+      "name": "erkek saatli set 2",
+      "shortName": "erkek saatli set 2",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313235337-2cpcl-85E49EC0-A869-4CCF-9944-E895A7102464.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313235337-2cpcl-85E49EC0-A869-4CCF-9944-E895A7102464.png",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313274779-02n8y-AEF427DE-312E-45B4-906F-FFD6CB846422.png"
+      ],
+      "imageAlt": "erkek saatli set 2 (ENS-J8NZ)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796312307319",
       "sku": "ENS-9225",
       "slug": "erkek-saatli-set",
@@ -21365,7 +21392,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796312362726,
+  "updatedAt": 1796313308259,
   "members": [
     {
       "id": "bayi-1796309985700",
