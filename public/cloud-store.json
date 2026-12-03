@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796313445285",
+      "sku": "ENS-RQ39",
+      "slug": "erkek-saat-set",
+      "name": "erkek saat set",
+      "shortName": "erkek saat set",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313439840-v9uyk-1399044B-A4A2-4C6E-A1A9-E0C3BCB6EE18.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313439840-v9uyk-1399044B-A4A2-4C6E-A1A9-E0C3BCB6EE18.png"
+      ],
+      "imageAlt": "erkek saat set (ENS-RQ39)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796313365296",
       "sku": "ENS-SE30",
       "slug": "erkek-saatli-set-4",
@@ -21448,7 +21474,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796313366246,
+  "updatedAt": 1796313447712,
   "members": [
     {
       "id": "bayi-1796309985700",
