@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796313512477",
+      "sku": "ENS-YNZZ",
+      "slug": "erkek-cakmakli-set-saat",
+      "name": "erkek çakmaklı set saat",
+      "shortName": "erkek çakmaklı set saat",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313501864-s7as5-2F6DB001-E539-43F3-BDC5-E822C606CCCB.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313501864-s7as5-2F6DB001-E539-43F3-BDC5-E822C606CCCB.png"
+      ],
+      "imageAlt": "erkek çakmaklı set saat (ENS-YNZZ)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796313474221",
       "sku": "ENS-HV9I",
       "slug": "erkek-saatli-set5",
@@ -21500,7 +21526,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796313475578,
+  "updatedAt": 1796313514525,
   "members": [
     {
       "id": "bayi-1796309985700",
