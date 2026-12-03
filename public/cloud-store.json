@@ -22060,8 +22060,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796320388361,
+  "updatedAt": 1796327948006,
   "members": [
+    {
+      "id": "bayi-1796327945111",
+      "companyName": "Melodi bijuteri",
+      "contactName": "Nihat Günay",
+      "phone": "05324086436",
+      "email": "",
+      "city": "Bekilli",
+      "password": "Ng886945.",
+      "createdAt": "03.12.2026"
+    },
     {
       "id": "bayi-1796320286992",
       "companyName": "Toptan Bayi",
