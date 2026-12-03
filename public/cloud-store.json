@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796319630087",
+      "sku": "ENS-FLAB",
+      "slug": "yetiskin-masa-lambasi3",
+      "name": "yetişkin masa lambası3",
+      "shortName": "yetişkin masa lambası3",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 575,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319607808-b3klb-IMG_0294.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319607808-b3klb-IMG_0294.jpeg"
+      ],
+      "imageAlt": "yetişkin masa lambası3 (ENS-FLAB)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796319593598",
       "sku": "ENS-U3DM",
       "slug": "yetiskin-masa-lamba",
@@ -21982,7 +22008,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796319594588,
+  "updatedAt": 1796319631815,
   "members": [
     {
       "id": "bayi-1796309985700",
