@@ -21734,8 +21734,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796316643926,
+  "updatedAt": 1796316814377,
   "members": [
+    {
+      "id": "bayi-1796316809807",
+      "companyName": "Otantik hediyelik",
+      "contactName": "Barkın faydalı",
+      "phone": "5336385005",
+      "email": "",
+      "city": "İzmir",
+      "password": "852987Van.",
+      "createdAt": "3.12.2026"
+    },
     {
       "id": "bayi-1796316641384",
       "companyName": "Toptan Bayi",
