@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796313334476",
+      "sku": "ENS-E3S2",
+      "slug": "erkek-saatli-set3",
+      "name": "erkek saatli set3",
+      "shortName": "erkek saatli set3",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313325401-bs508-BA4244A0-EC8C-4A2C-8615-FE293DA19DAA.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313325401-bs508-BA4244A0-EC8C-4A2C-8615-FE293DA19DAA.png"
+      ],
+      "imageAlt": "erkek saatli set3 (ENS-E3S2)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796313302464",
       "sku": "ENS-J8NZ",
       "slug": "erkek-saatli-set-2",
@@ -21392,7 +21420,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796313308259,
+  "updatedAt": 1796313335869,
   "members": [
     {
       "id": "bayi-1796309985700",
