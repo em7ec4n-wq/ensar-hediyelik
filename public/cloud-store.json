@@ -21337,8 +21337,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796304511193,
+  "updatedAt": 1796309988324,
   "members": [
+    {
+      "id": "bayi-1796309985700",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5377108501",
+      "city": "",
+      "password": "5790",
+      "createdAt": "03.12.2026"
+    },
     {
       "id": "bayi-1796304508733",
       "companyName": "Bibak alışveriş merkezi",
