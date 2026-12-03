@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796319593598",
+      "sku": "ENS-U3DM",
+      "slug": "yetiskin-masa-lamba",
+      "name": "yetişkin masa lamba",
+      "shortName": "yetişkin masa lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 575,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319578409-613gz-IMG_0292.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319578409-613gz-IMG_0292.jpeg"
+      ],
+      "imageAlt": "yetişkin masa lamba (ENS-U3DM)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796319567667",
       "sku": "ENS-06PD",
       "slug": "yetiskin-masa-lambasi",
@@ -21956,7 +21982,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796319569854,
+  "updatedAt": 1796319594588,
   "members": [
     {
       "id": "bayi-1796309985700",
