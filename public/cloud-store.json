@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796312307319",
+      "sku": "ENS-9225",
+      "slug": "erkek-saatli-set",
+      "name": "erkek saatli set",
+      "shortName": "erkek saatli set",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796312294237-zgxsd-F7792CC3-AEEB-4B24-9AD0-05B461F79983.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796312294237-zgxsd-F7792CC3-AEEB-4B24-9AD0-05B461F79983.png"
+      ],
+      "imageAlt": "erkek saatli set (ENS-9225)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796227204578",
       "sku": "ENS-N6HH",
       "slug": "erkek-set-2",
@@ -21337,7 +21365,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796309988324,
+  "updatedAt": 1796312309344,
   "members": [
     {
       "id": "bayi-1796309985700",
