@@ -21337,8 +21337,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796300881810,
+  "updatedAt": 1796304511193,
   "members": [
+    {
+      "id": "bayi-1796304508733",
+      "companyName": "Bibak alışveriş merkezi",
+      "contactName": "Selçuk iskenderoğlu",
+      "phone": "5325719300",
+      "email": "",
+      "city": "",
+      "password": "1453",
+      "createdAt": "3.12.2026"
+    },
     {
       "id": "bayi-1796293738239",
       "companyName": "TAKISTAR REYHANLI",
