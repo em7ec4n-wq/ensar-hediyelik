@@ -22060,8 +22060,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796320136670,
+  "updatedAt": 1796320289206,
   "members": [
+    {
+      "id": "bayi-1796320286992",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05555555555",
+      "city": "",
+      "password": "",
+      "createdAt": "3.12.2026"
+    },
     {
       "id": "bayi-1796320135143",
       "companyName": "Mars",
