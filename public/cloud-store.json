@@ -21734,8 +21734,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796317677592,
+  "updatedAt": 1796317954088,
   "members": [
+    {
+      "id": "bayi-1796317951873",
+      "companyName": "Vecıbenın dunyası",
+      "contactName": "Vecıbe sekçuk",
+      "phone": "5380625284",
+      "email": "",
+      "city": "Hatay",
+      "password": "12345678.",
+      "createdAt": "3.12.2026"
+    },
     {
       "id": "bayi-1796309985700",
       "companyName": "Toptan Bayi",
