@@ -21337,8 +21337,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796247837036,
+  "updatedAt": 1796275180030,
   "members": [
+    {
+      "id": "bayi-1796275178653",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05464551230",
+      "city": "",
+      "password": "serra123",
+      "createdAt": "03.12.2026"
+    },
     {
       "id": "bayi-1796243134640",
       "companyName": "Toptan Bayi",
