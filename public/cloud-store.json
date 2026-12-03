@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796319797584",
+      "sku": "ENS-KTAH",
+      "slug": "yetiskin-masa-lambasi-ders",
+      "name": "yetişkin masa lambası ders",
+      "shortName": "yetişkin masa lambası ders",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 525,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319779330-iib07-IMG_0296.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319779330-iib07-IMG_0296.webp"
+      ],
+      "imageAlt": "yetişkin masa lambası ders (ENS-KTAH)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796319763139",
       "sku": "ENS-UAFM",
       "slug": "yetiskin-masa-lambasi-21",
@@ -22034,7 +22060,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796319765428,
+  "updatedAt": 1796319801400,
   "members": [
     {
       "id": "bayi-1796309985700",
