@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796314164667",
+      "sku": "ENS-5QP9",
+      "slug": "erkek-cuzdanli-set3",
+      "name": "erkek cüzdanlı set3",
+      "shortName": "erkek cüzdanlı set3",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314153906-z9onj-C0B6F7B8-8CCA-4D2D-8034-0BDCA0BFE3A2.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314153906-z9onj-C0B6F7B8-8CCA-4D2D-8034-0BDCA0BFE3A2.png"
+      ],
+      "imageAlt": "erkek cüzdanlı set3 (ENS-5QP9)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796314127652",
       "sku": "ENS-NVQB",
       "slug": "erkek-cuzdanli-set",
@@ -21552,7 +21578,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796314130661,
+  "updatedAt": 1796314167234,
   "members": [
     {
       "id": "bayi-1796309985700",
