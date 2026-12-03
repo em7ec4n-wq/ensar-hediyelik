@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796319144886",
+      "sku": "ENS-1EVA",
+      "slug": "bayan-set05",
+      "name": "bayan set05",
+      "shortName": "bayan set05",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 300,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319135589-51wdf-87795B1E-7C7B-4AEF-B25D-49DA024FB048.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319135589-51wdf-87795B1E-7C7B-4AEF-B25D-49DA024FB048.png"
+      ],
+      "imageAlt": "bayan set05 (ENS-1EVA)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796319123054",
       "sku": "ENS-6DW5",
       "slug": "bayan-set5",
@@ -21846,7 +21874,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796319124025,
+  "updatedAt": 1796319146067,
   "members": [
     {
       "id": "bayi-1796309985700",
