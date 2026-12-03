@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796315054457",
+      "sku": "ENS-YZOQ",
+      "slug": "erkek-saat-set3",
+      "name": "erkek saat set3",
+      "shortName": "erkek saat set3",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 290,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796315045201-bcxnu-5EA03DE5-14E3-4AFA-B0BB-FE174C8F1CA2.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796315045201-bcxnu-5EA03DE5-14E3-4AFA-B0BB-FE174C8F1CA2.png"
+      ],
+      "imageAlt": "erkek saat set3 (ENS-YZOQ)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796315029792",
       "sku": "ENS-YELH",
       "slug": "erkek-saat-set2",
@@ -21708,7 +21734,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796315031416,
+  "updatedAt": 1796315055858,
   "members": [
     {
       "id": "bayi-1796309985700",
