@@ -460,7 +460,7 @@
         "sevgililer-gunu"
       ],
       "description": "",
-      "price": 290,
+      "price": 300,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796318993100-eyjtt-FE55949C-98EA-445A-9F22-83CACD5F5A5F.png",
@@ -21762,7 +21762,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796319011762,
+  "updatedAt": 1796319055283,
   "members": [
     {
       "id": "bayi-1796309985700",
