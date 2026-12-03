@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796314291893",
+      "sku": "ENS-RIYN",
+      "slug": "erkek-cuzdanli-set4",
+      "name": "erkek cüzdanlı set4",
+      "shortName": "erkek cüzdanlı set4",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314279828-z55v4-5E1BD714-5ADD-45CC-9F94-F671FD51DEB9.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314279828-z55v4-5E1BD714-5ADD-45CC-9F94-F671FD51DEB9.png"
+      ],
+      "imageAlt": "erkek cüzdanlı set4 (ENS-RIYN)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796314261955",
       "sku": "ENS-HCS2",
       "slug": "erkek-cuzdanli-set2",
@@ -21630,7 +21656,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796314263428,
+  "updatedAt": 1796314293070,
   "members": [
     {
       "id": "bayi-1796309985700",
