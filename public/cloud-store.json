@@ -458,7 +458,7 @@
       "categorySlug": "bay-bayan-saatli-setler-2",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 450,
+      "price": 390,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314153906-z9onj-C0B6F7B8-8CCA-4D2D-8034-0BDCA0BFE3A2.png",
@@ -21578,7 +21578,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796314167234,
+  "updatedAt": 1796314227299,
   "members": [
     {
       "id": "bayi-1796309985700",
