@@ -22060,8 +22060,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796327948006,
+  "updatedAt": 1796334529358,
   "members": [
+    {
+      "id": "bayi-1796334527084",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5379520050",
+      "city": "",
+      "password": "23122011fA",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796327945111",
       "companyName": "Melodi bijuteri",
