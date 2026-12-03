@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796319009904",
+      "sku": "ENS-CK0Q",
+      "slug": "bayan-set",
+      "name": "bayan set",
+      "shortName": "bayan set",
+      "categorySlug": "bay-bayan-saatli-setler-2",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 290,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796318993100-eyjtt-FE55949C-98EA-445A-9F22-83CACD5F5A5F.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796318993100-eyjtt-FE55949C-98EA-445A-9F22-83CACD5F5A5F.png"
+      ],
+      "imageAlt": "bayan set (ENS-CK0Q)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Bay bayan saatli setler"
+      ]
+    },
+    {
       "id": "custom-1796315054457",
       "sku": "ENS-YZOQ",
       "slug": "erkek-saat-set3",
@@ -21734,18 +21762,8 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796317954088,
+  "updatedAt": 1796319011762,
   "members": [
-    {
-      "id": "bayi-1796317951873",
-      "companyName": "Vecıbenın dunyası",
-      "contactName": "Vecıbe sekçuk",
-      "phone": "5380625284",
-      "email": "",
-      "city": "Hatay",
-      "password": "12345678.",
-      "createdAt": "3.12.2026"
-    },
     {
       "id": "bayi-1796309985700",
       "companyName": "Toptan Bayi",
