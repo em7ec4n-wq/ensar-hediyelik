@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796390762515",
+      "sku": "ENS-RS2I",
+      "slug": "mini-kar-kure-paket-12-li",
+      "name": "mini kar küre paket 12 li",
+      "shortName": "mini kar küre paket 12 li",
+      "categorySlug": "mini-boy-kar-kuresi",
+      "extraCategorySlugs": [
+        "kar-kureleri"
+      ],
+      "description": "",
+      "price": 900,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796390732683-0up86-image.jpg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796390732683-0up86-image.jpg"
+      ],
+      "imageAlt": "mini kar küre paket 12 li (ENS-RS2I)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Mini Boy Kar Küresi"
+      ]
+    },
+    {
       "id": "custom-1796319797584",
       "sku": "ENS-KTAH",
       "slug": "yetiskin-masa-lambasi-ders",
@@ -22060,7 +22088,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796390526157,
+  "updatedAt": 1796390763322,
   "members": [
     {
       "id": "bayi-1796390524310",
