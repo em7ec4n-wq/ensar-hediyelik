@@ -461,9 +461,9 @@
       "price": 45,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402674511-b4xe2.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402685470-acqjj.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402675942-uzdu7.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402686696-kjuhj.jpg"
       ],
       "imageAlt": "dilek feneri (ENS-0EQD)",
       "isConceptImage": false,
@@ -751,9 +751,9 @@
       "price": 375,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402677480-8fas9.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402687930-6achg.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402678666-xs7ds.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402689077-hjevi.jpg"
       ],
       "imageAlt": "balerin müzik kutu 1 (ENS-PJYX)",
       "isConceptImage": false,
@@ -803,9 +803,9 @@
       "price": 0,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402679764-mh020.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402690150-84opp.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402680971-ms7ea.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796402691334-19ybf.jpg"
       ],
       "imageAlt": "peri led 4 (ENS-6H53)",
       "isConceptImage": false,
@@ -22730,7 +22730,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796402674494,
+  "updatedAt": 1796402685462,
   "members": [
     {
       "id": "bayi-1796399627458",
