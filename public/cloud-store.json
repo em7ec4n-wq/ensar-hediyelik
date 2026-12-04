@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796398179538",
+      "sku": "ENS-JV7X",
+      "slug": "yeni-yil-top-led",
+      "name": "yeni yıl top led",
+      "shortName": "yeni yıl top led",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398166940-otdnh-43aeb291-d3b3-4f44-846e-cdac42f031a2.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398166940-otdnh-43aeb291-d3b3-4f44-846e-cdac42f031a2.jpeg"
+      ],
+      "imageAlt": "yeni yıl top led (ENS-JV7X)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796398148946",
       "sku": "ENS-ZR4Z",
       "slug": "3-metre-sarkit-led",
@@ -22309,7 +22335,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796398150275,
+  "updatedAt": 1796398180891,
   "members": [
     {
       "id": "bayi-1796394176765",
