@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796398205687",
+      "sku": "ENS-37XE",
+      "slug": "perde",
+      "name": "peri led",
+      "shortName": "peri led",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398240561-mo1xp-1df5394f-5ece-4ed9-863c-c1ad66b48b06.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398240561-mo1xp-1df5394f-5ece-4ed9-863c-c1ad66b48b06.jpeg"
+      ],
+      "imageAlt": "perde (ENS-37XE)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796398179538",
       "sku": "ENS-JV7X",
       "slug": "yeni-yil-top-led",
@@ -22335,7 +22361,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796398180891,
+  "updatedAt": 1796398244266,
   "members": [
     {
       "id": "bayi-1796394176765",
