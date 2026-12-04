@@ -22060,8 +22060,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796380649594,
+  "updatedAt": 1796384118508,
   "members": [
+    {
+      "id": "bayi-1796384117103",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05551788806",
+      "city": "",
+      "password": "123456",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796380647638",
       "companyName": "Sevil flora",
