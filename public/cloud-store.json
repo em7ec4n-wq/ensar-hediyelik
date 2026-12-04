@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796398344962",
+      "sku": "ENS-E0ES",
+      "slug": "isikli-fanus-lale",
+      "name": "ışıklı fanus lale",
+      "shortName": "ışıklı fanus lale",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 220,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398330864-lf6q8-4db6e647-1eac-45d3-b5c2-b202ad74fe5e.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398330864-lf6q8-4db6e647-1eac-45d3-b5c2-b202ad74fe5e.jpeg"
+      ],
+      "imageAlt": "ışıklı fanus lale (ENS-E0ES)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796398309544",
       "sku": "ENS-6H53",
       "slug": "peri-led-4",
@@ -461,9 +487,9 @@
       "price": 0,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398312511-berla.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398347306-r1es4.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398313597-40ict.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398348389-obb8g.jpg"
       ],
       "imageAlt": "peri led 4 (ENS-6H53)",
       "isConceptImage": false,
@@ -22387,7 +22413,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796398312503,
+  "updatedAt": 1796398347293,
   "members": [
     {
       "id": "bayi-1796394176765",
