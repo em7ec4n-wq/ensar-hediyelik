@@ -22060,8 +22060,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796387465100,
+  "updatedAt": 1796390298911,
   "members": [
+    {
+      "id": "bayi-1796390297375",
+      "companyName": "Freya hediyelik",
+      "contactName": "Mustafa erkan",
+      "phone": "05011211299",
+      "email": "",
+      "city": "Denizli",
+      "password": "Mustafa1",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796387463971",
       "companyName": "Veziroğlu kuruyemiş",
