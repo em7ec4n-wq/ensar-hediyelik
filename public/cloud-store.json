@@ -22060,8 +22060,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796377213572,
+  "updatedAt": 1796378351202,
   "members": [
+    {
+      "id": "bayi-1796378347955",
+      "companyName": "Murat hediyelik",
+      "contactName": "Murat Yazğan",
+      "phone": "05465869420",
+      "email": "",
+      "city": "Adana",
+      "password": "Murat100.",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796377210552",
       "companyName": "Toptan Bayi",
