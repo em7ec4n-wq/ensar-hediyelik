@@ -22060,8 +22060,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796390298911,
+  "updatedAt": 1796390526157,
   "members": [
+    {
+      "id": "bayi-1796390524310",
+      "companyName": "Loreva Aksesuar & Hediyelik",
+      "contactName": "göktuğ uzun",
+      "phone": "05464901872",
+      "email": "",
+      "city": "Balıkesir/Susurluk",
+      "password": "1001Gkt1001",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796390297375",
       "companyName": "Freya hediyelik",
