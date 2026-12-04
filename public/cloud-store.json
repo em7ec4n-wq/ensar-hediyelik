@@ -13833,7 +13833,8 @@
       ],
       "giftTypes": [
         "Peluşlar"
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "custom-1795428731782",
@@ -22095,7 +22096,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796396157435,
+  "updatedAt": 1796396161333,
   "members": [
     {
       "id": "bayi-1796394176765",
