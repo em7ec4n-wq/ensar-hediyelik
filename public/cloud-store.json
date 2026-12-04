@@ -22060,8 +22060,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796374351582,
+  "updatedAt": 1796374716898,
   "members": [
+    {
+      "id": "bayi-1796374716080",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5373896376",
+      "city": "",
+      "password": "340378",
+      "createdAt": "4.12.2026"
+    },
     {
       "id": "bayi-1796374350146",
       "companyName": "Doruk Kırtasiye",
