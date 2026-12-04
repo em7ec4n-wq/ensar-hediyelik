@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796400303586",
+      "sku": "ENS-PJYX",
+      "slug": "balerin-muzik-kutu-1",
+      "name": "balerin müzik kutu 1",
+      "shortName": "balerin müzik kutu 1",
+      "categorySlug": "muzik-kutulari",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 375,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400305425-qryt2.jpg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400306393-hl9gl.jpg"
+      ],
+      "imageAlt": "balerin müzik kutu 1 (ENS-PJYX)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Müzik Kutuları"
+      ]
+    },
+    {
       "id": "custom-1796398344962",
       "sku": "ENS-E0ES",
       "slug": "isikli-fanus-lale",
@@ -487,9 +513,9 @@
       "price": 0,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796399628242-wgqcj.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400307451-7tifo.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796399629476-n6cx9.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400308760-t4f70.jpg"
       ],
       "imageAlt": "peri led 4 (ENS-6H53)",
       "isConceptImage": false,
@@ -22413,7 +22439,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796399628235,
+  "updatedAt": 1796400305412,
   "members": [
     {
       "id": "bayi-1796399627458",
