@@ -22060,8 +22060,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796372320717,
+  "updatedAt": 1796372405712,
   "members": [
+    {
+      "id": "bayi-1796372406334",
+      "companyName": "güven kırtasiye",
+      "contactName": "zehra taşer",
+      "phone": "5546472543",
+      "email": "",
+      "city": "kayseri",
+      "password": "Bahar2011.",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796336881390",
       "companyName": "Tarzım bujiteri hediyelik",
