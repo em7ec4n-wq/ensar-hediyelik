@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796397306326",
+      "sku": "ENS-ONEU",
+      "slug": "sevimli-panda-sallanan-masa-lamba",
+      "name": "sevimli panda sallanan masa lamba",
+      "shortName": "sevimli panda sallanan masa lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 185,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397290006-5lpnb-IMG_0413.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397290006-5lpnb-IMG_0413.jpeg"
+      ],
+      "imageAlt": "sevimli panda sallanan masa lamba (ENS-ONEU)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796397275527",
       "sku": "ENS-RBIT",
       "slug": "cocuk-masa-lamba",
@@ -22153,7 +22179,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796397276526,
+  "updatedAt": 1796397307365,
   "members": [
     {
       "id": "bayi-1796394176765",
