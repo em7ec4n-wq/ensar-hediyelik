@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796401786740",
+      "sku": "ENS-86WD",
+      "slug": "lux-kolye-kutusu",
+      "name": "lüx kolye kutusu",
+      "shortName": "lüx kolye kutusu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 325,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401762518-ylzmy-IMG_0436.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401762518-ylzmy-IMG_0436.jpeg"
+      ],
+      "imageAlt": "lüx kolye kutusu (ENS-86WD)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796401748738",
       "sku": "ENS-LV0B",
       "slug": "lux-cantali-kolye-yuzuk-kutu",
@@ -673,9 +699,9 @@
       "price": 375,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401750566-kf6a6.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401788686-61334.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401751627-pnrb0.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401791080-3aukh.jpg"
       ],
       "imageAlt": "balerin müzik kutu 1 (ENS-PJYX)",
       "isConceptImage": false,
@@ -725,9 +751,9 @@
       "price": 0,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401752752-m8emx.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401793436-r5cxq.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401753775-5okd0.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401795238-95xd6.jpg"
       ],
       "imageAlt": "peri led 4 (ENS-6H53)",
       "isConceptImage": false,
@@ -22651,7 +22677,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796401750533,
+  "updatedAt": 1796401788675,
   "members": [
     {
       "id": "bayi-1796399627458",
