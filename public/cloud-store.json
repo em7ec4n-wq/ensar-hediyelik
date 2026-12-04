@@ -22060,8 +22060,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796385335399,
+  "updatedAt": 1796387465100,
   "members": [
+    {
+      "id": "bayi-1796387463971",
+      "companyName": "Veziroğlu kuruyemiş",
+      "contactName": "Şevket veziroğlu",
+      "phone": "05438745239",
+      "email": "",
+      "city": "Denizli",
+      "password": "Veziroglu123.",
+      "createdAt": "4.12.2026"
+    },
     {
       "id": "bayi-1796384117103",
       "companyName": "Toptan Bayi",
