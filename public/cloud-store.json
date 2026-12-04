@@ -22060,8 +22060,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796407190621,
+  "updatedAt": 1796408464018,
   "members": [
+    {
+      "id": "bayi-1796408462048",
+      "companyName": "Işıltı hediyelik ve çiçekçilik",
+      "contactName": "Mücahit Alkış",
+      "phone": "05316113142",
+      "email": "",
+      "city": "İpekyolu",
+      "password": "326598",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796404772565",
       "companyName": "Toptan Bayi",
