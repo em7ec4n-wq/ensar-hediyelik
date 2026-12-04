@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796397275527",
+      "sku": "ENS-RBIT",
+      "slug": "cocuk-masa-lamba",
+      "name": "çocuk masa lamba",
+      "shortName": "çocuk masa lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 145,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397261985-shozg-IMG_0411.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397261985-shozg-IMG_0411.jpeg"
+      ],
+      "imageAlt": "çocuk masa lamba (ENS-RBIT)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796396916786",
       "sku": "ENS-OQQF",
       "slug": "sevgili-isikli-biploo",
@@ -22127,7 +22153,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796396919273,
+  "updatedAt": 1796397276526,
   "members": [
     {
       "id": "bayi-1796394176765",
