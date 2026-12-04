@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1796396916786",
+      "sku": "ENS-OQQF",
+      "slug": "sevgili-isikli-biploo",
+      "name": "sevgili ışıklı biploo",
+      "shortName": "sevgili ışıklı biploo",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796396881663-q4nr7-IMG_0409.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796396881663-q4nr7-IMG_0409.jpeg"
+      ],
+      "imageAlt": "sevgili ışıklı biploo (ENS-OQQF)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796390762515",
       "sku": "ENS-RS2I",
       "slug": "mini-kar-kure-paket-12-li",
@@ -22099,7 +22127,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796396168833,
+  "updatedAt": 1796396919273,
   "members": [
     {
       "id": "bayi-1796394176765",
