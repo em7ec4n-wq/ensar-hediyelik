@@ -22088,8 +22088,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796390809729,
+  "updatedAt": 1796394178804,
   "members": [
+    {
+      "id": "bayi-1796394176765",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5436044486",
+      "city": "",
+      "password": "159357258Sos",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796390524310",
       "companyName": "Loreva Aksesuar & Hediyelik",
