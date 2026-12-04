@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796400705107",
+      "sku": "ENS-0TYL",
+      "slug": "donen-mumluk-5",
+      "name": "dönen mumluk 5",
+      "shortName": "dönen mumluk 5",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400695673-fqgr8-IMG_0313.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400695673-fqgr8-IMG_0313.jpeg"
+      ],
+      "imageAlt": "dönen mumluk 5 (ENS-0TYL)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796400675621",
       "sku": "ENS-7F7Q",
       "slug": "donen-mumluk-4",
@@ -593,9 +619,9 @@
       "price": 375,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400678169-kwlz3.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400706840-nor8q.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400679707-0u3fc.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400707902-28ca6.jpg"
       ],
       "imageAlt": "balerin müzik kutu 1 (ENS-PJYX)",
       "isConceptImage": false,
@@ -645,9 +671,9 @@
       "price": 0,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400680981-p7wzj.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400709063-iw8kr.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400682238-zlham.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400710033-vfnkn.jpg"
       ],
       "imageAlt": "peri led 4 (ENS-6H53)",
       "isConceptImage": false,
@@ -22571,7 +22597,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796400678161,
+  "updatedAt": 1796400706830,
   "members": [
     {
       "id": "bayi-1796399627458",
