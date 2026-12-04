@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796397331698",
+      "sku": "ENS-AW8V",
+      "slug": "cocuk-mas-lamba",
+      "name": "çocuk mas lamba",
+      "shortName": "çocuk mas lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 145,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397317990-yw2k1-IMG_0410.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397317990-yw2k1-IMG_0410.jpeg"
+      ],
+      "imageAlt": "çocuk mas lamba (ENS-AW8V)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796397306326",
       "sku": "ENS-ONEU",
       "slug": "sevimli-panda-sallanan-masa-lamba",
@@ -22179,7 +22205,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796397307365,
+  "updatedAt": 1796397332606,
   "members": [
     {
       "id": "bayi-1796394176765",
