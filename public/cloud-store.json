@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796398003213",
+      "sku": "ENS-LZYY",
+      "slug": "led-isik-perde",
+      "name": "led ışık perde",
+      "shortName": "led ışık perde",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397884138-2vinv-4049b61e-0160-4f2c-b7ec-10a7da1b0231.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397884138-2vinv-4049b61e-0160-4f2c-b7ec-10a7da1b0231.jpeg"
+      ],
+      "imageAlt": "led ışık perde (ENS-LZYY)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796397331698",
       "sku": "ENS-AW8V",
       "slug": "cocuk-mas-lamba",
@@ -22205,7 +22231,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796397332606,
+  "updatedAt": 1796398005403,
   "members": [
     {
       "id": "bayi-1796394176765",
