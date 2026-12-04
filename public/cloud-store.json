@@ -22744,8 +22744,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796411614863,
+  "updatedAt": 1796413402961,
   "members": [
+    {
+      "id": "bayi-1796413400869",
+      "companyName": "Nimora",
+      "contactName": "Hasan durğun",
+      "phone": "05070656621",
+      "email": "",
+      "city": "Mardin/Kızıltepe",
+      "password": "Hasan.21",
+      "createdAt": "04.12.2026"
+    },
     {
       "id": "bayi-1796411609563",
       "companyName": "İnci Takı dünyası zagros iş merkezi kat 1 no 104",
