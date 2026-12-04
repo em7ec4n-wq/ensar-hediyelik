@@ -22060,8 +22060,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796380603041,
+  "updatedAt": 1796380649594,
   "members": [
+    {
+      "id": "bayi-1796380647638",
+      "companyName": "Sevil flora",
+      "contactName": "Sevilay ergin",
+      "phone": "05313290942",
+      "email": "",
+      "city": "Konya",
+      "password": "1453",
+      "createdAt": "4.12.2026"
+    },
     {
       "id": "bayi-1796379575731",
       "companyName": "Botanik Çiçek Evi",
