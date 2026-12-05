@@ -22744,8 +22744,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796463205945,
+  "updatedAt": 1796463688062,
   "members": [
+    {
+      "id": "bayi-1796463687495",
+      "companyName": "Pink lovers aksesuar",
+      "contactName": "Gülcan Başoğlu",
+      "phone": "5434766837",
+      "email": "",
+      "city": "Aydın Söke",
+      "password": "Gm010301",
+      "createdAt": "05.12.2026"
+    },
     {
       "id": "bayi-1796463204867",
       "companyName": "İpekyolu Çiçekçilik",
