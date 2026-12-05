@@ -22744,8 +22744,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796462079716,
+  "updatedAt": 1796462816310,
   "members": [
+    {
+      "id": "bayi-1796462814986",
+      "companyName": "Şah",
+      "contactName": "Hicran tarak",
+      "phone": "05363053526",
+      "email": "",
+      "city": "Şanlıurfa/viranşehir",
+      "password": "zozodesber1",
+      "createdAt": "5.12.2026"
+    },
     {
       "id": "bayi-1796462078648",
       "companyName": "Dilek bujiteri oyuncak",
