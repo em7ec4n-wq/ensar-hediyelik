@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796480553765,
+  "updatedAt": 1796484898426,
   "members": [
+    {
+      "id": "bayi-1796484897271",
+      "companyName": "Eylul parfum",
+      "contactName": "Bekir algüllü",
+      "phone": "5312553494",
+      "email": "",
+      "city": "Mersin",
+      "password": "azizbaba3363",
+      "createdAt": "05.12.2026"
+    },
     {
       "id": "bayi-1796480550444",
       "companyName": "inci kırtasiye",
