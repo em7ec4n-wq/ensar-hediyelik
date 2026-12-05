@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1796464602755",
+      "sku": "ENS-N2HA",
+      "slug": "metal-mostalji-araba-buyuk",
+      "name": "metal mostalji araba büyük",
+      "shortName": "metal mostalji araba büyük",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796464588611-snyrn-444192EB-8DB4-497D-B931-6E7263812C5B.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796464588611-snyrn-444192EB-8DB4-497D-B931-6E7263812C5B.png"
+      ],
+      "imageAlt": "metal mostalji araba büyük (ENS-N2HA)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796464578645",
       "sku": "ENS-Z3ZS",
       "slug": "metal-nostaji-araba",
@@ -22770,7 +22796,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796464579384,
+  "updatedAt": 1796464603471,
   "members": [
     {
       "id": "bayi-1796463687495",
