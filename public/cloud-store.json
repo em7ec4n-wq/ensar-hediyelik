@@ -722,7 +722,7 @@
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 0,
+      "price": 160,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398240561-mo1xp-1df5394f-5ece-4ed9-863c-c1ad66b48b06.jpeg",
@@ -22744,7 +22744,7 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796458274945,
+  "updatedAt": 1796458284895,
   "members": [
     {
       "id": "bayi-1796455893936",
