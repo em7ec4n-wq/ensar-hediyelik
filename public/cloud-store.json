@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796473206529,
+  "updatedAt": 1796473340074,
   "members": [
+    {
+      "id": "bayi-1796473338482",
+      "companyName": "Frigium Hediyelik Eşya",
+      "contactName": "Emine Zeynep Karakol",
+      "phone": "5444729069",
+      "email": "",
+      "city": "Afyon",
+      "password": "Ensar1234",
+      "createdAt": "5.12.2026"
+    },
     {
       "id": "bayi-1796472730115",
       "companyName": "sultan kırtasiye",
