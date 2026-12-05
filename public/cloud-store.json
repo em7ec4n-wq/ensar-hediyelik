@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796465516897,
+  "updatedAt": 1796472732253,
   "members": [
+    {
+      "id": "bayi-1796472730115",
+      "companyName": "sultan kırtasiye",
+      "contactName": "ERDOĞAN",
+      "phone": "5393116707",
+      "email": "",
+      "city": "DİYARBAKIR",
+      "password": "SULTAN21",
+      "createdAt": "05.12.2026"
+    },
     {
       "id": "bayi-1796465510985",
       "companyName": "MY SHOP ERCİŞ",
