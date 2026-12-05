@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796505088907,
+  "updatedAt": 1796507841022,
   "members": [
+    {
+      "id": "bayi-1796507840175",
+      "companyName": "Melike ateş",
+      "contactName": "ATEŞ",
+      "phone": "5555610650",
+      "email": "",
+      "city": "Keçiören",
+      "password": "Toptan121416",
+      "createdAt": "06.12.2026"
+    },
     {
       "id": "bayi-1796505086167",
       "companyName": "Kardelen binbir çeşit",
