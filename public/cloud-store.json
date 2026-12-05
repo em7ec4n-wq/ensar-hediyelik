@@ -22744,8 +22744,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796462816310,
+  "updatedAt": 1796463205945,
   "members": [
+    {
+      "id": "bayi-1796463204867",
+      "companyName": "İpekyolu Çiçekçilik",
+      "contactName": "Serhat onuk",
+      "phone": "5426389578",
+      "email": "",
+      "city": "Şırnak Silopi",
+      "password": "serhat73",
+      "createdAt": "5.12.2026"
+    },
     {
       "id": "bayi-1796462814986",
       "companyName": "Şah",
