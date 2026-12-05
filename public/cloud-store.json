@@ -22796,8 +22796,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796507841022,
+  "updatedAt": 1796508066593,
   "members": [
+    {
+      "id": "bayi-1796508065748",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05555610650",
+      "city": "",
+      "password": "Toptan121416*",
+      "createdAt": "06.12.2026"
+    },
     {
       "id": "bayi-1796507840175",
       "companyName": "Melike ateş",
