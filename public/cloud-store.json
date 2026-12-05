@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796475763293,
+  "updatedAt": 1796476444435,
   "members": [
+    {
+      "id": "bayi-1796476443230",
+      "companyName": "Özen züccaciye",
+      "contactName": "Kava Özen",
+      "phone": "05435298993",
+      "email": "",
+      "city": "Muğla bodrum",
+      "password": "48kava65",
+      "createdAt": "5.12.2026"
+    },
     {
       "id": "bayi-1796474443805",
       "companyName": "fotonil nilhediye",
