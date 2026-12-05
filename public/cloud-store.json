@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796473340074,
+  "updatedAt": 1796474445170,
   "members": [
+    {
+      "id": "bayi-1796474443805",
+      "companyName": "fotonil nilhediye",
+      "contactName": "ahmet özçelik",
+      "phone": "05413322989",
+      "email": "",
+      "city": "merkez",
+      "password": "Ahmetbirkan",
+      "createdAt": "05.12.2026"
+    },
     {
       "id": "bayi-1796473338482",
       "companyName": "Frigium Hediyelik Eşya",
