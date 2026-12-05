@@ -22744,8 +22744,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796458661365,
+  "updatedAt": 1796462079716,
   "members": [
+    {
+      "id": "bayi-1796462078648",
+      "companyName": "Dilek bujiteri oyuncak",
+      "contactName": "Dilek abacı",
+      "phone": "05397251606",
+      "email": "",
+      "city": "Hatay dörtyol",
+      "password": "106703",
+      "createdAt": "5.12.2026"
+    },
     {
       "id": "bayi-1796455893936",
       "companyName": "Toptan Bayi",
