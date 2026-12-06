@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796541705639,
+  "updatedAt": 1796548342336,
   "members": [
+    {
+      "id": "bayi-1796548339727",
+      "companyName": "Nazar hediyelik",
+      "contactName": "Zehra çallı",
+      "phone": "5453341084",
+      "email": "",
+      "city": "Uşak/eşme",
+      "password": "12nazar12",
+      "createdAt": "06.12.2026"
+    },
     {
       "id": "bayi-1796541705137",
       "companyName": "Marina carsı",
