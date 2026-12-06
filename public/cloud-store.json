@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796576463141,
+  "updatedAt": 1796586061684,
   "members": [
+    {
+      "id": "bayi-1796586060124",
+      "companyName": "Arya hediyelik",
+      "contactName": "Hafize Fidan",
+      "phone": "05392430058",
+      "email": "",
+      "city": "Diyarbakır",
+      "password": "Fetih.1453",
+      "createdAt": "6.12.2026"
+    },
     {
       "id": "bayi-1796576462406",
       "companyName": "Toptan Bayi",
