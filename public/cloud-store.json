@@ -22796,8 +22796,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796564894871,
+  "updatedAt": 1796576463141,
   "members": [
+    {
+      "id": "bayi-1796576462406",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05379520050",
+      "city": "",
+      "password": "23122011fA",
+      "createdAt": "06.12.2026"
+    },
     {
       "id": "bayi-1796564892598",
       "companyName": "Florista çiçekçilik",
