@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796586106321,
+  "updatedAt": 1796597454820,
   "members": [
+    {
+      "id": "bayi-1796597453573",
+      "companyName": "Giftora grup hediyelik eşya",
+      "contactName": "Abdulkadir zaman",
+      "phone": "5536563136",
+      "email": "",
+      "city": "Ankara yenimahalle",
+      "password": "Ankara06",
+      "createdAt": "7.12.2026"
+    },
     {
       "id": "bayi-1796586060124",
       "companyName": "Arya hediyelik",
