@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796557900968,
+  "updatedAt": 1796564894871,
   "members": [
+    {
+      "id": "bayi-1796564892598",
+      "companyName": "Florista çiçekçilik",
+      "contactName": "Gizem torunoğulları",
+      "phone": "05537332311",
+      "email": "",
+      "city": "Kocaeli/başişkele",
+      "password": "231190",
+      "createdAt": "6.12.2026"
+    },
     {
       "id": "bayi-1796548339727",
       "companyName": "Nazar hediyelik",
