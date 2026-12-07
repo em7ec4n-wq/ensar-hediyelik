@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796658558681,
+  "updatedAt": 1796659740440,
   "members": [
+    {
+      "id": "bayi-1796659737427",
+      "companyName": "Tuna botanik",
+      "contactName": "Ebru Tuna",
+      "phone": "05071031318",
+      "email": "",
+      "city": "Denizli",
+      "password": "237251",
+      "createdAt": "07.12.2026"
+    },
     {
       "id": "bayi-1796658556322",
       "companyName": "BİZİM KIRTASİYE",
