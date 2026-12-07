@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796628805695,
+  "updatedAt": 1796629931789,
   "members": [
+    {
+      "id": "bayi-1796629930526",
+      "companyName": "Facebook satışı",
+      "contactName": "Esra Sabancı",
+      "phone": "+905464625659",
+      "email": "",
+      "city": "Bursa",
+      "password": "228437esras",
+      "createdAt": "07.12.2026"
+    },
     {
       "id": "bayi-1796628804074",
       "companyName": "CYA ticaret",
