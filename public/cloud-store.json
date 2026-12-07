@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796632066844,
+  "updatedAt": 1796632165996,
   "members": [
+    {
+      "id": "bayi-1796632165048",
+      "companyName": "Romeron Parfüm Hediyelik",
+      "contactName": "İbrahim gültekin",
+      "phone": "5452006066",
+      "email": "",
+      "city": "Afyon",
+      "password": "2006066iG.",
+      "createdAt": "7.12.2026"
+    },
     {
       "id": "bayi-1796632066610",
       "companyName": "SUDELA AKSESUAR",
