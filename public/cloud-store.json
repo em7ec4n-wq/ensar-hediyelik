@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796638051348,
+  "updatedAt": 1796642765244,
   "members": [
+    {
+      "id": "bayi-1796642764147",
+      "companyName": "fotoğraf kırtasiye",
+      "contactName": "melisa elif ata",
+      "phone": "05436620718",
+      "email": "",
+      "city": "Edirne Merkez",
+      "password": "28252825",
+      "createdAt": "07.12.2026"
+    },
     {
       "id": "bayi-1796638047799",
       "companyName": "Ruf Atölye",
