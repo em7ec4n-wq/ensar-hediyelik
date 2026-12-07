@@ -22796,8 +22796,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796629931789,
+  "updatedAt": 1796631890047,
   "members": [
+    {
+      "id": "bayi-1796631888161",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5011211299",
+      "city": "",
+      "password": "Mustafa1",
+      "createdAt": "07.12.2026"
+    },
     {
       "id": "bayi-1796629930526",
       "companyName": "Facebook satışı",
