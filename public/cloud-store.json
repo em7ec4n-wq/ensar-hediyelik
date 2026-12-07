@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796661394839,
+  "updatedAt": 1796662998046,
   "members": [
+    {
+      "id": "bayi-1796662997039",
+      "companyName": "Adıgüzel hediyelik",
+      "contactName": "Berfin adıgüzel",
+      "phone": "05326304822",
+      "email": "",
+      "city": "Edirne merkez",
+      "password": "Berfinmelisa0922.",
+      "createdAt": "7.12.2026"
+    },
     {
       "id": "bayi-1796660215639",
       "companyName": "Altuns aksesuar",
