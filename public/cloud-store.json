@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796636301221,
+  "updatedAt": 1796638051348,
   "members": [
+    {
+      "id": "bayi-1796638047799",
+      "companyName": "Ruf Atölye",
+      "contactName": "Halil Tosun",
+      "phone": "05302200104",
+      "email": "",
+      "city": "İstanbul",
+      "password": "Ruf@tolye2026",
+      "createdAt": "7.12.2026"
+    },
     {
       "id": "bayi-1796632451222",
       "companyName": "Toptan Bayi",
