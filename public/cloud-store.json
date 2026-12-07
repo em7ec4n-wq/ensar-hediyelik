@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796631890047,
+  "updatedAt": 1796632013937,
   "members": [
+    {
+      "id": "bayi-1796632020420",
+      "companyName": "SENON DAYANIKLI TÜKETİM MALLARI SAN.VE TİC.LTD.ŞTİ.",
+      "contactName": "Mehmet Barut",
+      "phone": "05076383838",
+      "email": "",
+      "city": "Büyükçekmece",
+      "password": "369875",
+      "createdAt": "07.12.2026"
+    },
     {
       "id": "bayi-1796631888161",
       "companyName": "Toptan Bayi",
