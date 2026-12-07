@@ -22795,8 +22795,34 @@
       ]
     }
   ],
-  "orders": [],
-  "updatedAt": 1796666618344,
+  "orders": [
+    {
+      "id": "ENS-840502",
+      "createdAt": "2026-12-07T18:07:20.502Z",
+      "customerName": "Ensar kaya",
+      "customerEmail": "",
+      "customerPhone": "5413567162",
+      "address": "Beyazıt mah ağrı",
+      "city": "",
+      "paymentMethod": "havale-eft",
+      "notes": "Havale",
+      "items": [
+        {
+          "productId": "custom-1796396916786",
+          "sku": "ENS-OQQF",
+          "slug": "sevgili-isikli-biploo",
+          "name": "sevgili ışıklı biploo",
+          "quantity": 43,
+          "unitPrice": 250
+        }
+      ],
+      "subtotal": 10750,
+      "shippingFee": 0,
+      "total": 10750,
+      "status": "Yeni"
+    }
+  ],
+  "updatedAt": 1796666840960,
   "members": [
     {
       "id": "bayi-1796665502468",
