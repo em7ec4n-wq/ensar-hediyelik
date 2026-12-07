@@ -22795,33 +22795,8 @@
       ]
     }
   ],
-  "orders": [
-    {
-      "id": "ENS-QA-TEST",
-      "createdAt": "2026-12-07T18:03:33.294Z",
-      "customerName": "QA Test",
-      "customerEmail": "",
-      "customerPhone": "05000000000",
-      "address": "Test Adres",
-      "city": "",
-      "paymentMethod": "kapida-odeme",
-      "items": [
-        {
-          "productId": "prod-541",
-          "sku": "ENS-KP-541",
-          "slug": "astronot-kabartmali-porselen-kupa",
-          "name": "Test Kupa",
-          "quantity": 1,
-          "unitPrice": 5000
-        }
-      ],
-      "subtotal": 5000,
-      "shippingFee": 0,
-      "total": 5000,
-      "status": "Yeni"
-    }
-  ],
-  "updatedAt": 1796666614683,
+  "orders": [],
+  "updatedAt": 1796666618344,
   "members": [
     {
       "id": "bayi-1796665502468",
