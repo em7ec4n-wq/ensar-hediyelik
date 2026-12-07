@@ -22796,15 +22796,14 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796642765244,
+  "updatedAt": 1796643015750,
   "members": [
     {
-      "id": "bayi-1796642764147",
-      "companyName": "fotoğraf kırtasiye",
-      "contactName": "melisa elif ata",
+      "id": "bayi-1796643014846",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
       "phone": "05436620718",
-      "email": "",
-      "city": "Edirne Merkez",
+      "city": "",
       "password": "28252825",
       "createdAt": "07.12.2026"
     },
