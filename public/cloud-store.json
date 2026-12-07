@@ -22796,8 +22796,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796662998046,
+  "updatedAt": 1796665503591,
   "members": [
+    {
+      "id": "bayi-1796665502468",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5308330068",
+      "city": "",
+      "password": "tuba2525",
+      "createdAt": "7.12.2026"
+    },
     {
       "id": "bayi-1796662997039",
       "companyName": "Adıgüzel hediyelik",
