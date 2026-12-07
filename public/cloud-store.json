@@ -22796,8 +22796,18 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796659740440,
+  "updatedAt": 1796660217273,
   "members": [
+    {
+      "id": "bayi-1796660215639",
+      "companyName": "Altuns aksesuar",
+      "contactName": "Berivan altun",
+      "phone": "5306850519",
+      "email": "",
+      "city": "Hakkari",
+      "password": "11Gzt15.",
+      "createdAt": "07.12.2026"
+    },
     {
       "id": "bayi-1796659737427",
       "companyName": "Tuna botanik",
