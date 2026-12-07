@@ -22796,8 +22796,17 @@
     }
   ],
   "orders": [],
-  "updatedAt": 1796644800989,
+  "updatedAt": 1796646165059,
   "members": [
+    {
+      "id": "bayi-1796646162857",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5434704971",
+      "city": "",
+      "password": "",
+      "createdAt": "7.12.2026"
+    },
     {
       "id": "bayi-1796644799663",
       "companyName": "ŞIKIRDAK AKSESUAR",
