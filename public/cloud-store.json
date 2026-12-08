@@ -22895,8 +22895,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796744280080,
+  "updatedAt": 1796745025983,
   "members": [
+    {
+      "id": "bayi-1796745024554",
+      "companyName": "Alaplı Japon Pazarı",
+      "contactName": "Yaşar açevik",
+      "phone": "05325111767",
+      "email": "",
+      "city": "Zonguldak",
+      "password": "Berkan67",
+      "createdAt": "8.12.2026"
+    },
     {
       "id": "bayi-1796744279050",
       "companyName": "Gönül çiçekçilik",
