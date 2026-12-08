@@ -22895,8 +22895,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796727057906,
+  "updatedAt": 1796733528377,
   "members": [
+    {
+      "id": "bayi-1796733527323",
+      "companyName": "Hokkabas tasarım aksesuar",
+      "contactName": "Neslihan eldemir",
+      "phone": "5326557745",
+      "email": "",
+      "city": "İstanbul",
+      "password": "ensarhediyelik",
+      "createdAt": "8.12.2026"
+    },
     {
       "id": "bayi-1796727056704",
       "companyName": "Toptan Bayi",
