@@ -22895,8 +22895,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796742844434,
+  "updatedAt": 1796744280080,
   "members": [
+    {
+      "id": "bayi-1796744279050",
+      "companyName": "Gönül çiçekçilik",
+      "contactName": "Behlül kılınç",
+      "phone": "05364925458",
+      "email": "",
+      "city": "Gökçebey",
+      "password": "HU95Be12.",
+      "createdAt": "8.12.2026"
+    },
     {
       "id": "bayi-1796742843288",
       "companyName": "Deniz Butik",
