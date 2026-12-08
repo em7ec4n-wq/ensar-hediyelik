@@ -23743,8 +23743,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796760887674,
+  "updatedAt": 1796763618964,
   "members": [
+    {
+      "id": "bayi-1796763614972",
+      "companyName": "Malatya ANKA Çiçek Evi",
+      "contactName": "Ebru Kaplan",
+      "phone": "5536344444",
+      "email": "",
+      "city": "Battalgazi",
+      "password": "327844",
+      "createdAt": "09.12.2026"
+    },
     {
       "id": "bayi-1796760886742",
       "companyName": "Mon amours",
