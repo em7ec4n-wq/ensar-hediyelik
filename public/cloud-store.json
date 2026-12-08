@@ -22895,8 +22895,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796747528031,
+  "updatedAt": 1796750826747,
   "members": [
+    {
+      "id": "bayi-1796750825522",
+      "companyName": "Kaktüs Accessories",
+      "contactName": "Berkay erdem",
+      "phone": "05466709222",
+      "email": "",
+      "city": "Çorum/merkez",
+      "password": "192219",
+      "createdAt": "8.12.2026"
+    },
     {
       "id": "bayi-1796747525873",
       "companyName": "Toptan Bayi",
