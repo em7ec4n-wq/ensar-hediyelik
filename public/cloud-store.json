@@ -22797,6 +22797,79 @@
   ],
   "orders": [
     {
+      "id": "ENS-663075",
+      "createdAt": "2026-12-08T07:41:03.076Z",
+      "customerName": "Servet cengiz",
+      "customerEmail": "",
+      "customerPhone": "05416966165",
+      "address": "Camikebir mah Vanyolu caddesi takılove erçiş Van",
+      "city": "",
+      "paymentMethod": "havale-eft",
+      "notes": "Havale",
+      "items": [
+        {
+          "productId": "custom-1795792842975",
+          "sku": "ENS-3SQI",
+          "slug": "365-gun-ask-sozleri",
+          "name": "365 gün aşk sözleri",
+          "quantity": 4,
+          "unitPrice": 45
+        },
+        {
+          "productId": "custom-1795945547767",
+          "sku": "ENS-N37K",
+          "slug": "denge-balansii-toplu",
+          "name": "denge balansıı toplu",
+          "quantity": 6,
+          "unitPrice": 85
+        },
+        {
+          "productId": "custom-1795945395298",
+          "sku": "ENS-S1YH",
+          "slug": "gold-denge-balansi-2",
+          "name": "gold denge balansı 2",
+          "quantity": 4,
+          "unitPrice": 225
+        },
+        {
+          "productId": "custom-1795885024029",
+          "sku": "ENS-NMD5",
+          "slug": "aynali-denge-balans-topu-kck",
+          "name": "aynalı denge balans topu kçk",
+          "quantity": 6,
+          "unitPrice": 175
+        },
+        {
+          "productId": "custom-1795884785201",
+          "sku": "ENS-99IH",
+          "slug": "isikli-denge-balans-topu-orta",
+          "name": "ışıklı denge balans topu orta",
+          "quantity": 4,
+          "unitPrice": 240
+        },
+        {
+          "productId": "custom-1795615469104",
+          "sku": "ENS-24L6",
+          "slug": "isikli-cicek-buketi-2",
+          "name": "ışıklı çiçek buketi",
+          "quantity": 2,
+          "unitPrice": 250
+        },
+        {
+          "productId": "custom-1795531071454",
+          "sku": "ENS-B461",
+          "slug": "mini-atli-karinca",
+          "name": "Mini atlı karınca",
+          "quantity": 10,
+          "unitPrice": 150
+        }
+      ],
+      "subtotal": 5600,
+      "shippingFee": 0,
+      "total": 5600,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-840502",
       "createdAt": "2026-12-07T18:07:20.502Z",
       "customerName": "Ensar kaya",
@@ -22822,7 +22895,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796712459470,
+  "updatedAt": 1796715663514,
   "members": [
     {
       "id": "bayi-1796712458255",
