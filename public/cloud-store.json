@@ -22797,6 +22797,454 @@
   ],
   "orders": [
     {
+      "id": "ENS-201082",
+      "createdAt": "2026-12-08T18:56:41.082Z",
+      "customerName": "Jumbo avm",
+      "customerEmail": "",
+      "customerPhone": "05439128336",
+      "address": "Merkez mahallesi fındıkpınarı caddesi no:49/b gamze 6 sitesi jumbo avm mezitli/mersin",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "yilbasi-mf-140",
+          "sku": "MF-140",
+          "slug": "noel-baba-hareketli-mf-140",
+          "name": "Noel Baba Hareketli",
+          "quantity": 6,
+          "unitPrice": 1250
+        },
+        {
+          "productId": "yilbasi-mf-150",
+          "sku": "MF-150",
+          "slug": "noel-baba-parasut-hareketli-mf-150",
+          "name": "Noel Baba Paraşüt Hareketli",
+          "quantity": 4,
+          "unitPrice": 950
+        },
+        {
+          "productId": "custom-1795444762404",
+          "sku": "ENS-62403",
+          "slug": "kahverengi-fermuarli-penguen-26-cm-ens-62403",
+          "name": "Kahverengi fermuarlı penguen 26 cm",
+          "quantity": 3,
+          "unitPrice": 305
+        },
+        {
+          "productId": "yilbasi-yj25-174",
+          "sku": "YJ25-174",
+          "slug": "yilbasi-gozluk-yj25-174",
+          "name": "Yılbaşı Gözlük paket 12 li",
+          "quantity": 2,
+          "unitPrice": 1120
+        },
+        {
+          "productId": "yilbasi-yj25-227",
+          "sku": "YJ25-227",
+          "slug": "yilbasi-tac-yj25-227",
+          "name": "Yılbaşı Taç paket 12 adet",
+          "quantity": 1,
+          "unitPrice": 1120
+        },
+        {
+          "productId": "yilbasi-dy-349016",
+          "sku": "DY-349016",
+          "slug": "pelus-biblo-30-22-dy-349016",
+          "name": "Peluş Biblo 30*22",
+          "quantity": 4,
+          "unitPrice": 975
+        },
+        {
+          "productId": "yilbasi-ckk219abc",
+          "sku": "CKK219ABC",
+          "slug": "pelus-biblo-35-cm-ckk219abc",
+          "name": "Peluş Biblo 35 Cm",
+          "quantity": 1,
+          "unitPrice": 1000
+        },
+        {
+          "productId": "yilbasi-bt25403abc",
+          "sku": "BT25403ABC",
+          "slug": "pelus-biblo-35cm-bt25403abc",
+          "name": "Peluş Biblo 35Cm",
+          "quantity": 1,
+          "unitPrice": 1000
+        },
+        {
+          "productId": "yilbasi-9103-001",
+          "sku": "9103-001",
+          "slug": "yilbasi-sapka-yaldizli-9103-001",
+          "name": "Yılbaşı Şapka Yaldızlı paket 12 li",
+          "quantity": 2,
+          "unitPrice": 840
+        },
+        {
+          "productId": "yilbasi-9104-15cm",
+          "sku": "9104-15CM",
+          "slug": "kizakli-noel-baba-9104-15cm",
+          "name": "Kızaklı Noel Baba",
+          "quantity": 6,
+          "unitPrice": 288
+        },
+        {
+          "productId": "yilbasi-cm48-2",
+          "sku": "CM48-2",
+          "slug": "cuce-biblo-48cm-cm48-2",
+          "name": "Cüce Biblo 48Cm",
+          "quantity": 6,
+          "unitPrice": 375
+        },
+        {
+          "productId": "yilbasi-9104-15cm-2",
+          "sku": "9104-15CM-2",
+          "slug": "bankli-noel-baba-9104-15cm-2",
+          "name": "Banklı Noel Baba",
+          "quantity": 6,
+          "unitPrice": 288
+        },
+        {
+          "productId": "yilbasi-7337-l",
+          "sku": "7337 L",
+          "slug": "karton-canta-40-30-7337-l",
+          "name": "Karton Çanta 40*30",
+          "quantity": 10,
+          "unitPrice": 49.5
+        },
+        {
+          "productId": "yilbasi-7337-s",
+          "sku": "7337 S",
+          "slug": "karton-canta-23-18-7337-s",
+          "name": "Karton Çanta 23*18",
+          "quantity": 10,
+          "unitPrice": 27.8
+        },
+        {
+          "productId": "yilbasi-7349-m",
+          "sku": "7349 M",
+          "slug": "karton-canta-32-26-7349-m",
+          "name": "Karton Çanta 32*26 paket 12 li",
+          "quantity": 1,
+          "unitPrice": 480
+        },
+        {
+          "productId": "yilbasi-hq241300-12",
+          "sku": "HQ241300-12",
+          "slug": "noel-baba-30cm-hq241300-12",
+          "name": "Noel Baba 30Cm",
+          "quantity": 1,
+          "unitPrice": 1300
+        },
+        {
+          "productId": "yilbasi-hq241295a-12",
+          "sku": "HQ241295A-12",
+          "slug": "noel-baba-30cm-hq241295a-12",
+          "name": "Noel Baba 30Cm",
+          "quantity": 1,
+          "unitPrice": 1300
+        },
+        {
+          "productId": "yilbasi-mf-10",
+          "sku": "MF-10",
+          "slug": "tirmanan-noel-baba-mf-10",
+          "name": "Tırmanan Noel Baba",
+          "quantity": 6,
+          "unitPrice": 855
+        },
+        {
+          "productId": "yilbasi-mf-40",
+          "sku": "MF-40",
+          "slug": "kardan-adam-silikon-isik-14-cm-mf-40",
+          "name": "Kardan Adam Silikon Işık 14 Cm",
+          "quantity": 18,
+          "unitPrice": 99
+        },
+        {
+          "productId": "yilbasi-mf-90",
+          "sku": "MF-90",
+          "slug": "cam-agaci-hareketli-mf-90",
+          "name": "Çam Ağacı Hareketli",
+          "quantity": 10,
+          "unitPrice": 550
+        },
+        {
+          "productId": "yilbasi-mf-110",
+          "sku": "MF-110",
+          "slug": "cam-agaci-hareketli-mf-110",
+          "name": "Çam Ağacı Hareketli",
+          "quantity": 10,
+          "unitPrice": 495
+        },
+        {
+          "productId": "yilbasi-mf-130",
+          "sku": "MF-130",
+          "slug": "noel-baba-hareketli-mf-130",
+          "name": "Noel Baba Hareketli",
+          "quantity": 3,
+          "unitPrice": 1050
+        },
+        {
+          "productId": "yilbasi-mf-250",
+          "sku": "MF-250",
+          "slug": "noel-baba-merdivenli-mf-250",
+          "name": "Noel Baba Merdivenli",
+          "quantity": 1,
+          "unitPrice": 800
+        },
+        {
+          "productId": "yilbasi-6074-1",
+          "sku": "6074-1",
+          "slug": "yilbasi-isik-2-5-metre-6074-1",
+          "name": "Yılbaşı Işık 2.5 Metre",
+          "quantity": 10,
+          "unitPrice": 260
+        },
+        {
+          "productId": "yilbasi-6074-2",
+          "sku": "6074-2",
+          "slug": "yilbasi-isik-6074-2",
+          "name": "Yılbaşı Işık",
+          "quantity": 5,
+          "unitPrice": 260
+        },
+        {
+          "productId": "yilbasi-9104-30cm",
+          "sku": "9104-30CM",
+          "slug": "noel-baba-9104-30cm",
+          "name": "Noel Baba",
+          "quantity": 1,
+          "unitPrice": 1100
+        },
+        {
+          "productId": "yilbasi-9104-15cm-1",
+          "sku": "9104-15CM-1",
+          "slug": "kizakli-noel-baba-9104-15cm-1",
+          "name": "Kızaklı Noel Baba",
+          "quantity": 5,
+          "unitPrice": 288
+        },
+        {
+          "productId": "yilbasi-9104-18cm",
+          "sku": "9104-18CM",
+          "slug": "kizakli-noel-baba-9104-18cm",
+          "name": "Kızaklı Noel Baba",
+          "quantity": 5,
+          "unitPrice": 300
+        },
+        {
+          "productId": "yilbasi-fd2250",
+          "sku": "FD2250",
+          "slug": "yilbasi-sulu-biblo-fd2250",
+          "name": "Yılbaşı Sulu Biblo",
+          "quantity": 3,
+          "unitPrice": 399
+        },
+        {
+          "productId": "yilbasi-fd003-2",
+          "sku": "FD003-2",
+          "slug": "yilbasi-sulu-biblo-fd003-2",
+          "name": "Yılbaşı Sulu Biblo",
+          "quantity": 2,
+          "unitPrice": 370
+        },
+        {
+          "productId": "yilbasi-fd2208",
+          "sku": "FD2208",
+          "slug": "yilbasi-sulu-biblo-fd2208",
+          "name": "Yılbaşı Sulu Biblo",
+          "quantity": 2,
+          "unitPrice": 442
+        },
+        {
+          "productId": "yilbasi-xhs22007",
+          "sku": "XHS22007",
+          "slug": "seramik-biblo-xhs22007",
+          "name": "Seramik Biblo",
+          "quantity": 4,
+          "unitPrice": 212
+        },
+        {
+          "productId": "yilbasi-xhs24006",
+          "sku": "XHS24006",
+          "slug": "seramik-isikli-biblo-xhs24006",
+          "name": "Seramik Işıklı Biblo",
+          "quantity": 4,
+          "unitPrice": 408
+        },
+        {
+          "productId": "yilbasi-xhs24010",
+          "sku": "XHS24010",
+          "slug": "seramik-isikli-biblo-xhs24010",
+          "name": "Seramik Işıklı Biblo",
+          "quantity": 4,
+          "unitPrice": 385
+        },
+        {
+          "productId": "yilbasi-xhs24015",
+          "sku": "XHS24015",
+          "slug": "seramik-isikli-biblo-xhs24015",
+          "name": "Seramik Işıklı Biblo",
+          "quantity": 2,
+          "unitPrice": 600
+        },
+        {
+          "productId": "yilbasi-xhs24026",
+          "sku": "XHS24026",
+          "slug": "seramik-isikli-biblo-xhs24026",
+          "name": "Seramik Işıklı Biblo",
+          "quantity": 6,
+          "unitPrice": 350
+        },
+        {
+          "productId": "yilbasi-ylb-327",
+          "sku": "YLB-327",
+          "slug": "seramik-isikli-biblo-ylb-327",
+          "name": "Seramik Işıklı Biblo",
+          "quantity": 6,
+          "unitPrice": 408
+        },
+        {
+          "productId": "yilbasi-2360x",
+          "sku": "2360X",
+          "slug": "yilbasi-puskurtmeli-kar-kuresi-2360x",
+          "name": "Yılbaşı Püskürtmeli Kar Küresi",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "yilbasi-jm2136c",
+          "sku": "JM2136C",
+          "slug": "yilbasi-puskurtmeli-kar-kuresi-jm2136c",
+          "name": "Yılbaşı Püskürtmeli Kar Küresi",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "yilbasi-jm2206c",
+          "sku": "JM2206C",
+          "slug": "yilbasi-puskurtmeli-kar-kuresi-jm2206c",
+          "name": "Yılbaşı Püskürtmeli Kar Küresi",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "yilbasi-2022c",
+          "sku": "2022C",
+          "slug": "yilbasi-puskurtmeli-kar-kuresi-2022c",
+          "name": "Yılbaşı Püskürtmeli Kar Küresi",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "yilbasi-2021-3",
+          "sku": "2021--3",
+          "slug": "yilbasi-orta-kure-2021-3",
+          "name": "Yılbaşı Orta Küre",
+          "quantity": 1,
+          "unitPrice": 545
+        },
+        {
+          "productId": "yilbasi-2022-3",
+          "sku": "2022--3",
+          "slug": "yilbasi-orta-kure-2022-3",
+          "name": "Yılbaşı Orta Küre",
+          "quantity": 1,
+          "unitPrice": 545
+        },
+        {
+          "productId": "yilbasi-jm2206y",
+          "sku": "JM2206Y",
+          "slug": "yilbasi-orta-kure-jm2206y",
+          "name": "Yılbaşı Orta Küre",
+          "quantity": 1,
+          "unitPrice": 545
+        },
+        {
+          "productId": "yilbasi-jm2208y",
+          "sku": "JM2208Y",
+          "slug": "yilbasi-orta-kure-jm2208y",
+          "name": "Yılbaşı Orta Küre",
+          "quantity": 1,
+          "unitPrice": 545
+        },
+        {
+          "productId": "yilbasi-jm2207y",
+          "sku": "JM2207Y",
+          "slug": "yilbasi-orta-kure-jm2207y",
+          "name": "Yılbaşı Orta Küre",
+          "quantity": 1,
+          "unitPrice": 545
+        },
+        {
+          "productId": "yilbasi-jhsd80-39",
+          "sku": "JHSD80-39",
+          "slug": "yilbasi-orta-kure-jhsd80-39",
+          "name": "Yılbaşı Orta Küre",
+          "quantity": 1,
+          "unitPrice": 545
+        },
+        {
+          "productId": "yilbasi-jhsd80-13",
+          "sku": "JHSD80-13",
+          "slug": "yilbasi-orta-kure-jhsd80-13",
+          "name": "Yılbaşı Orta Küre",
+          "quantity": 1,
+          "unitPrice": 545
+        },
+        {
+          "productId": "custom-1795458156456",
+          "sku": "01",
+          "slug": "isikli-star-master",
+          "name": "Işıklı Star master",
+          "quantity": 3,
+          "unitPrice": 165
+        },
+        {
+          "productId": "custom-1795793793232",
+          "sku": "ENS-YT9M",
+          "slug": "isikli-minik-civciv",
+          "name": "ışıklı minik civciv",
+          "quantity": 10,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795793873561",
+          "sku": "ENS-W3S6",
+          "slug": "pls-isikli-panda",
+          "name": "pls ışıklı panda",
+          "quantity": 5,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795794078173",
+          "sku": "ENS-C1N7",
+          "slug": "pls-isikli-lamba",
+          "name": "pls ışıklı lamba",
+          "quantity": 6,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795795799280",
+          "sku": "ENS-OWFP",
+          "slug": "silikpn-panda-lamba",
+          "name": "silikpn panda lamba",
+          "quantity": 2,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1795795845356",
+          "sku": "ENS-INZ9",
+          "slug": "silikon-civciv-lamba",
+          "name": "silikon civciv lamba",
+          "quantity": 2,
+          "unitPrice": 300
+        }
+      ],
+      "subtotal": 84620,
+      "shippingFee": 0,
+      "total": 84620,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-663075",
       "createdAt": "2026-12-08T07:41:03.076Z",
       "customerName": "Servet cengiz",
@@ -22895,7 +23343,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796753466039,
+  "updatedAt": 1796756201645,
   "members": [
     {
       "id": "bayi-1796753457909",
