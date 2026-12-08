@@ -23743,8 +23743,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796756206884,
+  "updatedAt": 1796757145961,
   "members": [
+    {
+      "id": "bayi-1796757141891",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05432430045",
+      "city": "",
+      "password": "sametsemih",
+      "createdAt": "08.12.2026"
+    },
     {
       "id": "bayi-1796745024554",
       "companyName": "Alaplı Japon Pazarı",
