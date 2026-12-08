@@ -22822,8 +22822,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796667629601,
+  "updatedAt": 1796712459470,
   "members": [
+    {
+      "id": "bayi-1796712458255",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05050491398",
+      "city": "",
+      "password": "alfakırtasiye",
+      "createdAt": "8.12.2026"
+    },
     {
       "id": "bayi-1796667628514",
       "companyName": "Tolga ambalaj",
