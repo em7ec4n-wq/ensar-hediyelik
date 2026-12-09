@@ -23743,8 +23743,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796804008335,
+  "updatedAt": 1796808899693,
   "members": [
+    {
+      "id": "bayi-1796808897898",
+      "companyName": "Hediyelik Eşya",
+      "contactName": "Sebahat yücesoy",
+      "phone": "5333230578",
+      "email": "",
+      "city": "SİVAS",
+      "password": "16061986",
+      "createdAt": "09.12.2026"
+    },
     {
       "id": "bayi-1796804005923",
       "companyName": "Süslü aksesuar",
