@@ -22797,6 +22797,87 @@
   ],
   "orders": [
     {
+      "id": "ENS-969967",
+      "createdAt": "2026-12-09T17:22:49.967Z",
+      "customerName": "Fahriye yumuşak",
+      "customerEmail": "",
+      "customerPhone": "5376985849",
+      "address": "Hacıhasanlı mahallesi Kalealtı caddesi Ulu Cami arkası Baharatçılar yanı 13/F hünkar süs",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "notes": "İban",
+      "items": [
+        {
+          "productId": "yilbasi-150cm230t",
+          "sku": "150CM230T",
+          "slug": "cam-agaci-150-cm-150cm230t",
+          "name": "Çam Ağaçı 150 Cm",
+          "quantity": 2,
+          "unitPrice": 750
+        },
+        {
+          "productId": "yilbasi-120cm100t",
+          "sku": "120CM100T",
+          "slug": "cam-agaci-120-cm-120cm100t",
+          "name": "Çam Ağaçı 120 Cm",
+          "quantity": 2,
+          "unitPrice": 320
+        },
+        {
+          "productId": "yilbasi-180cm450t",
+          "sku": "180CM450T",
+          "slug": "cam-agaci-180-cm-180cm450t",
+          "name": "Çam Ağaçı 180 Cm",
+          "quantity": 1,
+          "unitPrice": 1490
+        },
+        {
+          "productId": "yilbasi-6074-1",
+          "sku": "6074-1",
+          "slug": "yilbasi-isik-2-5-metre-6074-1",
+          "name": "Yılbaşı Işık 2.5 Metre",
+          "quantity": 1,
+          "unitPrice": 260
+        },
+        {
+          "productId": "yilbasi-emn-1001",
+          "sku": "EMN-1001",
+          "slug": "isik-emn-1001",
+          "name": "Işık",
+          "quantity": 2,
+          "unitPrice": 185
+        },
+        {
+          "productId": "custom-1796398036677",
+          "sku": "ENS-AZ9R",
+          "slug": "led-isikli-yildiz-perde",
+          "name": "led ışıklı yıldız perde",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796398003213",
+          "sku": "ENS-LZYY",
+          "slug": "led-isik-perde",
+          "name": "led ışık perde",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1795793178247",
+          "sku": "ENS-0KIY",
+          "slug": "10-lu-kalp-kutu",
+          "name": "10 lu kalp kutu",
+          "quantity": 1,
+          "unitPrice": 850
+        }
+      ],
+      "subtotal": 5710,
+      "shippingFee": 0,
+      "total": 5710,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-201082",
       "createdAt": "2026-12-08T18:56:41.082Z",
       "customerName": "Jumbo avm",
@@ -23743,7 +23824,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796835539755,
+  "updatedAt": 1796836970391,
   "members": [
     {
       "id": "bayi-1796835538790",
