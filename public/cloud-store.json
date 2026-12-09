@@ -22797,6 +22797,177 @@
   ],
   "orders": [
     {
+      "id": "ENS-181184",
+      "createdAt": "2026-12-09T20:13:01.184Z",
+      "customerName": "Funda değirmenci",
+      "customerEmail": "",
+      "customerPhone": "05432300589",
+      "address": "İsmet paşa mahallesi vali fahri Yücel Sokak no 12/D",
+      "city": "",
+      "paymentMethod": "havale-eft",
+      "notes": "Havale",
+      "items": [
+        {
+          "productId": "yilbasi-6169-02",
+          "sku": "6169-02",
+          "slug": "yilbasi-agac-susu-6169-02",
+          "name": "Yılbaşı Ağaç Süsü",
+          "quantity": 10,
+          "unitPrice": 77
+        },
+        {
+          "productId": "yilbasi-6169-03",
+          "sku": "6169-03",
+          "slug": "yilbasi-agac-susu-6169-03",
+          "name": "Yılbaşı Ağaç Süsü",
+          "note": "Karışık",
+          "quantity": 6,
+          "unitPrice": 89
+        },
+        {
+          "productId": "yilbasi-yj25-248",
+          "sku": "YJ25-248",
+          "slug": "yilbasi-tac-yj25-248",
+          "name": "Yılbaşı Taç",
+          "quantity": 3,
+          "unitPrice": 99
+        },
+        {
+          "productId": "yilbasi-mf-10",
+          "sku": "MF-10",
+          "slug": "tirmanan-noel-baba-mf-10",
+          "name": "Tırmanan Noel Baba",
+          "quantity": 1,
+          "unitPrice": 855
+        },
+        {
+          "productId": "yilbasi-b4-9209-68",
+          "sku": "B4-9209-68",
+          "slug": "yilbasi-pls-fanus-b4-9209-68",
+          "name": "Yılbaşı Pls.Fanus",
+          "quantity": 2,
+          "unitPrice": 280
+        },
+        {
+          "productId": "yilbasi-6961-01",
+          "sku": "6961-01",
+          "slug": "yilbasi-kozalak-mum-6961-01",
+          "name": "Yılbaşı Kozalak Mum",
+          "quantity": 7,
+          "unitPrice": 153
+        },
+        {
+          "productId": "yilbasi-6961-02",
+          "sku": "6961-02",
+          "slug": "yilbasi-kozalak-mum-6961-02",
+          "name": "Yılbaşı Kozalak Mum",
+          "quantity": 7,
+          "unitPrice": 153
+        },
+        {
+          "productId": "yilbasi-6961-14",
+          "sku": "6961-14",
+          "slug": "yilbasi-teneke-mum-b-6961-14",
+          "name": "Yılbaşı Teneke Mum B.",
+          "note": "Karışık",
+          "quantity": 7,
+          "unitPrice": 85
+        },
+        {
+          "productId": "custom-1795793145736",
+          "sku": "ENS-DC1R",
+          "slug": "10-lu-kare-kuru",
+          "name": "10 lu kare kuru",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "custom-1796398003213",
+          "sku": "ENS-LZYY",
+          "slug": "led-isik-perde",
+          "name": "led ışık perde",
+          "quantity": 3,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796398036677",
+          "sku": "ENS-AZ9R",
+          "slug": "led-isikli-yildiz-perde",
+          "name": "led ışıklı yıldız perde",
+          "quantity": 3,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796398148946",
+          "sku": "ENS-ZR4Z",
+          "slug": "3-metre-sarkit-led",
+          "name": "3 metre sarkıt led dış mekan",
+          "quantity": 1,
+          "unitPrice": 750
+        },
+        {
+          "productId": "custom-1796398179538",
+          "sku": "ENS-JV7X",
+          "slug": "yeni-yil-top-led",
+          "name": "yeni yıl top led",
+          "quantity": 1,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796398205687",
+          "sku": "ENS-37XE",
+          "slug": "perde",
+          "name": "peri led",
+          "quantity": 3,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1796400615962",
+          "sku": "ENS-Y6CZ",
+          "slug": "donen-mumluk2",
+          "name": "dönen mumluk2",
+          "quantity": 4,
+          "unitPrice": 165
+        },
+        {
+          "productId": "custom-1796400705107",
+          "sku": "ENS-0TYL",
+          "slug": "donen-mumluk-5",
+          "name": "dönen mumluk 5",
+          "quantity": 2,
+          "unitPrice": 165
+        },
+        {
+          "productId": "custom-1796400675621",
+          "sku": "ENS-7F7Q",
+          "slug": "donen-mumluk-4",
+          "name": "dönen mumluk 4",
+          "quantity": 2,
+          "unitPrice": 165
+        },
+        {
+          "productId": "custom-1795793005582",
+          "sku": "ENS-Y92K",
+          "slug": "kuru-guk",
+          "name": "kuru gük",
+          "quantity": 8,
+          "unitPrice": 30
+        },
+        {
+          "productId": "custom-1795619030590",
+          "sku": "ENS-R65J",
+          "slug": "kristal-lux-lamba",
+          "name": "kristal lüx lamba",
+          "quantity": 2,
+          "unitPrice": 275
+        }
+      ],
+      "subtotal": 12193,
+      "shippingFee": 0,
+      "total": 12193,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-181423",
       "createdAt": "2026-12-09T18:49:41.423Z",
       "customerName": "BURAK IRGAT",
@@ -24201,7 +24372,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796843967363,
+  "updatedAt": 1796847181949,
   "members": [
     {
       "id": "bayi-1796843961024",
