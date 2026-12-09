@@ -23743,8 +23743,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796832691473,
+  "updatedAt": 1796835539755,
   "members": [
+    {
+      "id": "bayi-1796835538790",
+      "companyName": "Hünkar süs malzemeleri",
+      "contactName": "Fahriye yumuşak",
+      "phone": "5376985849",
+      "email": "",
+      "city": "Aksaray",
+      "password": "2027FY.",
+      "createdAt": "9.12.2026"
+    },
     {
       "id": "bayi-1796832690234",
       "companyName": "Toptan Bayi",
