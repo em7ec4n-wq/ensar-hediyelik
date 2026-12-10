@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796920934065,
+  "updatedAt": 1796924860904,
   "members": [
     {
       "id": "bayi-1796918036370",
@@ -25308,7 +25308,62 @@
       "email": "",
       "city": "Denizli/Kale",
       "password": "Kadir123",
-      "createdAt": "10.12.2026"
+      "createdAt": "10.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795789703116",
+          "slug": "selale-5",
+          "sku": "ENS-KMSA",
+          "name": "şelale 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795789685397-3lcnv-IMG_9778.jpeg",
+          "unitPrice": 490,
+          "stock": 99,
+          "quantity": 1,
+          "note": "Bu renk olsun"
+        },
+        {
+          "productId": "custom-1795693060983",
+          "slug": "kucuk-boy-motorlu-stantli-siyah-motor-biblo",
+          "sku": "ENS-QLX7",
+          "name": "Küçük boy motorlu stantlı siyah motor biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795693046668-cntde-3ae2f5ce-42f3-4f73-9cd7-2678b9fa6733.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1,
+          "note": "Bu renk olsun"
+        },
+        {
+          "productId": "custom-1795464181758",
+          "slug": "kalp-el-isitici",
+          "sku": "103",
+          "name": "Kalp el ısıtıcı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795464162281-z4ui5-IMG_9077.jpeg",
+          "unitPrice": 45,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795796418120",
+          "slug": "uyku-arladasi",
+          "sku": "ENS-KNZ8",
+          "name": "uyku arladaşı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796401793-6geby-C37E745C-83D4-41AD-9AEC-4A7F5BE4D67A.png",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 2,
+          "note": "Pembe ve kahve olsun"
+        },
+        {
+          "productId": "custom-1795548798680",
+          "slug": "cift-tarafli-kedi-pelus-25-cm",
+          "sku": "ENS-ANIR",
+          "name": "çift taraflı kedi peluş 25 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795548776040-1mb70-IMG_4618.jpeg",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1796913037149",
