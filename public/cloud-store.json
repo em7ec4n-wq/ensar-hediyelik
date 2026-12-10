@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796916763833,
+  "updatedAt": 1796917330349,
   "members": [
+    {
+      "id": "bayi-1796917330019",
+      "companyName": "Fanusatolyem",
+      "contactName": "Samet emirzeoğlu",
+      "phone": "5616182161",
+      "email": "",
+      "city": "Trabzon",
+      "password": "Samet61*",
+      "createdAt": "10.12.2026"
+    },
     {
       "id": "bayi-1796914076916",
       "companyName": "Duru home",
