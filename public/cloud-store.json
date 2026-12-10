@@ -22797,6 +22797,250 @@
   ],
   "orders": [
     {
+      "id": "ENS-157892",
+      "createdAt": "2026-12-10T11:12:37.892Z",
+      "customerName": "Şenlen giyim",
+      "customerEmail": "",
+      "customerPhone": "5428487972",
+      "address": "Kısmet mah fahretin yıldız cad no39a batman şenlen toptan Sabri toğrap",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "notes": "Emre toğrap",
+      "items": [
+        {
+          "productId": "custom-1796397306326",
+          "sku": "ENS-ONEU",
+          "slug": "sevimli-panda-sallanan-masa-lamba",
+          "name": "sevimli panda sallanan masa lamba",
+          "quantity": 6,
+          "unitPrice": 185
+        },
+        {
+          "productId": "custom-1796397275527",
+          "sku": "ENS-RBIT",
+          "slug": "cocuk-masa-lamba",
+          "name": "çocuk masa lamba",
+          "quantity": 6,
+          "unitPrice": 145
+        },
+        {
+          "productId": "custom-1796397331698",
+          "sku": "ENS-AW8V",
+          "slug": "cocuk-mas-lamba",
+          "name": "çocuk mas lamba",
+          "quantity": 6,
+          "unitPrice": 145
+        },
+        {
+          "productId": "custom-1796398205687",
+          "sku": "ENS-37XE",
+          "slug": "perde",
+          "name": "peri led",
+          "quantity": 16,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1796047487923",
+          "sku": "ENS-Z4Q3",
+          "slug": "sevimli-panda-gece-lambasi-renk-degisir",
+          "name": "sevimli panda gece lambası renk değişir",
+          "quantity": 8,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1795801103021",
+          "sku": "ENS-SXTL",
+          "slug": "sevgili-lux-isikli-ahsap",
+          "name": "sevgili lüx ışıklı ahşap",
+          "quantity": 6,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795794119197",
+          "sku": "ENS-CZJS",
+          "slug": "pls-isikli-lamba-7",
+          "name": "pls ışıklı lamba 7",
+          "quantity": 5,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1796398344962",
+          "sku": "ENS-E0ES",
+          "slug": "isikli-fanus-lale",
+          "name": "ışıklı fanus lale",
+          "quantity": 8,
+          "unitPrice": 220
+        },
+        {
+          "productId": "custom-1795794078173",
+          "sku": "ENS-C1N7",
+          "slug": "pls-isikli-lamba",
+          "name": "pls ışıklı lamba",
+          "quantity": 3,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795794982248",
+          "sku": "ENS-3EQD",
+          "slug": "isikli-silikon-biblo-7",
+          "name": "ışıklı silikon biblo 7",
+          "quantity": 6,
+          "unitPrice": 135
+        },
+        {
+          "productId": "custom-1795795770115",
+          "sku": "ENS-BDOS",
+          "slug": "silikpn-hello-kity-lamba",
+          "name": "silikpn hello kitty lamba",
+          "quantity": 4,
+          "unitPrice": 500
+        },
+        {
+          "productId": "custom-1795531472299",
+          "sku": "003",
+          "slug": "kalpli-yuzuk-kutusu",
+          "name": "Kalpli yüzük kutusu",
+          "quantity": 12,
+          "unitPrice": 100
+        },
+        {
+          "productId": "custom-1795531433863",
+          "sku": "004",
+          "slug": "isikli-kare-yuzuk-kutusu",
+          "name": "Işıklı kare yüzük kutusu",
+          "quantity": 12,
+          "unitPrice": 100
+        },
+        {
+          "productId": "custom-1795458156456",
+          "sku": "01",
+          "slug": "isikli-star-master",
+          "name": "Işıklı Star master",
+          "quantity": 10,
+          "unitPrice": 165
+        },
+        {
+          "productId": "custom-1795793937237",
+          "sku": "ENS-BM60",
+          "slug": "pls-isikli-lamba3",
+          "name": "pls ışıklı lamba3",
+          "quantity": 4,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1796227005964",
+          "sku": "ENS-AYIX",
+          "slug": "erkek-set",
+          "name": "erkek set",
+          "quantity": 4,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796226947927",
+          "sku": "ENS-0GPJ",
+          "slug": "erkek-lux-set",
+          "name": "erkek lüx set",
+          "quantity": 4,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796225153727",
+          "sku": "ENS-ZRME",
+          "slug": "lux-saatli-set",
+          "name": "lüx saatli set",
+          "quantity": 4,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1795796418120",
+          "sku": "ENS-KNZ8",
+          "slug": "uyku-arladasi",
+          "name": "uyku arladaşı",
+          "quantity": 4,
+          "unitPrice": 375
+        },
+        {
+          "productId": "custom-1795547694295",
+          "sku": "ENS-85RR",
+          "slug": "avokado-pelus-55-cm",
+          "name": "avokado peluş 55 cm",
+          "quantity": 4,
+          "unitPrice": 265
+        },
+        {
+          "productId": "custom-1795547346625",
+          "sku": "ENS-VA5M",
+          "slug": "zurafa-pelus-100-cm",
+          "name": "zürafa peluş 100 cm",
+          "note": "Karışık renk",
+          "quantity": 4,
+          "unitPrice": 435
+        },
+        {
+          "productId": "custom-1795467655459",
+          "sku": "ENS-FSYG",
+          "slug": "salas-pelus-ayicik-160-cm",
+          "name": "Salaş peluş ayıcık 🧸 160 cm",
+          "note": "Karışık renk",
+          "quantity": 6,
+          "unitPrice": 1350
+        },
+        {
+          "productId": "custom-1795445166187",
+          "sku": "ENS-66186",
+          "slug": "sempatik-esek-kirmizi-pelus-27-cm-ens-66186",
+          "name": "Sempatik eşek kırmızı peluş 27 cm",
+          "quantity": 4,
+          "unitPrice": 295
+        },
+        {
+          "productId": "custom-1795445214917",
+          "sku": "ENS-14917",
+          "slug": "sempatik-esek-pelus-pembe-27-cm-ens-14917",
+          "name": "Sempatik eşek peluş pembe 27 cm",
+          "quantity": 2,
+          "unitPrice": 295
+        },
+        {
+          "productId": "custom-1795446414621",
+          "sku": "ENS-14620",
+          "slug": "gri-yavrulu-fil-pelus-55-cm-ens-14620",
+          "name": "Gri yavrulu fil  peluş 55 cm",
+          "quantity": 4,
+          "unitPrice": 535
+        },
+        {
+          "productId": "custom-1795466865827",
+          "sku": "022",
+          "slug": "metal-kumbara",
+          "name": "Metal kumbara",
+          "quantity": 12,
+          "unitPrice": 155
+        },
+        {
+          "productId": "custom-1796319009904",
+          "sku": "ENS-CK0Q",
+          "slug": "bayan-set",
+          "name": "bayan set",
+          "quantity": 4,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1795793466656",
+          "sku": "ENS-XKUX",
+          "slug": "taraftar-kupa-koli-60-adetli",
+          "name": "taraftar kupa koli 60 adetli",
+          "note": "Karışık olaun",
+          "quantity": 1,
+          "unitPrice": 5400
+        }
+      ],
+      "subtotal": 48910,
+      "shippingFee": 0,
+      "total": 48910,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-650406",
       "createdAt": "2026-12-10T08:34:10.406Z",
       "customerName": "hedef kırtasiye",
@@ -24977,7 +25221,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796899642535,
+  "updatedAt": 1796901158535,
   "members": [
     {
       "id": "bayi-1796899537022",
