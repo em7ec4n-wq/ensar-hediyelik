@@ -25221,7 +25221,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796914208615,
+  "updatedAt": 1796916069838,
   "members": [
     {
       "id": "bayi-1796914076916",
@@ -25748,7 +25748,19 @@
       "phone": "05379520050",
       "city": "",
       "password": "23122011fA",
-      "createdAt": "06.12.2026"
+      "createdAt": "06.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795464181758",
+          "slug": "kalp-el-isitici",
+          "sku": "103",
+          "name": "Kalp el ısıtıcı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795464162281-z4ui5-IMG_9077.jpeg",
+          "unitPrice": 45,
+          "stock": 99,
+          "quantity": 10
+        }
+      ]
     },
     {
       "id": "bayi-1796564892598",
