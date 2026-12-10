@@ -22797,6 +22797,31 @@
   ],
   "orders": [
     {
+      "id": "ENS-763298",
+      "createdAt": "2026-12-10T15:32:43.298Z",
+      "customerName": "Ensar kaya",
+      "customerEmail": "",
+      "customerPhone": "5413567162",
+      "address": "Beyazıt",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "notes": "Apr",
+      "items": [
+        {
+          "productId": "custom-1795531582307",
+          "sku": "1111",
+          "slug": "kalp-sihirli-ayna",
+          "name": "Kalp sihirli ayna",
+          "quantity": 66,
+          "unitPrice": 160
+        }
+      ],
+      "subtotal": 10560,
+      "shippingFee": 0,
+      "total": 10560,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-157892",
       "createdAt": "2026-12-10T11:12:37.892Z",
       "customerName": "Şenlen giyim",
@@ -25221,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796916741123,
+  "updatedAt": 1796916763833,
   "members": [
     {
       "id": "bayi-1796914076916",
