@@ -22797,6 +22797,440 @@
   ],
   "orders": [
     {
+      "id": "ENS-650406",
+      "createdAt": "2026-12-10T08:34:10.406Z",
+      "customerName": "hedef kırtasiye",
+      "customerEmail": "",
+      "customerPhone": "05519622938",
+      "address": "hedef kırtasiye ereğlikapı mh. alpaslan türkeş bulvarı no:103b\nmerkez/aksaray",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "custom-1796390762515",
+          "sku": "ENS-RS2I",
+          "slug": "mini-kar-kure-paket-12-li",
+          "name": "mini kar küre paket 12 li",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1795708510041",
+          "sku": "ENS-E50Q",
+          "slug": "buyuk-boy-kar-kure-2",
+          "name": "büyük boy kar küre 2",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795629175993",
+          "sku": "ENS-DQVS",
+          "slug": "buyuk-boy-kar-kuresi-7",
+          "name": "büyük boy kar küresi 7",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795530829804",
+          "sku": "007",
+          "slug": "atli-karinca",
+          "name": "Atlı karınca",
+          "quantity": 4,
+          "unitPrice": 145
+        },
+        {
+          "productId": "custom-1795679733791",
+          "sku": "ENS-VL00",
+          "slug": "sulu-kum-saati-7",
+          "name": "sulu kum saati 7",
+          "quantity": 2,
+          "unitPrice": 200
+        },
+        {
+          "productId": "custom-1795679682041",
+          "sku": "ENS-H4C7",
+          "slug": "sulu-kum-saati-6",
+          "name": "sulu kum saati 6",
+          "quantity": 2,
+          "unitPrice": 170
+        },
+        {
+          "productId": "prod-460",
+          "sku": "ENS-KS-460",
+          "slug": "15-dakikalik-metal-kum-saati",
+          "name": "15 Dakikalık Metal Gövdeli Dekoratif Kum Saati",
+          "selectedOption": "10 Dakika",
+          "quantity": 1,
+          "unitPrice": 389
+        },
+        {
+          "productId": "prod-460",
+          "sku": "ENS-KS-460",
+          "slug": "15-dakikalik-metal-kum-saati",
+          "name": "15 Dakikalık Metal Gövdeli Dekoratif Kum Saati",
+          "selectedOption": "15 Dakika",
+          "quantity": 1,
+          "unitPrice": 389
+        },
+        {
+          "productId": "yilbasi-mf-30",
+          "sku": "MF-30",
+          "slug": "kardan-adam-silikon-isik-12cm-mf-30",
+          "name": "Kardan Adam Silikon Işık 12Cm",
+          "quantity": 5,
+          "unitPrice": 82
+        },
+        {
+          "productId": "yilbasi-mf-50",
+          "sku": "MF-50",
+          "slug": "kardan-adam-silikon-isik-18-cm-mf-50",
+          "name": "Kardan Adam Silikon Işık 18 Cm",
+          "quantity": 2,
+          "unitPrice": 125
+        },
+        {
+          "productId": "yilbasi-6074-7",
+          "sku": "6074-7",
+          "slug": "isik-6074-7",
+          "name": "Işık",
+          "quantity": 1,
+          "unitPrice": 370
+        },
+        {
+          "productId": "yilbasi-6074-8",
+          "sku": "6074-8",
+          "slug": "isik-6074-8",
+          "name": "Işık",
+          "quantity": 2,
+          "unitPrice": 370
+        },
+        {
+          "productId": "yilbasi-6074-9",
+          "sku": "6074-9",
+          "slug": "isik-6074-9",
+          "name": "Işık",
+          "quantity": 2,
+          "unitPrice": 370
+        },
+        {
+          "productId": "yilbasi-emn-1001",
+          "sku": "EMN-1001",
+          "slug": "isik-emn-1001",
+          "name": "Işık",
+          "quantity": 2,
+          "unitPrice": 185
+        },
+        {
+          "productId": "yilbasi-emn-1003",
+          "sku": "EMN-1003",
+          "slug": "isik-emn-1003",
+          "name": "Işık",
+          "quantity": 2,
+          "unitPrice": 185
+        },
+        {
+          "productId": "yilbasi-emn-1005",
+          "sku": "EMN-1005",
+          "slug": "isik-emn-1005",
+          "name": "Işık",
+          "quantity": 4,
+          "unitPrice": 185
+        },
+        {
+          "productId": "yilbasi-emn-1004",
+          "sku": "EMN-1004",
+          "slug": "isik-emn-1004",
+          "name": "Işık",
+          "quantity": 3,
+          "unitPrice": 185
+        },
+        {
+          "productId": "yilbasi-emn-1006",
+          "sku": "EMN-1006",
+          "slug": "isik-emn-1006",
+          "name": "Işık",
+          "quantity": 2,
+          "unitPrice": 185
+        },
+        {
+          "productId": "custom-1795793571158",
+          "sku": "ENS-1VXO",
+          "slug": "metal-dunya-biblo",
+          "name": "metal dünya biblo",
+          "quantity": 2,
+          "unitPrice": 210
+        },
+        {
+          "productId": "custom-1795782789546",
+          "sku": "ENS-XTW5",
+          "slug": "kristal-dunya-orta",
+          "name": "kristal dünya orta",
+          "quantity": 2,
+          "unitPrice": 175
+        },
+        {
+          "productId": "custom-1795782761949",
+          "sku": "ENS-GH65",
+          "slug": "kristal-dunya-kucuk",
+          "name": "kristal dünya küçük",
+          "quantity": 2,
+          "unitPrice": 140
+        },
+        {
+          "productId": "custom-1795793793232",
+          "sku": "ENS-YT9M",
+          "slug": "isikli-minik-civciv",
+          "name": "ışıklı minik civciv",
+          "quantity": 2,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795793824539",
+          "sku": "ENS-7NYF",
+          "slug": "isikli-zurayfa",
+          "name": "ışıklı zürayfa",
+          "quantity": 2,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795793873561",
+          "sku": "ENS-W3S6",
+          "slug": "pls-isikli-panda",
+          "name": "pls ışıklı panda",
+          "quantity": 2,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795793905671",
+          "sku": "ENS-2U9S",
+          "slug": "pls-isikli-lamba-2",
+          "name": "pls ışıklı lamba 2",
+          "quantity": 2,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795793937237",
+          "sku": "ENS-BM60",
+          "slug": "pls-isikli-lamba3",
+          "name": "pls ışıklı lamba3",
+          "quantity": 2,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795793964740",
+          "sku": "ENS-7Y69",
+          "slug": "isikli-pls-lamba-4",
+          "name": "ışıklı pls lamba 4",
+          "quantity": 2,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795794982248",
+          "sku": "ENS-3EQD",
+          "slug": "isikli-silikon-biblo-7",
+          "name": "ışıklı silikon biblo 7",
+          "quantity": 2,
+          "unitPrice": 135
+        },
+        {
+          "productId": "custom-1795795845356",
+          "sku": "ENS-INZ9",
+          "slug": "silikon-civciv-lamba",
+          "name": "silikon civciv lamba",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1795795799280",
+          "sku": "ENS-OWFP",
+          "slug": "silikpn-panda-lamba",
+          "name": "silikpn panda lamba",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1795683427449",
+          "sku": "ENS-EZUD",
+          "slug": "isikli-lale-1",
+          "name": "ışıklı lale 1",
+          "quantity": 2,
+          "unitPrice": 330
+        },
+        {
+          "productId": "custom-1795682466899",
+          "sku": "ENS-HXL6",
+          "slug": "star-master-masa-lambasi",
+          "name": "star master masa lambası",
+          "quantity": 1,
+          "unitPrice": 100
+        },
+        {
+          "productId": "custom-1795682423882",
+          "sku": "ENS-LN2V",
+          "slug": "starmaster-1",
+          "name": "starmaster 1",
+          "quantity": 1,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795682173889",
+          "sku": "ENS-9Q6M",
+          "slug": "star-master",
+          "name": "star master",
+          "quantity": 4,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795681619281",
+          "sku": "ENS-P35Q",
+          "slug": "isikli-melek",
+          "name": "ışıklı melek",
+          "quantity": 5,
+          "unitPrice": 60
+        },
+        {
+          "productId": "custom-1795680723087",
+          "sku": "ENS-63S2",
+          "slug": "isikli-bambi-masa-lambasi",
+          "name": "ışıklı bambi masa lambası",
+          "quantity": 3,
+          "unitPrice": 95
+        },
+        {
+          "productId": "custom-1795681284128",
+          "sku": "ENS-RQ42",
+          "slug": "silikon-isikli-kalp",
+          "name": "silikon ışıklı kalp orta",
+          "quantity": 2,
+          "unitPrice": 75
+        },
+        {
+          "productId": "custom-1795681240744",
+          "sku": "ENS-X2XT",
+          "slug": "silikon-kalp-isik",
+          "name": "silikon ışıklı kalp kçk",
+          "quantity": 2,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795681380504",
+          "sku": "ENS-9J8E",
+          "slug": "silikon-isikli-kalp-byk",
+          "name": "silikon ışıklı kalp byk",
+          "quantity": 2,
+          "unitPrice": 125
+        },
+        {
+          "productId": "custom-1796396916786",
+          "sku": "ENS-OQQF",
+          "slug": "sevgili-isikli-biploo",
+          "name": "sevgili ışıklı biploo",
+          "quantity": 2,
+          "unitPrice": 250
+        },
+        {
+          "productId": "custom-1796397275527",
+          "sku": "ENS-RBIT",
+          "slug": "cocuk-masa-lamba",
+          "name": "çocuk masa lamba",
+          "quantity": 2,
+          "unitPrice": 145
+        },
+        {
+          "productId": "custom-1796397306326",
+          "sku": "ENS-ONEU",
+          "slug": "sevimli-panda-sallanan-masa-lamba",
+          "name": "sevimli panda sallanan masa lamba",
+          "quantity": 1,
+          "unitPrice": 185
+        },
+        {
+          "productId": "custom-1796397331698",
+          "sku": "ENS-AW8V",
+          "slug": "cocuk-mas-lamba",
+          "name": "çocuk mas lamba",
+          "quantity": 1,
+          "unitPrice": 145
+        },
+        {
+          "productId": "custom-1796398344962",
+          "sku": "ENS-E0ES",
+          "slug": "isikli-fanus-lale",
+          "name": "ışıklı fanus lale",
+          "quantity": 2,
+          "unitPrice": 220
+        },
+        {
+          "productId": "custom-1795793546694",
+          "sku": "ENS-FNME",
+          "slug": "3-lu-kalp-kutu",
+          "name": "3 lü kalp kutu",
+          "quantity": 2,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795793178247",
+          "sku": "ENS-0KIY",
+          "slug": "10-lu-kalp-kutu",
+          "name": "10 lu kalp kutu",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "custom-1795793145736",
+          "sku": "ENS-DC1R",
+          "slug": "10-lu-kare-kuru",
+          "name": "10 lu kare kuru",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "custom-1795619168949",
+          "sku": "ENS-WWEW",
+          "slug": "kristal-ay-lamba",
+          "name": "kristal ay lamba",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795619251187",
+          "sku": "ENS-R7WN",
+          "slug": "kristal-yildiz-lamba",
+          "name": "kristal yıldız lamba",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795619406664",
+          "sku": "ENS-G9PI",
+          "slug": "kristal-oval-lamba",
+          "name": "kristal oval lamba",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795531071454",
+          "sku": "ENS-B461",
+          "slug": "mini-atli-karinca",
+          "name": "Mini atlı karınca",
+          "quantity": 5,
+          "unitPrice": 150
+        },
+        {
+          "productId": "custom-1795458156456",
+          "sku": "01",
+          "slug": "isikli-star-master",
+          "name": "Işıklı Star master",
+          "quantity": 2,
+          "unitPrice": 165
+        }
+      ],
+      "subtotal": 20618,
+      "shippingFee": 0,
+      "total": 20618,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-690207",
       "createdAt": "2026-12-09T20:21:30.208Z",
       "customerName": "Funda değirmenci",
@@ -24543,7 +24977,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796888436575,
+  "updatedAt": 1796891650981,
   "members": [
     {
       "id": "bayi-1796888435555",
