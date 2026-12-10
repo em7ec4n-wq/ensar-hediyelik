@@ -24977,8 +24977,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796893780595,
+  "updatedAt": 1796897977988,
   "members": [
+    {
+      "id": "bayi-1796897976420",
+      "companyName": "Lush cosmetics",
+      "contactName": "Yunus Emre toğrap",
+      "phone": "05428487972",
+      "email": "",
+      "city": "Batman",
+      "password": "emre7234",
+      "createdAt": "10.12.2026"
+    },
     {
       "id": "bayi-1796893779371",
       "companyName": "Toptan Bayi",
