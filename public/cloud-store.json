@@ -25221,8 +25221,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796901158535,
+  "updatedAt": 1796910129297,
   "members": [
+    {
+      "id": "bayi-1796910128861",
+      "companyName": "Pogi Party",
+      "contactName": "Hakkı Akgöl",
+      "phone": "05366600707",
+      "email": "",
+      "city": "Antalya",
+      "password": "4505096",
+      "createdAt": "10.12.2026"
+    },
     {
       "id": "bayi-1796899537022",
       "companyName": "Moon bijuteri",
