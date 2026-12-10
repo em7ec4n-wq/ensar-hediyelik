@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796924860904,
+  "updatedAt": 1796924907980,
   "members": [
     {
       "id": "bayi-1796918036370",
@@ -25362,6 +25362,16 @@
           "unitPrice": 100,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795452164646",
+          "slug": "buyuk-boy-sempatik-kapusonlu-pelus-ayicik-pembe-30-cm",
+          "sku": "ENS-N8LQ",
+          "name": "Büyük boy sempatik kapüşonlu peluş ayıcık pembe 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795452127603-ebsvy-IMG_4548.jpeg",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
