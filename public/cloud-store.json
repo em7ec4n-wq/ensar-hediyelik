@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796924907980,
+  "updatedAt": 1796931892919,
   "members": [
+    {
+      "id": "bayi-1796931892313",
+      "companyName": "Çınar kırtasiye",
+      "contactName": "Ömer",
+      "phone": "5550771504",
+      "email": "",
+      "city": "Diyarbakır kayapınar",
+      "password": "Asd.2147",
+      "createdAt": "10.12.2026"
+    },
     {
       "id": "bayi-1796918036370",
       "companyName": "Şirin bir yer",
