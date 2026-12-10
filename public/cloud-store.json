@@ -24977,8 +24977,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796897977988,
+  "updatedAt": 1796899538269,
   "members": [
+    {
+      "id": "bayi-1796899537022",
+      "companyName": "Moon bijuteri",
+      "contactName": "Tülin Karçaaltıncaba",
+      "phone": "05355913492",
+      "email": "",
+      "city": "Karaman",
+      "password": "Alanya.1988",
+      "createdAt": "10.12.2026"
+    },
     {
       "id": "bayi-1796897976420",
       "companyName": "Lush cosmetics",
