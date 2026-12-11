@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796995577611,
+  "updatedAt": 1796995603998,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -25305,6 +25305,16 @@
           "name": "Noel Baba Paraşüt Hareketli",
           "image": "/ensar-yilbasi/gorseller/noel-baba/mf-150-01.webp",
           "unitPrice": 950,
+          "stock": 999,
+          "quantity": 5
+        },
+        {
+          "productId": "yilbasi-mf-160",
+          "slug": "noel-baba-hareketli-mf-160",
+          "sku": "MF-160",
+          "name": "Noel Baba Hareketli",
+          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-160-01.webp",
+          "unitPrice": 1050,
           "stock": 999,
           "quantity": 5
         }
