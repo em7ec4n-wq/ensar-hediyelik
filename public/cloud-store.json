@@ -25246,8 +25246,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797009193912,
+  "updatedAt": 1797016263761,
   "members": [
+    {
+      "id": "bayi-1797016325650",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05422051508",
+      "city": "",
+      "password": "",
+      "createdAt": "11.12.2026"
+    },
     {
       "id": "bayi-1797009193374",
       "companyName": "Lazkızı takıevi",
