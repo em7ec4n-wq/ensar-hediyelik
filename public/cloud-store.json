@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796996299641,
+  "updatedAt": 1797000843755,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -27544,7 +27544,39 @@
       "email": "",
       "city": "Mardin / Nusaybin",
       "password": "5424182827",
-      "createdAt": "27.11.2026"
+      "createdAt": "27.11.2026",
+      "cart": [
+        {
+          "productId": "custom-1795796090617",
+          "slug": "isikli-cerceve",
+          "sku": "ENS-1YZC",
+          "name": "ışıklı çerçeve",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796056506-4jtvs-IMG_4925.webp",
+          "unitPrice": 270,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795796045061",
+          "slug": "ahsap-isikli-cerceve-3",
+          "sku": "ENS-PEOZ",
+          "name": "ahşap ışıklı çerçeve 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796002494-7saue-IMG_4924.webp",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1796396916786",
+          "slug": "sevgili-isikli-biploo",
+          "sku": "ENS-OQQF",
+          "name": "sevgili ışıklı biploo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796396881663-q4nr7-IMG_0409.jpeg",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 3
+        }
+      ]
     },
     {
       "id": "bayi-1795798260433",
