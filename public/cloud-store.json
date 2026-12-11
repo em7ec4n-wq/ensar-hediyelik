@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797000919847,
+  "updatedAt": 1797000943186,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -27605,6 +27605,16 @@
           "unitPrice": 750,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1796398179538",
+          "slug": "yeni-yil-top-led",
+          "sku": "ENS-JV7X",
+          "name": "yeni yıl top led",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398166940-otdnh-43aeb291-d3b3-4f44-846e-cdac42f031a2.jpeg",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
