@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796975577186,
+  "updatedAt": 1796975579586,
   "members": [
     {
       "id": "bayi-1796970863269",
@@ -27352,16 +27352,6 @@
           "name": "sulu kalpli tıpalı şişe biblo",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792209784-crcwe-IMG_4902.webp",
           "unitPrice": 175,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795792372219",
-          "slug": "isikli-kalpli-sulu-biblo",
-          "sku": "ENS-USBE",
-          "name": "ışıklı kalpli sulu biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792348953-x8xrq-IMG_4903.webp",
-          "unitPrice": 165,
           "stock": 99,
           "quantity": 3
         }
