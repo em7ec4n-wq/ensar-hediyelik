@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796995065400,
+  "updatedAt": 1796995464395,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -25256,7 +25256,19 @@
       "email": "",
       "city": "ADANA/SEYHAN",
       "password": "03Nsklov.",
-      "createdAt": "11.12.2026"
+      "createdAt": "11.12.2026",
+      "cart": [
+        {
+          "productId": "yilbasi-mf-10",
+          "slug": "tirmanan-noel-baba-mf-10",
+          "sku": "MF-10",
+          "name": "Tırmanan Noel Baba",
+          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-10-01.webp",
+          "unitPrice": 855,
+          "stock": 999,
+          "quantity": 5
+        }
+      ]
     },
     {
       "id": "bayi-1796982714243",
