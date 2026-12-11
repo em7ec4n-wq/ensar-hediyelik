@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796995603998,
+  "updatedAt": 1796996276066,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -25315,6 +25315,16 @@
           "name": "Noel Baba Hareketli",
           "image": "/ensar-yilbasi/gorseller/noel-baba/mf-160-01.webp",
           "unitPrice": 1050,
+          "stock": 999,
+          "quantity": 5
+        },
+        {
+          "productId": "yilbasi-ds003",
+          "slug": "yilbasi-tren-ds003",
+          "sku": "DS003",
+          "name": "Yılbaşı Tren",
+          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/ds003-01.webp",
+          "unitPrice": 335,
           "stock": 999,
           "quantity": 5
         }
