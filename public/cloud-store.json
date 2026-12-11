@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797001111238,
+  "updatedAt": 1797009193912,
   "members": [
+    {
+      "id": "bayi-1797009193374",
+      "companyName": "Lazkızı takıevi",
+      "contactName": "Ali Rıza BİLGİÇ",
+      "phone": "5069846306",
+      "email": "",
+      "city": "Ankara",
+      "password": "Tc.6y8565",
+      "createdAt": "11.12.2026"
+    },
     {
       "id": "bayi-1796995064240",
       "companyName": "EROĞLU TOPTAN TİCARET",
