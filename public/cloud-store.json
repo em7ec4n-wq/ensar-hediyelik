@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797024369047,
+  "updatedAt": 1797024465139,
   "members": [
     {
       "id": "bayi-1797024209764",
@@ -25294,6 +25294,16 @@
           "name": "dönen mumluk 4",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400667673-a5a2g-IMG_0314.jpeg",
           "unitPrice": 165,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795789652346",
+          "slug": "selale-4",
+          "sku": "ENS-DK1M",
+          "name": "şelale 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795789644702-0v5w1-IMG_9779.jpeg",
+          "unitPrice": 490,
           "stock": 99,
           "quantity": 1
         }
