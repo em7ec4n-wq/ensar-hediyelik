@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797024668716,
+  "updatedAt": 1797024677727,
   "members": [
     {
       "id": "bayi-1797024209764",
@@ -25336,6 +25336,16 @@
           "unitPrice": 1050,
           "stock": 999,
           "quantity": 2
+        },
+        {
+          "productId": "yilbasi-mf-100",
+          "slug": "noel-baba-hareketli-mf-100",
+          "sku": "MF-100",
+          "name": "Noel Baba Hareketli",
+          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-100-01.webp",
+          "unitPrice": 850,
+          "stock": 999,
+          "quantity": 1
         }
       ]
     },
