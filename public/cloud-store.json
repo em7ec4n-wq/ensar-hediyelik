@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797001048827,
+  "updatedAt": 1797001062894,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -27675,6 +27675,16 @@
           "unitPrice": 45,
           "stock": 99,
           "quantity": 10
+        },
+        {
+          "productId": "custom-1796319797584",
+          "slug": "yetiskin-masa-lambasi-ders",
+          "sku": "ENS-KTAH",
+          "name": "yetişkin masa lambası ders",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319779330-iib07-IMG_0296.webp",
+          "unitPrice": 525,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
