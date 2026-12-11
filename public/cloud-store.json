@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796931892919,
+  "updatedAt": 1796965285073,
   "members": [
+    {
+      "id": "bayi-1796965284398",
+      "companyName": "Değirmen Hediyelik",
+      "contactName": "kazım Dönertaş",
+      "phone": "0 (555) 834 97 14",
+      "email": "",
+      "city": "Eskişehir",
+      "password": "hus12345",
+      "createdAt": "11.12.2026"
+    },
     {
       "id": "bayi-1796931892313",
       "companyName": "Çınar kırtasiye",
