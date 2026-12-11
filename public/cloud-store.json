@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796965601218,
+  "updatedAt": 1796970863670,
   "members": [
+    {
+      "id": "bayi-1796970863269",
+      "companyName": "ESAS PERAKENDECİLİK TUR. TİC. LTD. ŞTİ.",
+      "contactName": "Sercan AĞYAR",
+      "phone": "05432543143",
+      "email": "",
+      "city": "Manavgat",
+      "password": "46Dd.1706",
+      "createdAt": "11.12.2026"
+    },
     {
       "id": "bayi-1796965284398",
       "companyName": "Değirmen Hediyelik",
