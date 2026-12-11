@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797000906634,
+  "updatedAt": 1797000919847,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -27595,6 +27595,16 @@
           "unitPrice": 300,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1796398077491",
+          "slug": "2-metre-sarkit-led",
+          "sku": "ENS-89O5",
+          "name": "2 metre sarkıt led dış mekan",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398071099-xxo1q-8f1d6577-55bf-432c-8323-3827cf8950d5.jpeg",
+          "unitPrice": 750,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
