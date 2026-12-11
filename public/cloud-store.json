@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797024210303,
+  "updatedAt": 1797024322961,
   "members": [
     {
       "id": "bayi-1797024209764",
@@ -25255,7 +25255,19 @@
       "phone": "05456537002",
       "city": "",
       "password": "45484548Oy.",
-      "createdAt": "12.12.2026"
+      "createdAt": "12.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1796398148946",
+          "slug": "3-metre-sarkit-led",
+          "sku": "ENS-ZR4Z",
+          "name": "3 metre sarkıt led dış mekan",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398139252-bsy7w-65668c32-a611-4890-b800-ae890453e04d.jpeg",
+          "unitPrice": 750,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1797021052223",
