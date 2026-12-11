@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797001062894,
+  "updatedAt": 1797001077691,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -27685,6 +27685,16 @@
           "unitPrice": 525,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1796319630087",
+          "slug": "yetiskin-masa-lambasi3",
+          "sku": "ENS-FLAB",
+          "name": "yetişkin masa lambası3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319607808-b3klb-IMG_0294.jpeg",
+          "unitPrice": 575,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
