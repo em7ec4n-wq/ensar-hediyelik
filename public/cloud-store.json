@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797000956929,
+  "updatedAt": 1797000972889,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -27622,6 +27622,16 @@
           "sku": "ENS-W1HH",
           "name": "dönen mumluk 1",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400568850-qh6yc-IMG_0317.jpeg",
+          "unitPrice": 165,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1796400615962",
+          "slug": "donen-mumluk2",
+          "sku": "ENS-Y6CZ",
+          "name": "dönen mumluk2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400603295-cxmza-IMG_0316.jpeg",
           "unitPrice": 165,
           "stock": 99,
           "quantity": 3
