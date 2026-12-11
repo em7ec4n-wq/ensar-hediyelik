@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796996276066,
+  "updatedAt": 1796996299641,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -25325,6 +25325,16 @@
           "name": "Yılbaşı Tren",
           "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/ds003-01.webp",
           "unitPrice": 335,
+          "stock": 999,
+          "quantity": 5
+        },
+        {
+          "productId": "yilbasi-ds024",
+          "slug": "yilbasi-kamyonet-ds024",
+          "sku": "DS024",
+          "name": "Yılbaşı Kamyonet",
+          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/ds024-01.webp",
+          "unitPrice": 400,
           "stock": 999,
           "quantity": 5
         }
