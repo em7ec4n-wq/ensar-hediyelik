@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797024783823,
+  "updatedAt": 1797025566767,
   "members": [
+    {
+      "id": "bayi-1797025566463",
+      "companyName": "Miray Tuhafiye",
+      "contactName": "ASILKAN",
+      "phone": "+905526808900",
+      "email": "",
+      "city": "Malatya",
+      "password": "Babalar44.",
+      "createdAt": "12.12.2026"
+    },
     {
       "id": "bayi-1797024209764",
       "companyName": "Toptan Bayi",
