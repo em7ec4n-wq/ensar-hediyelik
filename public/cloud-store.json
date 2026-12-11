@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797024563833,
+  "updatedAt": 1797024659806,
   "members": [
     {
       "id": "bayi-1797024209764",
@@ -25316,6 +25316,16 @@
           "unitPrice": 66,
           "stock": 999,
           "quantity": 5
+        },
+        {
+          "productId": "yilbasi-mf-10",
+          "slug": "tirmanan-noel-baba-mf-10",
+          "sku": "MF-10",
+          "name": "Tırmanan Noel Baba",
+          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-10-01.webp",
+          "unitPrice": 855,
+          "stock": 999,
+          "quantity": 1
         }
       ]
     },
