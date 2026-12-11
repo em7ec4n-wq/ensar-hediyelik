@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797000843755,
+  "updatedAt": 1797000878989,
   "members": [
     {
       "id": "bayi-1796995064240",
@@ -27573,6 +27573,16 @@
           "name": "sevgili ışıklı biploo",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796396881663-q4nr7-IMG_0409.jpeg",
           "unitPrice": 250,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1796397275527",
+          "slug": "cocuk-masa-lamba",
+          "sku": "ENS-RBIT",
+          "name": "çocuk masa lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397261985-shozg-IMG_0411.jpeg",
+          "unitPrice": 145,
           "stock": 99,
           "quantity": 3
         }
