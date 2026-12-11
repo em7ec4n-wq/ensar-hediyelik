@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1796975579586,
+  "updatedAt": 1796975581419,
   "members": [
     {
       "id": "bayi-1796970863269",
@@ -27344,16 +27344,6 @@
           "unitPrice": 10,
           "stock": 99,
           "quantity": 100
-        },
-        {
-          "productId": "custom-1795792295081",
-          "slug": "sulu-kalpli-tipali-sise-biblo",
-          "sku": "ENS-LNRM",
-          "name": "sulu kalpli tıpalı şişe biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792209784-crcwe-IMG_4902.webp",
-          "unitPrice": 175,
-          "stock": 99,
-          "quantity": 3
         }
       ]
     },
