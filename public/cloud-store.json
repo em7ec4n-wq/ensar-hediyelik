@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797080670076,
+  "updatedAt": 1797082042575,
   "members": [
+    {
+      "id": "bayi-1797082042160",
+      "companyName": "Renkli hayaller atölyesi",
+      "contactName": "Demet tarhan",
+      "phone": "05347430005",
+      "email": "",
+      "city": "Adana seyhan",
+      "password": "83698369",
+      "createdAt": "12.12.2026"
+    },
     {
       "id": "bayi-1797077965132",
       "companyName": "FLOWERS TREND MARKET",
