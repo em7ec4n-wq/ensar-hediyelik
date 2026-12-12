@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797106590726,
+  "updatedAt": 1797106600526,
   "members": [
     {
       "id": "bayi-1797091151469",
@@ -28344,6 +28344,16 @@
           "sku": "ENS-R65J",
           "name": "kristal lüx lamba",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619016851-dw0pt-IMG_9384.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795619133622",
+          "slug": "kristal-lux-lamba-2",
+          "sku": "ENS-WAL9",
+          "name": "kristal lüx lamba  2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619053710-q5wfx-IMG_9381.png",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 2
