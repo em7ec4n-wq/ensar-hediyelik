@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797025566767,
+  "updatedAt": 1797063303604,
   "members": [
     {
       "id": "bayi-1797025566463",
@@ -25813,7 +25813,89 @@
       "email": "",
       "city": "SİVAS",
       "password": "16061986",
-      "createdAt": "09.12.2026"
+      "createdAt": "09.12.2026",
+      "cart": [
+        {
+          "productId": "yilbasi-yj25-227",
+          "slug": "yilbasi-tac-yj25-227",
+          "sku": "YJ25-227",
+          "name": "Yılbaşı Taç paket 12 adet",
+          "image": "/ensar-yilbasi/gorseller/aksesuarlar/yj25-227-01.webp",
+          "unitPrice": 1120,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-150cm230t",
+          "slug": "cam-agaci-150-cm-150cm230t",
+          "sku": "150CM230T",
+          "name": "Çam Ağaçı 150 Cm",
+          "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/150cm230t-01.webp",
+          "unitPrice": 750,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-krnv-500",
+          "slug": "yilbasi-agac-susu-24lu-krnv-500",
+          "sku": "KRNV-500",
+          "name": "Yılbaşı Ağaç Süsü 24Lü",
+          "image": "/ensar-yilbasi/gorseller/agac-susleri/krnv-500-01.webp",
+          "unitPrice": 335,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-fd003-1",
+          "slug": "yilbasi-sulu-biblo-fd003-1",
+          "sku": "FD003-1",
+          "name": "Yılbaşı Sulu Biblo",
+          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/fd003-1-01.webp",
+          "unitPrice": 370,
+          "stock": 999,
+          "quantity": 3
+        },
+        {
+          "productId": "yilbasi-fd003-2",
+          "slug": "yilbasi-sulu-biblo-fd003-2",
+          "sku": "FD003-2",
+          "name": "Yılbaşı Sulu Biblo",
+          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/fd003-2-01.webp",
+          "unitPrice": 370,
+          "stock": 999,
+          "quantity": 3
+        },
+        {
+          "productId": "yilbasi-xhs24026",
+          "slug": "seramik-isikli-biblo-xhs24026",
+          "sku": "XHS24026",
+          "name": "Seramik Işıklı Biblo",
+          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/xhs24026-01.webp",
+          "unitPrice": 350,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-6961-13",
+          "slug": "yilbasi-teneke-mum-k-6961-13",
+          "sku": "6961-13",
+          "name": "Yılbaşı Teneke Mum K.",
+          "image": "/ensar-yilbasi/gorseller/mumlar/6961-13-01.webp",
+          "unitPrice": 65,
+          "stock": 999,
+          "quantity": 12
+        },
+        {
+          "productId": "yilbasi-xyb2593-106",
+          "slug": "ahsap-tren-xyb2593-106",
+          "sku": "XYB2593-106",
+          "name": "Ahşap Tren",
+          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/xyb2593-106-01.webp",
+          "unitPrice": 240,
+          "stock": 999,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1796804005923",
