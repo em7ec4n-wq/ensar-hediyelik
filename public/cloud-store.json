@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797098511642,
+  "updatedAt": 1797098513390,
   "members": [
     {
       "id": "bayi-1797091151469",
@@ -26050,16 +26050,6 @@
           "name": "Noel Baba Paraşüt Hareketli",
           "image": "/ensar-yilbasi/gorseller/noel-baba/mf-150-01.webp",
           "unitPrice": 950,
-          "stock": 999,
-          "quantity": 4
-        },
-        {
-          "productId": "yilbasi-dy-349016",
-          "slug": "pelus-biblo-30-22-dy-349016",
-          "sku": "DY-349016",
-          "name": "Peluş Biblo 30*22",
-          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/dy-349016-01.webp",
-          "unitPrice": 975,
           "stock": 999,
           "quantity": 4
         },
