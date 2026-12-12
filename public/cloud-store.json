@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797104122809,
+  "updatedAt": 1797104200596,
   "members": [
     {
       "id": "bayi-1797091151469",
@@ -28237,7 +28237,18 @@
       "city": "Bartin",
       "password": "20101985",
       "createdAt": "27.11.2026",
-      "cart": []
+      "cart": [
+        {
+          "productId": "custom-1796401077416",
+          "slug": "telefon-vamtuzu",
+          "sku": "ENS-SXWY",
+          "name": "telefon vamtuzu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
+          "unitPrice": 10,
+          "stock": 99,
+          "quantity": 60
+        }
+      ]
     },
     {
       "id": "bayi-1795801164080",
