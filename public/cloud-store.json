@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797080650515,
+  "updatedAt": 1797080670076,
   "members": [
     {
       "id": "bayi-1797077965132",
@@ -28630,6 +28630,16 @@
           "name": "Çam Ağaçı 120 Cm",
           "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/120cm100t-01.webp",
           "unitPrice": 320,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-150cm230t",
+          "slug": "cam-agaci-150-cm-150cm230t",
+          "sku": "150CM230T",
+          "name": "Çam Ağaçı 150 Cm",
+          "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/150cm230t-01.webp",
+          "unitPrice": 750,
           "stock": 999,
           "quantity": 1
         }
