@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797106618121,
+  "updatedAt": 1797106627350,
   "members": [
     {
       "id": "bayi-1797091151469",
@@ -28364,6 +28364,16 @@
           "sku": "ENS-WWEW",
           "name": "kristal ay lamba",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619155085-bwu55-IMG_9389.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795619251187",
+          "slug": "kristal-yildiz-lamba",
+          "sku": "ENS-R7WN",
+          "name": "kristal yıldız lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619234335-7rc43-IMG_9388.png",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 2
