@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797104200596,
+  "updatedAt": 1797104925092,
   "members": [
     {
       "id": "bayi-1797091151469",
@@ -28247,6 +28247,16 @@
           "unitPrice": 10,
           "stock": 99,
           "quantity": 60
+        },
+        {
+          "productId": "custom-1795791198856",
+          "slug": "sulu-sise-biblo-4",
+          "sku": "ENS-TZZL",
+          "name": "sulu şişe biblo 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791180681-8fz3q-IMG_4890.webp",
+          "unitPrice": 175,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
