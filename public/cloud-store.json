@@ -25246,8 +25246,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797063303604,
+  "updatedAt": 1797064565720,
   "members": [
+    {
+      "id": "bayi-1797064565314",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5354700166",
+      "city": "",
+      "password": "",
+      "createdAt": "12.12.2026"
+    },
     {
       "id": "bayi-1797025566463",
       "companyName": "Miray Tuhafiye",
