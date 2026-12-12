@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797105043082,
+  "updatedAt": 1797105103067,
   "members": [
     {
       "id": "bayi-1797091151469",
@@ -28287,6 +28287,16 @@
           "unitPrice": 165,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795793005582",
+          "slug": "kuru-guk",
+          "sku": "ENS-Y92K",
+          "name": "kuru gük",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792992514-13vsx-IMG_9799.jpeg",
+          "unitPrice": 30,
+          "stock": 99,
+          "quantity": 12
         }
       ]
     },
