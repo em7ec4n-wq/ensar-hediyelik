@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797105242691,
+  "updatedAt": 1797106590726,
   "members": [
     {
       "id": "bayi-1797091151469",
@@ -28337,6 +28337,16 @@
           "unitPrice": 490,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795619030590",
+          "slug": "kristal-lux-lamba",
+          "sku": "ENS-R65J",
+          "name": "kristal lüx lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619016851-dw0pt-IMG_9384.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
