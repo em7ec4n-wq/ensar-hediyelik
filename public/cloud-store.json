@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797065473481,
+  "updatedAt": 1797065622589,
   "members": [
     {
       "id": "bayi-1797064866659",
@@ -28565,18 +28565,7 @@
       "city": "",
       "password": "4040",
       "createdAt": "25.11.2026",
-      "cart": [
-        {
-          "productId": "custom-1795531582307",
-          "slug": "kalp-sihirli-ayna",
-          "sku": "1111",
-          "name": "Kalp sihirli ayna",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531553753-ljphp-IMG_3394.jpeg",
-          "unitPrice": 160,
-          "stock": 99,
-          "quantity": 66
-        }
-      ]
+      "cart": []
     },
     {
       "id": "bayi-1795630334960",
