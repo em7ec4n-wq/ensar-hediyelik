@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797106627350,
+  "updatedAt": 1797106644588,
   "members": [
     {
       "id": "bayi-1797091151469",
@@ -28374,6 +28374,16 @@
           "sku": "ENS-R7WN",
           "name": "kristal yıldız lamba",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619234335-7rc43-IMG_9388.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795619291340",
+          "slug": "kristal-lux-ucgen-lamba",
+          "sku": "ENS-90CQ",
+          "name": "kristal lüx üçgen lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619277466-6r0qw-IMG_9385.png",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 2
