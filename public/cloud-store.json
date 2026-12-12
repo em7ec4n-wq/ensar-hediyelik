@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797065622589,
+  "updatedAt": 1797077965520,
   "members": [
+    {
+      "id": "bayi-1797077965132",
+      "companyName": "FLOWERS TREND MARKET",
+      "contactName": "Hülya Arslan",
+      "phone": "5372602176",
+      "email": "",
+      "city": "ADANA Yüreğir",
+      "password": "229496",
+      "createdAt": "12.12.2026"
+    },
     {
       "id": "bayi-1797064866659",
       "companyName": "Toptan Bayi",
