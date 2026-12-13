@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797170079879,
+  "updatedAt": 1797171182025,
   "members": [
+    {
+      "id": "bayi-1797171125224",
+      "companyName": "Forevv dekor",
+      "contactName": "Serkan üzel",
+      "phone": "05519906168",
+      "email": "",
+      "city": "Mersin",
+      "password": "mete5544",
+      "createdAt": "13.12.2026"
+    },
     {
       "id": "bayi-1797170079842",
       "companyName": "Asel bujıterı",
