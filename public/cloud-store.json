@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797167948060,
+  "updatedAt": 1797170079879,
   "members": [
+    {
+      "id": "bayi-1797170079842",
+      "companyName": "Asel bujıterı",
+      "contactName": "Ayhan uzun",
+      "phone": "5070263719",
+      "email": "",
+      "city": "Giresun",
+      "password": "Ayhan28.,",
+      "createdAt": "13.12.2026"
+    },
     {
       "id": "bayi-1797167947749",
       "companyName": "Filinta Takı Dükkanı",
