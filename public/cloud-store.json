@@ -25246,8 +25246,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797171182025,
+  "updatedAt": 1797183902680,
   "members": [
+    {
+      "id": "bayi-1797183902477",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5327466508",
+      "city": "",
+      "password": "",
+      "createdAt": "13.12.2026"
+    },
     {
       "id": "bayi-1797171125224",
       "companyName": "Forevv dekor",
