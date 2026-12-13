@@ -25246,8 +25246,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797157153095,
+  "updatedAt": 1797166230032,
   "members": [
+    {
+      "id": "bayi-1797166228599",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5384204815",
+      "city": "",
+      "password": "poyraz58",
+      "createdAt": "13.12.2026"
+    },
     {
       "id": "bayi-1797157152558",
       "companyName": "Çocuk giyim mağazası zkids",
