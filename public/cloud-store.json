@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797184323091,
+  "updatedAt": 1797184324294,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26199,16 +26199,6 @@
           "unitPrice": 99,
           "stock": 999,
           "quantity": 18
-        },
-        {
-          "productId": "yilbasi-xhs24015",
-          "slug": "seramik-isikli-biblo-xhs24015",
-          "sku": "XHS24015",
-          "name": "Seramik Işıklı Biblo",
-          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/xhs24015-01.webp",
-          "unitPrice": 600,
-          "stock": 999,
-          "quantity": 2
         },
         {
           "productId": "yilbasi-xhs24026",
