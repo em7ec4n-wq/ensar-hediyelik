@@ -25246,8 +25246,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797166230032,
+  "updatedAt": 1797166766815,
   "members": [
+    {
+      "id": "bayi-1797166845984",
+      "companyName": "Lora organizasyon ve hediyelik mağazası",
+      "contactName": "Sibel Eryılmaz",
+      "phone": "05353646767",
+      "email": "",
+      "city": "Hatay",
+      "password": "Arbaum*7845",
+      "createdAt": "13.12.2026"
+    },
     {
       "id": "bayi-1797166228599",
       "companyName": "Toptan Bayi",
