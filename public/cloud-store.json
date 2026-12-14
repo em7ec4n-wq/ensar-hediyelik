@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286359769,
+  "updatedAt": 1797286367501,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26011,7 +26011,19 @@
       "email": "",
       "city": "Zonguldak",
       "password": "tugce6746",
-      "createdAt": "15.12.2026"
+      "createdAt": "15.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1797285980588",
+          "slug": "kar-sokak-lamba4",
+          "sku": "ENS-TI0L",
+          "name": "kar sokak lamba4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1797276927520",
