@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286755311,
+  "updatedAt": 1797286784095,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26152,6 +26152,17 @@
           "unitPrice": 260,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795618958805",
+          "slug": "kalin-ahsap-kalem",
+          "sku": "ENS-VBTU",
+          "name": "kalın ahşap kalem",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795618941228-agp28-IMG_9543.jpeg",
+          "unitPrice": 90,
+          "stock": 99,
+          "quantity": 3,
+          "note": "Mavi pembe  sarı"
         }
       ]
     },
