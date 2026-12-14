@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797232211201,
+  "updatedAt": 1797232213198,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26308,16 +26308,6 @@
           "name": "Çam Ağacı Hareketli",
           "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/mf-110-01.webp",
           "unitPrice": 495,
-          "stock": 999,
-          "quantity": 10
-        },
-        {
-          "productId": "yilbasi-6074-1",
-          "slug": "yilbasi-isik-2-5-metre-6074-1",
-          "sku": "6074-1",
-          "name": "Yılbaşı Işık 2.5 Metre",
-          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/6074-1-01.webp",
-          "unitPrice": 260,
           "stock": 999,
           "quantity": 10
         }
