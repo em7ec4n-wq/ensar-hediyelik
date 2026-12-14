@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286784095,
+  "updatedAt": 1797286807258,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26163,6 +26163,16 @@
           "stock": 99,
           "quantity": 3,
           "note": "Mavi pembe  sarı"
+        },
+        {
+          "productId": "custom-1795531071454",
+          "slug": "mini-atli-karinca",
+          "sku": "ENS-B461",
+          "name": "Mini atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531065006-dtwy6-98FD5071-F715-4BC4-AFFF-0BDADA5836A7.png",
+          "unitPrice": 150,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
