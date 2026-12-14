@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286472768,
+  "updatedAt": 1797286486720,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26049,6 +26049,16 @@
           "sku": "ENS-N37K",
           "name": "denge balansıı topuu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945532117-2av3o-IMG_4993.webp",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795945593874",
+          "slug": "metal-denge-balansi",
+          "sku": "ENS-YAU0",
+          "name": "metal denge balansıss",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945566088-kize1-IMG_4995.webp",
           "unitPrice": 100,
           "stock": 99,
           "quantity": 1
