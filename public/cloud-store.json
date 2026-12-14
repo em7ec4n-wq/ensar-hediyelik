@@ -450,6 +450,38 @@
   ],
   "products": [
     {
+      "id": "custom-1797284609759",
+      "sku": "ENS-5P8Y",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-27",
+      "name": "küçük boy rgb fişli küre renk değişir 27",
+      "shortName": "küçük boy rgb fişli küre renk değişir 27",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284637464-aahqq-099B03A6-B8A6-42A7-8886-76474746CF83.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284637464-aahqq-099B03A6-B8A6-42A7-8886-76474746CF83.png",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284592895-q63oc-1D407D0F-753C-48E5-ADBA-B60E26F1975F.jpeg",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284595646-kkq9u-IMG_0836.jpeg",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284597485-32cuk-IMG_0834.jpeg",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284601272-qkqg4-099B03A6-B8A6-42A7-8886-76474746CF83.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 27 (ENS-5P8Y)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797284557922",
       "sku": "ENS-R488",
       "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-21",
@@ -25801,7 +25833,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797284618808,
+  "updatedAt": 1797284644954,
   "members": [
     {
       "id": "bayi-1797276927520",
