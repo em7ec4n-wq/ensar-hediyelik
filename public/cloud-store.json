@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797229494428,
+  "updatedAt": 1797229515438,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26150,16 +26150,6 @@
           "unitPrice": 950,
           "stock": 999,
           "quantity": 4
-        },
-        {
-          "productId": "yilbasi-7337-l",
-          "slug": "karton-canta-40-30-7337-l",
-          "sku": "7337 L",
-          "name": "Karton Çanta 40*30",
-          "image": "/ensar-yilbasi/gorseller/hediye-cantalari/7337-l-01.webp",
-          "unitPrice": 49.5,
-          "stock": 999,
-          "quantity": 12
         },
         {
           "productId": "yilbasi-7337-s",
