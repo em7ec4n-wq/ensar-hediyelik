@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797283234869",
+      "sku": "ENS-WU3R",
+      "slug": "mini-boy-kar-kuresi-paket-12-adetli",
+      "name": "mini boy kar küresi paket 12 adetli",
+      "shortName": "mini boy kar küresi paket 12 adetli",
+      "categorySlug": "mini-boy-kar-kureleri",
+      "extraCategorySlugs": [
+        "cam-kureler"
+      ],
+      "description": "",
+      "price": 900,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283208548-mv58i-0F920FD1-B685-46C5-ACF4-8D96E5EB5291.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283208548-mv58i-0F920FD1-B685-46C5-ACF4-8D96E5EB5291.png"
+      ],
+      "imageAlt": "mini boy kar küresi paket 12 adetli (ENS-WU3R)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Mini Boy Kar Küreleri"
+      ]
+    },
+    {
       "id": "custom-1797283024703",
       "sku": "ENS-7Y9Y",
       "slug": "muzikli-atlikarinca",
@@ -25495,7 +25523,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797283032973,
+  "updatedAt": 1797283243298,
   "members": [
     {
       "id": "bayi-1797276927520",
