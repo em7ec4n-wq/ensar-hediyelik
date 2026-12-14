@@ -8980,7 +8980,8 @@
       ],
       "giftTypes": [
         "İlginç Kupalar"
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "custom-1795621642263",
@@ -25468,7 +25469,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797282896908,
+  "updatedAt": 1797282902928,
   "members": [
     {
       "id": "bayi-1797276927520",
