@@ -8616,7 +8616,7 @@
       "sku": "ENS-CK-347",
       "slug": "astronot-buyuk-boy-usbli-cam-kure",
       "name": "Astronot Büyük Boy USB'li Cam Küre",
-      "shortName": "Astronot Cam Küre",
+      "shortName": "Astronot Büyük Boy USB'li Cam Küre",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
         "isikli-hediyeler"
@@ -8624,7 +8624,7 @@
       "description": "Lazer işleme kristal cam küre içerisinde astronot ve gezegen detayı bulunur. Doğal ahşap görünümlü tabanı USB kablo ile sıcak sarı LED ışık verir; gece lambası ve masaüstü hediyesi olarak idealdir.",
       "price": 449,
       "stock": 18,
-      "published": true,
+      "published": false,
       "image": "/ensar-web/gorseller/hero-astronot-cam-kure.webp",
       "gallery": [
         "/ensar-web/gorseller/hero-astronot-cam-kure.webp",
@@ -8653,7 +8653,8 @@
           ]
         }
       ],
-      "legacyPath": "/Cam-Kureler?product_id=347"
+      "legacyPath": "/Cam-Kureler?product_id=347",
+      "outOfStock": true
     },
     {
       "id": "custom-1795629175993",
@@ -25467,7 +25468,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797282761364,
+  "updatedAt": 1797282896908,
   "members": [
     {
       "id": "bayi-1797276927520",
