@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286817819,
+  "updatedAt": 1797286828811,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26183,6 +26183,16 @@
           "unitPrice": 50,
           "stock": 99,
           "quantity": 10
+        },
+        {
+          "productId": "custom-1795464016527",
+          "slug": "deri-defter-5",
+          "sku": "ENS-F7KJ",
+          "name": "Deri defter",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795463970003-gd1ya-IMG_7468.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 5
         }
       ]
     },
