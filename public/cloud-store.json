@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797232206202,
+  "updatedAt": 1797232207275,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26338,16 +26338,6 @@
           "name": "Kızaklı Noel Baba",
           "image": "/ensar-yilbasi/gorseller/noel-baba/9104-15cm-1-01.webp",
           "unitPrice": 288,
-          "stock": 999,
-          "quantity": 5
-        },
-        {
-          "productId": "yilbasi-9104-18cm",
-          "slug": "kizakli-noel-baba-9104-18cm",
-          "sku": "9104-18CM",
-          "name": "Kızaklı Noel Baba",
-          "image": "/ensar-yilbasi/gorseller/noel-baba/9104-18cm-01.webp",
-          "unitPrice": 300,
           "stock": 999,
           "quantity": 5
         }
