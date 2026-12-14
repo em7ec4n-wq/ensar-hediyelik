@@ -488,7 +488,7 @@
         "cam-kureler-2"
       ],
       "description": "",
-      "price": 200,
+      "price": 125,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284083903-uyeda-C00AE1E9-EC6E-4593-A42F-5CD0EDC36533.png",
@@ -25635,7 +25635,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797284273628,
+  "updatedAt": 1797284280847,
   "members": [
     {
       "id": "bayi-1797276927520",
