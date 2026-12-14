@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797232202811,
+  "updatedAt": 1797232204531,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26360,16 +26360,6 @@
           "unitPrice": 399,
           "stock": 999,
           "quantity": 3
-        },
-        {
-          "productId": "yilbasi-fd003-2",
-          "slug": "yilbasi-sulu-biblo-fd003-2",
-          "sku": "FD003-2",
-          "name": "Yılbaşı Sulu Biblo",
-          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/fd003-2-01.webp",
-          "unitPrice": 370,
-          "stock": 999,
-          "quantity": 2
         }
       ]
     },
