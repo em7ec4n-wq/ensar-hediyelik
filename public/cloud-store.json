@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797285450555",
+      "sku": "ENS-ADJ0",
+      "slug": "sokak-lambasi-1",
+      "name": "sokak lambası 1",
+      "shortName": "sokak lambası 1",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285428537-jd6za-EA991BEA-CD7D-4184-905D-6665AD4E326A.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285428537-jd6za-EA991BEA-CD7D-4184-905D-6665AD4E326A.png"
+      ],
+      "imageAlt": "sokak lambası 1 (ENS-ADJ0)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797284743313",
       "sku": "ENS-N6Q0",
       "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-009",
@@ -25917,7 +25945,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797284752010,
+  "updatedAt": 1797285561022,
   "members": [
     {
       "id": "bayi-1797276927520",
