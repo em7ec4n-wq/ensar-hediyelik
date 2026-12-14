@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797232210411,
+  "updatedAt": 1797232211201,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26320,16 +26320,6 @@
           "unitPrice": 260,
           "stock": 999,
           "quantity": 10
-        },
-        {
-          "productId": "yilbasi-9104-30cm",
-          "slug": "noel-baba-9104-30cm",
-          "sku": "9104-30CM",
-          "name": "Noel Baba",
-          "image": "/ensar-yilbasi/gorseller/noel-baba/9104-30cm-01.webp",
-          "unitPrice": 1100,
-          "stock": 999,
-          "quantity": 1
         }
       ]
     },
