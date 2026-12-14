@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286984112,
+  "updatedAt": 1797287069592,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26101,7 +26101,8 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401715179-koc13-IMG_0437.jpeg",
           "unitPrice": 190,
           "stock": 99,
-          "quantity": 1
+          "quantity": 4,
+          "note": "Kırmızı pembe beyaz"
         },
         {
           "productId": "custom-1795791230795",
