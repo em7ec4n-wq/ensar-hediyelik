@@ -2219,14 +2219,14 @@
       "id": "custom-1795945547767",
       "sku": "ENS-N37K",
       "slug": "denge-balansii-toplu",
-      "name": "denge balansıı toplu",
-      "shortName": "denge balansıı toplu",
+      "name": "denge balansıı topuu",
+      "shortName": "denge balansıı topuu",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
         "denge-toplari-ve-balanslar"
       ],
       "description": "",
-      "price": 85,
+      "price": 100,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945532117-2av3o-IMG_4993.webp",
@@ -25383,7 +25383,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797267052080,
+  "updatedAt": 1797267064340,
   "members": [
     {
       "id": "bayi-1797263980699",
