@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797282530720",
+      "sku": "ENS-MS5E",
+      "slug": "mini-kar-kure-paket-karisik-12-adetli",
+      "name": "mini kar küre paket karışık 12 adetli",
+      "shortName": "mini kar küre paket karışık 12 adetli",
+      "categorySlug": "mini-boy-kar-kuresi",
+      "extraCategorySlugs": [
+        "kar-kureleri"
+      ],
+      "description": "",
+      "price": 900,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282497704-vh7mn-027C4628-B255-4E6F-9D2A-0406F067EC51.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282497704-vh7mn-027C4628-B255-4E6F-9D2A-0406F067EC51.png"
+      ],
+      "imageAlt": "mini kar küre paket karışık 12 adetli (ENS-MS5E)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Mini Boy Kar Küresi"
+      ]
+    },
+    {
       "id": "custom-1797282485910",
       "sku": "ENS-8M7I",
       "slug": "paket-12-adetlidir",
@@ -25411,7 +25439,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797282542212,
+  "updatedAt": 1797282548243,
   "members": [
     {
       "id": "bayi-1797276927520",
