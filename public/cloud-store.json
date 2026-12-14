@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797287069592,
+  "updatedAt": 1797287114199,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26244,6 +26244,16 @@
           "unitPrice": 550,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795598439788",
+          "slug": "isikli-kalp",
+          "sku": "ENS-54E9",
+          "name": "ışıklı kalp",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795598424157-zyexr-7104eb43-5577-4d68-b5ed-83ca91f86d1d.jpeg",
+          "unitPrice": 30,
+          "stock": 99,
+          "quantity": 5
         }
       ]
     },
