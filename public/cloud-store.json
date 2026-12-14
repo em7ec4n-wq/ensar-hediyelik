@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797243787493,
+  "updatedAt": 1797259263146,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26302,16 +26302,6 @@
           "unitPrice": 1300,
           "stock": 999,
           "quantity": 1
-        },
-        {
-          "productId": "yilbasi-mf-90",
-          "slug": "cam-agaci-hareketli-mf-90",
-          "sku": "MF-90",
-          "name": "Çam Ağacı Hareketli",
-          "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/mf-90-01.webp",
-          "unitPrice": 550,
-          "stock": 999,
-          "quantity": 10
         }
       ]
     },
