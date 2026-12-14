@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797232196809,
+  "updatedAt": 1797232198495,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26390,16 +26390,6 @@
           "unitPrice": 212,
           "stock": 999,
           "quantity": 4
-        },
-        {
-          "productId": "custom-1795458156456",
-          "slug": "isikli-star-master",
-          "sku": "01",
-          "name": "Işıklı Star master",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
-          "unitPrice": 165,
-          "stock": 99,
-          "quantity": 3
         }
       ]
     },
