@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797285586455",
+      "sku": "ENS-ZFWG",
+      "slug": "sokak-lamba-5",
+      "name": "sokak lamba 5",
+      "shortName": "sokak lamba 5",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285569765-4md2d-527B4396-F94D-45CF-AE9D-ACE894D0706B.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285569765-4md2d-527B4396-F94D-45CF-AE9D-ACE894D0706B.png"
+      ],
+      "imageAlt": "sokak lamba 5 (ENS-ZFWG)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797285450555",
       "sku": "ENS-ADJ0",
       "slug": "sokak-lambasi-1",
@@ -25945,7 +25973,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797285561022,
+  "updatedAt": 1797285594190,
   "members": [
     {
       "id": "bayi-1797276927520",
