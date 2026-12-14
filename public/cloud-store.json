@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797232204531,
+  "updatedAt": 1797232206202,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26350,16 +26350,6 @@
           "unitPrice": 300,
           "stock": 999,
           "quantity": 5
-        },
-        {
-          "productId": "yilbasi-fd2250",
-          "slug": "yilbasi-sulu-biblo-fd2250",
-          "sku": "FD2250",
-          "name": "Yılbaşı Sulu Biblo",
-          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/fd2250-01.webp",
-          "unitPrice": 399,
-          "stock": 999,
-          "quantity": 3
         }
       ]
     },
