@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286968013,
+  "updatedAt": 1797286984112,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26231,6 +26231,16 @@
           "name": "Müzik kut.gitar",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460560953-3b0pa-IMG_9299.png",
           "unitPrice": 245,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795458568168",
+          "slug": "nostalji-gorunumlu-tel-muzik-kutusu-2",
+          "sku": "ENS-MTN5",
+          "name": "Nostalji görünümlü tel müzik kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458530251-eshv2-IMG_5635.jpeg",
+          "unitPrice": 550,
           "stock": 99,
           "quantity": 2
         }
