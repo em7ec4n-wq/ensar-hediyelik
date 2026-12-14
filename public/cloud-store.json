@@ -26001,8 +26001,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797285986002,
+  "updatedAt": 1797286359769,
   "members": [
+    {
+      "id": "bayi-1797286359011",
+      "companyName": "Pazar67",
+      "contactName": "Tuğçenur Yalçın",
+      "phone": "5525674667",
+      "email": "",
+      "city": "Zonguldak",
+      "password": "tugce6746",
+      "createdAt": "15.12.2026"
+    },
     {
       "id": "bayi-1797276927520",
       "companyName": "Diğiland bilgisayar",
