@@ -22797,6 +22797,142 @@
   ],
   "orders": [
     {
+      "id": "ENS-447661",
+      "createdAt": "2026-12-14T14:44:07.661Z",
+      "customerName": "Jumbo group ambalaj limited şirketi",
+      "customerEmail": "",
+      "customerPhone": "05439128336",
+      "address": "Merkez mahallesi fındıkpınarı caddesi no:49/b mezitli/mersin",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "yilbasi-mf-140",
+          "sku": "MF-140",
+          "slug": "noel-baba-hareketli-mf-140",
+          "name": "Noel Baba Hareketli",
+          "quantity": 6,
+          "unitPrice": 1250
+        },
+        {
+          "productId": "yilbasi-mf-150",
+          "sku": "MF-150",
+          "slug": "noel-baba-parasut-hareketli-mf-150",
+          "name": "Noel Baba Paraşüt Hareketli",
+          "quantity": 4,
+          "unitPrice": 950
+        },
+        {
+          "productId": "yilbasi-mf-40",
+          "sku": "MF-40",
+          "slug": "kardan-adam-silikon-isik-14-cm-mf-40",
+          "name": "Kardan Adam Silikon Işık 14 Cm",
+          "quantity": 12,
+          "unitPrice": 99
+        },
+        {
+          "productId": "custom-1795795799280",
+          "sku": "ENS-OWFP",
+          "slug": "silikpn-panda-lamba",
+          "name": "silikpn panda lamba",
+          "quantity": 24,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1795795845356",
+          "sku": "ENS-INZ9",
+          "slug": "silikon-civciv-lamba",
+          "name": "silikon civciv lamba",
+          "quantity": 24,
+          "unitPrice": 300
+        },
+        {
+          "productId": "yilbasi-6961-13",
+          "sku": "6961-13",
+          "slug": "yilbasi-teneke-mum-k-6961-13",
+          "name": "Yılbaşı Teneke Mum K.",
+          "quantity": 24,
+          "unitPrice": 65
+        },
+        {
+          "productId": "custom-1796400303586",
+          "sku": "ENS-PJYX",
+          "slug": "balerin-muzik-kutu-1",
+          "name": "balerin müzik kutu 1",
+          "quantity": 4,
+          "unitPrice": 375
+        },
+        {
+          "productId": "custom-1796400339727",
+          "sku": "ENS-1NJH",
+          "slug": "kalp-balerin-m-kuti",
+          "name": "kalp balerin m kutı",
+          "quantity": 4,
+          "unitPrice": 350
+        },
+        {
+          "productId": "custom-1795530744812",
+          "sku": "004",
+          "slug": "isikli-buyuk-boy-atli-karinca",
+          "name": "Işıklı büyük boy atlı karınca",
+          "quantity": 6,
+          "unitPrice": 180
+        },
+        {
+          "productId": "custom-1796047653370",
+          "sku": "ENS-1R0T",
+          "slug": "yb-anahtralik-paket-12-li",
+          "name": "yb anahtralık  paket 12 li",
+          "quantity": 2,
+          "unitPrice": 324
+        },
+        {
+          "productId": "custom-1796047618588",
+          "sku": "ENS-8EHY",
+          "slug": "yb-anahtarlik-paket-12-li",
+          "name": "yb anahtarlık  paket 12 li",
+          "quantity": 3,
+          "unitPrice": 324
+        },
+        {
+          "productId": "custom-1795795770115",
+          "sku": "ENS-BDOS",
+          "slug": "silikpn-hello-kity-lamba",
+          "name": "silikpn hello kitty lamba",
+          "quantity": 2,
+          "unitPrice": 500
+        },
+        {
+          "productId": "custom-1795795743592",
+          "sku": "ENS-NS84",
+          "slug": "silikpn-kuromi-lamba",
+          "name": "silikpn kuromi lamba",
+          "quantity": 2,
+          "unitPrice": 500
+        },
+        {
+          "productId": "yilbasi-mf-10",
+          "sku": "MF-10",
+          "slug": "tirmanan-noel-baba-mf-10",
+          "name": "Tırmanan Noel Baba",
+          "quantity": 6,
+          "unitPrice": 855
+        },
+        {
+          "productId": "yilbasi-6074-2",
+          "sku": "6074-2",
+          "slug": "yilbasi-isik-6074-2",
+          "name": "Yılbaşı Işık",
+          "quantity": 10,
+          "unitPrice": 260
+        }
+      ],
+      "subtotal": 43778,
+      "shippingFee": 0,
+      "total": 43778,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-763298",
       "createdAt": "2026-12-10T15:32:43.298Z",
       "customerName": "Ensar kaya",
@@ -25246,7 +25382,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797259263146,
+  "updatedAt": 1797259448439,
   "members": [
     {
       "id": "bayi-1797183902477",
