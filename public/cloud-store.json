@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797229516732,
+  "updatedAt": 1797229546494,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26270,16 +26270,6 @@
           "unitPrice": 855,
           "stock": 999,
           "quantity": 6
-        },
-        {
-          "productId": "yilbasi-mf-250",
-          "slug": "noel-baba-merdivenli-mf-250",
-          "sku": "MF-250",
-          "name": "Noel Baba Merdivenli",
-          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-250-01.webp",
-          "unitPrice": 800,
-          "stock": 999,
-          "quantity": 1
         },
         {
           "productId": "yilbasi-cm48-2",
