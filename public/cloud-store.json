@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797232198495,
+  "updatedAt": 1797232200792,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26380,16 +26380,6 @@
           "unitPrice": 442,
           "stock": 999,
           "quantity": 2
-        },
-        {
-          "productId": "yilbasi-xhs22007",
-          "slug": "seramik-biblo-xhs22007",
-          "sku": "XHS22007",
-          "name": "Seramik Biblo",
-          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/xhs22007-01.webp",
-          "unitPrice": 212,
-          "stock": 999,
-          "quantity": 4
         }
       ]
     },
