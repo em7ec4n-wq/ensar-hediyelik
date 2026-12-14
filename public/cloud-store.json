@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286367501,
+  "updatedAt": 1797286432974,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26020,6 +26020,16 @@
           "name": "kar sokak lamba4",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png",
           "unitPrice": 250,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1796400615962",
+          "slug": "donen-mumluk2",
+          "sku": "ENS-Y6CZ",
+          "name": "dönen mumluk2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400603295-cxmza-IMG_0316.jpeg",
+          "unitPrice": 165,
           "stock": 99,
           "quantity": 1
         }
