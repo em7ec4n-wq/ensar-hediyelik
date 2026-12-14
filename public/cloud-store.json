@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797284140043",
+      "sku": "ENS-VBZ4",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir",
+      "name": "küçük boy rgb fişli küre renk değişir",
+      "shortName": "küçük boy rgb fişli küre renk değişir",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 200,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284083903-uyeda-C00AE1E9-EC6E-4593-A42F-5CD0EDC36533.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284083903-uyeda-C00AE1E9-EC6E-4593-A42F-5CD0EDC36533.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir (ENS-VBZ4)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797283691729",
       "sku": "ENS-9S5A",
       "slug": "sevimli-renk-degisen-slikon-lamba",
@@ -25579,7 +25607,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797283737571,
+  "updatedAt": 1797284179806,
   "members": [
     {
       "id": "bayi-1797276927520",
