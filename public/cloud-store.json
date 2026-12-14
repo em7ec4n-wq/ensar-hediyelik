@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797283647924",
+      "sku": "ENS-55NY",
+      "slug": "sevimli-slikon-lamba",
+      "name": "sevimli slikon lamba",
+      "shortName": "sevimli slikon lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 300,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283623130-jnv4y-IMG_0872.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283623130-jnv4y-IMG_0872.webp"
+      ],
+      "imageAlt": "sevimli slikon lamba (ENS-55NY)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797283234869",
       "sku": "ENS-WU3R",
       "slug": "mini-boy-kar-kuresi-paket-12-adetli",
@@ -25523,7 +25551,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797283243298,
+  "updatedAt": 1797283656043,
   "members": [
     {
       "id": "bayi-1797276927520",
