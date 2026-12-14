@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797287114199,
+  "updatedAt": 1797287137638,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26254,6 +26254,16 @@
           "unitPrice": 30,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1795536240579",
+          "slug": "ask-olcer",
+          "sku": "ENS-NDT9",
+          "name": "aşk ölçer",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795537212127-jia2m.png",
+          "unitPrice": 90,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
