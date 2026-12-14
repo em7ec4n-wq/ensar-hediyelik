@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797284743313",
+      "sku": "ENS-N6Q0",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-009",
+      "name": "küçük boy rgb fişli küre renk değişir 009",
+      "shortName": "küçük boy rgb fişli küre renk değişir 009",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284729880-dcem8-FF4F07CF-83CB-416B-BE0D-715BE1C1CBD3.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284729880-dcem8-FF4F07CF-83CB-416B-BE0D-715BE1C1CBD3.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 009 (ENS-N6Q0)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797284710820",
       "sku": "ENS-CKY0",
       "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-001",
@@ -25889,7 +25917,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797284715621,
+  "updatedAt": 1797284752010,
   "members": [
     {
       "id": "bayi-1797276927520",
