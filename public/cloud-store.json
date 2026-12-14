@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797284521922",
+      "sku": "ENS-DAQI",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-11",
+      "name": "küçük boy rgb fişli küre renk değişir 11",
+      "shortName": "küçük boy rgb fişli küre renk değişir 11",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284507148-z878i-F2902383-0680-422C-AA61-2C162A1A683D.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284507148-z878i-F2902383-0680-422C-AA61-2C162A1A683D.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 11 (ENS-DAQI)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797284456625",
       "sku": "ENS-FXA4",
       "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-00",
@@ -25745,7 +25773,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797284464261,
+  "updatedAt": 1797284528401,
   "members": [
     {
       "id": "bayi-1797276927520",
