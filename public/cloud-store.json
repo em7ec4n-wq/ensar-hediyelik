@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797232213198,
+  "updatedAt": 1797232214940,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26298,16 +26298,6 @@
           "name": "Çam Ağacı Hareketli",
           "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/mf-90-01.webp",
           "unitPrice": 550,
-          "stock": 999,
-          "quantity": 10
-        },
-        {
-          "productId": "yilbasi-mf-110",
-          "slug": "cam-agaci-hareketli-mf-110",
-          "sku": "MF-110",
-          "name": "Çam Ağacı Hareketli",
-          "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/mf-110-01.webp",
-          "unitPrice": 495,
           "stock": 999,
           "quantity": 10
         }
