@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797284231405",
+      "sku": "ENS-T29Q",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-2",
+      "name": "küçük boy rgb fişli küre renk değişir 2",
+      "shortName": "küçük boy rgb fişli küre renk değişir 2",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284209007-s5bf3-BBB5C1C2-8C5F-4CCC-A697-97A23A81C0BC.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284209007-s5bf3-BBB5C1C2-8C5F-4CCC-A697-97A23A81C0BC.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 2 (ENS-T29Q)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797284140043",
       "sku": "ENS-VBZ4",
       "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir",
@@ -25607,7 +25635,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797284179806,
+  "updatedAt": 1797284273628,
   "members": [
     {
       "id": "bayi-1797276927520",
