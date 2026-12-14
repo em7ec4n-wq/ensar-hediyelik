@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797285980588",
+      "sku": "ENS-TI0L",
+      "slug": "kar-sokak-lamba4",
+      "name": "kar sokak lamba4",
+      "shortName": "kar sokak lamba4",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png"
+      ],
+      "imageAlt": "kar sokak lamba4 (ENS-TI0L)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797285586455",
       "sku": "ENS-ZFWG",
       "slug": "sokak-lamba-5",
@@ -25973,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797285594190,
+  "updatedAt": 1797285986002,
   "members": [
     {
       "id": "bayi-1797276927520",
