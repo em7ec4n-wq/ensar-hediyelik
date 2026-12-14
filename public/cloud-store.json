@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286446956,
+  "updatedAt": 1797286472768,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26042,6 +26042,16 @@
           "unitPrice": 10,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1795945547767",
+          "slug": "denge-balansii-toplu",
+          "sku": "ENS-N37K",
+          "name": "denge balansıı topuu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945532117-2av3o-IMG_4993.webp",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
