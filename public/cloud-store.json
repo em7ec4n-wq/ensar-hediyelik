@@ -2191,14 +2191,14 @@
       "id": "custom-1795945593874",
       "sku": "ENS-YAU0",
       "slug": "metal-denge-balansi",
-      "name": "metal denge balansı",
-      "shortName": "metal denge balansı",
+      "name": "metal denge balansıss",
+      "shortName": "metal denge balansıss",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
         "denge-toplari-ve-balanslar"
       ],
       "description": "",
-      "price": 85,
+      "price": 100,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945566088-kize1-IMG_4995.webp",
@@ -25383,7 +25383,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797267037343,
+  "updatedAt": 1797267052080,
   "members": [
     {
       "id": "bayi-1797263980699",
