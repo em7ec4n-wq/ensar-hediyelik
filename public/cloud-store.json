@@ -25383,8 +25383,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797267257086,
+  "updatedAt": 1797276928174,
   "members": [
+    {
+      "id": "bayi-1797276927520",
+      "companyName": "Diğiland bilgisayar",
+      "contactName": "Rukiye söbüçovalı",
+      "phone": "05374270212",
+      "email": "",
+      "city": "Konya Ereğli",
+      "password": "Bs636363.",
+      "createdAt": "14.12.2026"
+    },
     {
       "id": "bayi-1797263980699",
       "companyName": "Toptan Bayi",
