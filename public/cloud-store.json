@@ -25246,7 +25246,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797190402469,
+  "updatedAt": 1797229493587,
   "members": [
     {
       "id": "bayi-1797183902477",
@@ -26152,16 +26152,6 @@
           "quantity": 4
         },
         {
-          "productId": "yilbasi-cm48-2",
-          "slug": "cuce-biblo-48cm-cm48-2",
-          "sku": "CM48-2",
-          "name": "Cüce Biblo 48Cm",
-          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/cm48-2-01.webp",
-          "unitPrice": 375,
-          "stock": 999,
-          "quantity": 6
-        },
-        {
           "productId": "yilbasi-7337-l",
           "slug": "karton-canta-40-30-7337-l",
           "sku": "7337 L",
@@ -26169,7 +26159,7 @@
           "image": "/ensar-yilbasi/gorseller/hediye-cantalari/7337-l-01.webp",
           "unitPrice": 49.5,
           "stock": 999,
-          "quantity": 10
+          "quantity": 12
         },
         {
           "productId": "yilbasi-7337-s",
@@ -26179,7 +26169,7 @@
           "image": "/ensar-yilbasi/gorseller/hediye-cantalari/7337-s-01.webp",
           "unitPrice": 27.8,
           "stock": 999,
-          "quantity": 10
+          "quantity": 12
         },
         {
           "productId": "yilbasi-7349-m",
@@ -26199,17 +26189,7 @@
           "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/mf-40-01.webp",
           "unitPrice": 99,
           "stock": 999,
-          "quantity": 18
-        },
-        {
-          "productId": "yilbasi-jhsd80-13",
-          "slug": "yilbasi-orta-kure-jhsd80-13",
-          "sku": "JHSD80-13",
-          "name": "Yılbaşı Orta Küre",
-          "image": "/ensar-yilbasi/gorseller/kar-kureleri/jhsd80-13-01.webp",
-          "unitPrice": 545,
-          "stock": 999,
-          "quantity": 1
+          "quantity": 12
         },
         {
           "productId": "custom-1795795799280",
@@ -26219,7 +26199,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795779071-xa4vb-9176511d-28d7-4cec-9468-e06c9719e708.jpeg",
           "unitPrice": 300,
           "stock": 99,
-          "quantity": 34
+          "quantity": 24
         },
         {
           "productId": "custom-1795795845356",
@@ -26230,26 +26210,6 @@
           "unitPrice": 300,
           "stock": 99,
           "quantity": 24
-        },
-        {
-          "productId": "yilbasi-9103-002",
-          "slug": "yilbasi-sapka-isikli-9103-002",
-          "sku": "9103-002",
-          "name": "Yılbaşı Şapka Işıklı paket 12 li",
-          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/9103-002-01.webp",
-          "unitPrice": 660,
-          "stock": 999,
-          "quantity": 2
-        },
-        {
-          "productId": "yilbasi-6074-2",
-          "slug": "yilbasi-isik-6074-2",
-          "sku": "6074-2",
-          "name": "Yılbaşı Işık",
-          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/6074-2-01.webp",
-          "unitPrice": 260,
-          "stock": 999,
-          "quantity": 10
         },
         {
           "productId": "yilbasi-6961-13",
@@ -26332,6 +26292,66 @@
           "quantity": 2
         },
         {
+          "productId": "yilbasi-mf-10",
+          "slug": "tirmanan-noel-baba-mf-10",
+          "sku": "MF-10",
+          "name": "Tırmanan Noel Baba",
+          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-10-01.webp",
+          "unitPrice": 855,
+          "stock": 999,
+          "quantity": 6
+        },
+        {
+          "productId": "yilbasi-mf-250",
+          "slug": "noel-baba-merdivenli-mf-250",
+          "sku": "MF-250",
+          "name": "Noel Baba Merdivenli",
+          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-250-01.webp",
+          "unitPrice": 800,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-cm48-2",
+          "slug": "cuce-biblo-48cm-cm48-2",
+          "sku": "CM48-2",
+          "name": "Cüce Biblo 48Cm",
+          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/cm48-2-01.webp",
+          "unitPrice": 375,
+          "stock": 999,
+          "quantity": 6
+        },
+        {
+          "productId": "yilbasi-jhsd80-13",
+          "slug": "yilbasi-orta-kure-jhsd80-13",
+          "sku": "JHSD80-13",
+          "name": "Yılbaşı Orta Küre",
+          "image": "/ensar-yilbasi/gorseller/kar-kureleri/jhsd80-13-01.webp",
+          "unitPrice": 545,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-9103-002",
+          "slug": "yilbasi-sapka-isikli-9103-002",
+          "sku": "9103-002",
+          "name": "Yılbaşı Şapka Işıklı paket 12 li",
+          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/9103-002-01.webp",
+          "unitPrice": 660,
+          "stock": 999,
+          "quantity": 2
+        },
+        {
+          "productId": "yilbasi-6074-2",
+          "slug": "yilbasi-isik-6074-2",
+          "sku": "6074-2",
+          "name": "Yılbaşı Işık",
+          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/6074-2-01.webp",
+          "unitPrice": 260,
+          "stock": 999,
+          "quantity": 10
+        },
+        {
           "productId": "yilbasi-ckk219abc",
           "slug": "pelus-biblo-35-cm-ckk219abc",
           "sku": "CKK219ABC",
@@ -26402,16 +26422,6 @@
           "quantity": 1
         },
         {
-          "productId": "yilbasi-mf-10",
-          "slug": "tirmanan-noel-baba-mf-10",
-          "sku": "MF-10",
-          "name": "Tırmanan Noel Baba",
-          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-10-01.webp",
-          "unitPrice": 855,
-          "stock": 999,
-          "quantity": 6
-        },
-        {
           "productId": "yilbasi-mf-90",
           "slug": "cam-agaci-hareketli-mf-90",
           "sku": "MF-90",
@@ -26430,16 +26440,6 @@
           "unitPrice": 495,
           "stock": 999,
           "quantity": 10
-        },
-        {
-          "productId": "yilbasi-mf-250",
-          "slug": "noel-baba-merdivenli-mf-250",
-          "sku": "MF-250",
-          "name": "Noel Baba Merdivenli",
-          "image": "/ensar-yilbasi/gorseller/noel-baba/mf-250-01.webp",
-          "unitPrice": 800,
-          "stock": 999,
-          "quantity": 1
         },
         {
           "productId": "yilbasi-6074-1",
@@ -26550,16 +26550,6 @@
           "unitPrice": 55,
           "stock": 99,
           "quantity": 5
-        },
-        {
-          "productId": "custom-1795794078173",
-          "slug": "pls-isikli-lamba",
-          "sku": "ENS-C1N7",
-          "name": "pls ışıklı lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794046154-6dokc-IMG_4920.webp",
-          "unitPrice": 55,
-          "stock": 99,
-          "quantity": 6
         }
       ]
     },
