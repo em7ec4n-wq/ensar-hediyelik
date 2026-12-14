@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286622074,
+  "updatedAt": 1797286646259,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26112,6 +26112,16 @@
           "unitPrice": 175,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795792589381",
+          "slug": "sulu-batmayan-gemi",
+          "sku": "ENS-L0HX",
+          "name": "sulu batmayan gemi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792564282-p74bw-IMG_4908.webp",
+          "unitPrice": 145,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
