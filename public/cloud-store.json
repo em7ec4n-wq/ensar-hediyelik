@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797286486720,
+  "updatedAt": 1797286496169,
   "members": [
     {
       "id": "bayi-1797286359011",
@@ -26060,6 +26060,16 @@
           "name": "metal denge balansıss",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945566088-kize1-IMG_4995.webp",
           "unitPrice": 100,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795945300870",
+          "slug": "denge-balansi-pilli-11",
+          "sku": "ENS-XOT1",
+          "name": "denge balansı pilli 11",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945282467-olk09-IMG_4988.webp",
+          "unitPrice": 225,
           "stock": 99,
           "quantity": 1
         }
