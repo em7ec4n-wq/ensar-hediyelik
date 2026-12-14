@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797283691729",
+      "sku": "ENS-9S5A",
+      "slug": "sevimli-renk-degisen-slikon-lamba",
+      "name": "sevimli renk değişen slikon lamba",
+      "shortName": "sevimli renk değişen slikon lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 300,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283664641-2i69y-IMG_0873.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283664641-2i69y-IMG_0873.jpeg"
+      ],
+      "imageAlt": "sevimli renk değişen slikon lamba (ENS-9S5A)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797283647924",
       "sku": "ENS-55NY",
       "slug": "sevimli-slikon-lamba",
@@ -25551,7 +25579,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797283656043,
+  "updatedAt": 1797283696825,
   "members": [
     {
       "id": "bayi-1797276927520",
