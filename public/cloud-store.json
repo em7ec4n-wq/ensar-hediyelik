@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797284420680",
+      "sku": "ENS-7XX8",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-01",
+      "name": "küçük boy rgb fişli küre renk değişir 01",
+      "shortName": "küçük boy rgb fişli küre renk değişir 01",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284406651-yme29-C14BEF98-782C-4F0A-B3DA-01573319AD50.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284406651-yme29-C14BEF98-782C-4F0A-B3DA-01573319AD50.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 01 (ENS-7XX8)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797284378944",
       "sku": "ENS-KTGE",
       "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-5",
@@ -25689,7 +25717,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797284390548,
+  "updatedAt": 1797284432625,
   "members": [
     {
       "id": "bayi-1797276927520",
