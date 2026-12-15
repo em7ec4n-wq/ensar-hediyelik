@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330799756,
+  "updatedAt": 1797330815976,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26149,6 +26149,16 @@
           "name": "10 lu kare kuru",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793129147-d8jqz-IMG_9801.webp",
           "unitPrice": 850,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795790848989",
+          "slug": "el-zili",
+          "sku": "ENS-ZPDX",
+          "name": "el zili",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795790834579-scy08-IMG_9783.jpeg",
+          "unitPrice": 75,
           "stock": 99,
           "quantity": 1
         }
