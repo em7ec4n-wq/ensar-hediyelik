@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797360197368,
+  "updatedAt": 1797360296174,
   "members": [
     {
       "id": "bayi-1797359662012",
@@ -26081,6 +26081,16 @@
           "name": "Kalp el ısıtıcı",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795464162281-z4ui5-IMG_9077.jpeg",
           "unitPrice": 50,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793178247",
+          "slug": "10-lu-kalp-kutu",
+          "sku": "ENS-0KIY",
+          "name": "10 lu kalp kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793160781-9ojtb-IMG_9800.jpeg",
+          "unitPrice": 850,
           "stock": 99,
           "quantity": 1
         }
