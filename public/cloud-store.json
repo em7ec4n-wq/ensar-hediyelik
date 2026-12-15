@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330499255,
+  "updatedAt": 1797330510226,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26018,6 +26018,16 @@
           "sku": "ENS-4LJ2",
           "name": "küçük boy rgb fişli küre renk değişir 4",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284317733-xrk6l-065E3FAE-440F-4226-8AB6-B8E30D9B6DDC.png",
+          "unitPrice": 125,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1797284140043",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir",
+          "sku": "ENS-VBZ4",
+          "name": "küçük boy rgb fişli küre renk değişir",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284083903-uyeda-C00AE1E9-EC6E-4593-A42F-5CD0EDC36533.png",
           "unitPrice": 125,
           "stock": 99,
           "quantity": 1
