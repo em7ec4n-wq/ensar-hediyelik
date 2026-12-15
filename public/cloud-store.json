@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797352113302,
+  "updatedAt": 1797352131595,
   "members": [
     {
       "id": "bayi-1797339471549",
@@ -26421,6 +26421,16 @@
           "unitPrice": 125,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1797284378944",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-5",
+          "sku": "ENS-KTGE",
+          "name": "küçük boy rgb fişli küre renk değişir 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284370971-wl0u0-4490E16F-A602-40FC-AD6C-391599A65F89.png",
+          "unitPrice": 125,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
