@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330726309,
+  "updatedAt": 1797330749077,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26109,6 +26109,16 @@
           "name": "uyku arladaşı",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796401793-6geby-C37E745C-83D4-41AD-9AEC-4A7F5BE4D67A.png",
           "unitPrice": 375,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795794116290",
+          "slug": "isikli-donen-kure",
+          "sku": "ENS-KKF5",
+          "name": "ışıklı dönen küre",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794100705-nxnc9-IMG_9809.jpeg",
+          "unitPrice": 240,
           "stock": 99,
           "quantity": 1
         }
