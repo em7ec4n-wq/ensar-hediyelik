@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330683424,
+  "updatedAt": 1797330711356,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26089,6 +26089,16 @@
           "name": "sulu kalpli tıpalı şişe biblo",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792209784-crcwe-IMG_4902.webp",
           "unitPrice": 175,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795795770115",
+          "slug": "silikpn-hello-kity-lamba",
+          "sku": "ENS-BDOS",
+          "name": "silikpn hello kitty lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795751703-rlezm-d75315b5-4e4b-4476-a96c-b8205e6bbde1.jpeg",
+          "unitPrice": 500,
           "stock": 99,
           "quantity": 1
         }
