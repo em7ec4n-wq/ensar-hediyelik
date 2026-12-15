@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797361095561,
+  "updatedAt": 1797361207003,
   "members": [
     {
       "id": "bayi-1797361095173",
@@ -26111,6 +26111,16 @@
           "name": "lüx kolye set",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225049987-tsnjf-EA6C35FB-3162-4D26-8AB8-5FC3CD6B936F.png",
           "unitPrice": 450,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1796319069038",
+          "slug": "bayan-set-01",
+          "sku": "ENS-Z5ID",
+          "name": "bayan set 01",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319022322-tgcrq-0C5FC766-27C7-4248-84A4-D4C670C63CC3.png",
+          "unitPrice": 300,
           "stock": 99,
           "quantity": 1
         }
