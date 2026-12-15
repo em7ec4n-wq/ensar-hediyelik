@@ -26001,8 +26001,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797287137638,
+  "updatedAt": 1797325441865,
   "members": [
+    {
+      "id": "bayi-1797325441414",
+      "companyName": "Perla çiçekçilik",
+      "contactName": "Ceren durmuş aşcı",
+      "phone": "05462840880",
+      "email": "",
+      "city": "Trabzon/Beşikdüzü",
+      "password": "Yaren6161",
+      "createdAt": "15.12.2026"
+    },
     {
       "id": "bayi-1797286359011",
       "companyName": "Pazar67",
