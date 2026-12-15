@@ -26001,8 +26001,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797356218162,
+  "updatedAt": 1797357669093,
   "members": [
+    {
+      "id": "bayi-1797357668599",
+      "companyName": "May Aksesuar",
+      "contactName": "Mustafa ay",
+      "phone": "5533177731",
+      "email": "",
+      "city": "Hatay",
+      "password": "936307",
+      "createdAt": "15.12.2026"
+    },
     {
       "id": "bayi-1797356217659",
       "companyName": "Selin çiçek evi",
