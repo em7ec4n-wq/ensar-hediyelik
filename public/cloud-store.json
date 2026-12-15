@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797360178090,
+  "updatedAt": 1797360189189,
   "members": [
     {
       "id": "bayi-1797359662012",
@@ -26061,6 +26061,16 @@
           "name": "Kalp sihirli ayna",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531553753-ljphp-IMG_3394.jpeg",
           "unitPrice": 175,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795531071454",
+          "slug": "mini-atli-karinca",
+          "sku": "ENS-B461",
+          "name": "Mini atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531065006-dtwy6-98FD5071-F715-4BC4-AFFF-0BDADA5836A7.png",
+          "unitPrice": 150,
           "stock": 99,
           "quantity": 1
         }
