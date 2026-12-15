@@ -26001,8 +26001,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797352747261,
+  "updatedAt": 1797356218162,
   "members": [
+    {
+      "id": "bayi-1797356217659",
+      "companyName": "Selin çiçek evi",
+      "contactName": "Selin yıldızhan",
+      "phone": "05355608370",
+      "email": "",
+      "city": "İstanbul/ Esenyurt",
+      "password": "Dolunay34",
+      "createdAt": "15.12.2026"
+    },
     {
       "id": "bayi-1797339471549",
       "companyName": "ZEUGMART STUDIO",
