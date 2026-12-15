@@ -26001,8 +26001,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797357846089,
+  "updatedAt": 1797359662442,
   "members": [
+    {
+      "id": "bayi-1797359662012",
+      "companyName": "Han Hediyelik",
+      "contactName": "Oğuzhan Adem",
+      "phone": "05436235051",
+      "email": "",
+      "city": "Niğde",
+      "password": "123456789-51",
+      "createdAt": "15.12.2026"
+    },
     {
       "id": "bayi-1797357804366",
       "companyName": "Semos Jewelry",
