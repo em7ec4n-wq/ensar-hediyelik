@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330917434,
+  "updatedAt": 1797330927635,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26179,6 +26179,16 @@
           "name": "kristal ay lamba",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619155085-bwu55-IMG_9389.png",
           "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795619488831",
+          "slug": "astronot-gece-lambasi",
+          "sku": "ENS-V381",
+          "name": "astronot gece lambası",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619473673-oky78-IMG_9544.jpeg",
+          "unitPrice": 600,
           "stock": 99,
           "quantity": 1
         }
