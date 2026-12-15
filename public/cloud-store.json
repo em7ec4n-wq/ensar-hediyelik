@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330582629,
+  "updatedAt": 1797330629877,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26059,6 +26059,16 @@
           "name": "telefon vamtuzu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
           "unitPrice": 10,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795801141149",
+          "slug": "sevgili-isikli-biplo",
+          "sku": "ENS-HB9M",
+          "name": "sevgili ışıklı biplo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795801131979-b7nyh-AEE67740-E6D7-4D58-96C5-B5EF5DF8219B.png",
+          "unitPrice": 275,
           "stock": 99,
           "quantity": 1
         }
