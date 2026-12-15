@@ -26001,8 +26001,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797361253860,
+  "updatedAt": 1797362253256,
   "members": [
+    {
+      "id": "bayi-1797362253409",
+      "companyName": "Cep Aksesuar",
+      "contactName": "Reyhan Özen",
+      "phone": "5464177808",
+      "email": "",
+      "city": "Ordu Merkez",
+      "password": "555280",
+      "createdAt": "15.12.2026"
+    },
     {
       "id": "bayi-1797361095173",
       "companyName": "Çiçek House",
