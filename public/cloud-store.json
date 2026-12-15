@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330749077,
+  "updatedAt": 1797330755392,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26118,6 +26118,16 @@
           "sku": "ENS-KKF5",
           "name": "ışıklı dönen küre",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794100705-nxnc9-IMG_9809.jpeg",
+          "unitPrice": 240,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795794016684",
+          "slug": "isikl-donen-kure",
+          "sku": "ENS-LV25",
+          "name": "ışıkl dönen küre",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793979270-rb4bq-IMG_9812.jpeg",
           "unitPrice": 240,
           "stock": 99,
           "quantity": 1
