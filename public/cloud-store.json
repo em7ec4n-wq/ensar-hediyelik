@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330927635,
+  "updatedAt": 1797330955935,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26189,6 +26189,16 @@
           "name": "astronot gece lambası",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619473673-oky78-IMG_9544.jpeg",
           "unitPrice": 600,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795458156456",
+          "slug": "isikli-star-master",
+          "sku": "01",
+          "name": "Işıklı Star master",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
+          "unitPrice": 185,
           "stock": 99,
           "quantity": 1
         }
