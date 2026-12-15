@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330711356,
+  "updatedAt": 1797330726309,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26099,6 +26099,16 @@
           "name": "silikpn hello kitty lamba",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795751703-rlezm-d75315b5-4e4b-4476-a96c-b8205e6bbde1.jpeg",
           "unitPrice": 500,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795796418120",
+          "slug": "uyku-arladasi",
+          "sku": "ENS-KNZ8",
+          "name": "uyku arladaşı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796401793-6geby-C37E745C-83D4-41AD-9AEC-4A7F5BE4D67A.png",
+          "unitPrice": 375,
           "stock": 99,
           "quantity": 1
         }
