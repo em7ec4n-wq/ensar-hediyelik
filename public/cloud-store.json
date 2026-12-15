@@ -26001,8 +26001,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797331001994,
+  "updatedAt": 1797339472128,
   "members": [
+    {
+      "id": "bayi-1797339471549",
+      "companyName": "ZEUGMART STUDIO",
+      "contactName": "KARAHAN",
+      "phone": "+905344509461",
+      "email": "",
+      "city": "Kırklareli/Lüleburgaz",
+      "password": "1071.Ugur",
+      "createdAt": "15.12.2026"
+    },
     {
       "id": "bayi-1797330430289",
       "companyName": "Toptan Bayi",
