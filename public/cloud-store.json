@@ -26001,7 +26001,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797330794878,
+  "updatedAt": 1797330799756,
   "members": [
     {
       "id": "bayi-1797330430289",
@@ -26138,6 +26138,16 @@
           "sku": "ENS-0KIY",
           "name": "10 lu kalp kutu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793160781-9ojtb-IMG_9800.jpeg",
+          "unitPrice": 850,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793145736",
+          "slug": "10-lu-kare-kuru",
+          "sku": "ENS-DC1R",
+          "name": "10 lu kare kuru",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793129147-d8jqz-IMG_9801.webp",
           "unitPrice": 850,
           "stock": 99,
           "quantity": 1
