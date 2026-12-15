@@ -26027,8 +26027,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797362462383,
+  "updatedAt": 1797363197958,
   "members": [
+    {
+      "id": "bayi-1797363197559",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5449430249",
+      "city": "",
+      "password": "10051987",
+      "createdAt": "15.12.2026"
+    },
     {
       "id": "bayi-1797362253409",
       "companyName": "Cep Aksesuar",
