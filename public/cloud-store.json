@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797420913664,
+  "updatedAt": 1797420944407,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -29810,6 +29810,16 @@
           "unitPrice": 75,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795680816616",
+          "slug": "isikli-masa-lambasi-ayicik",
+          "sku": "ENS-UUA3",
+          "name": "ışıklı masa lambası ayıcık",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795680799996-3pr0j-IMG_0745.webp",
+          "unitPrice": 95,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
