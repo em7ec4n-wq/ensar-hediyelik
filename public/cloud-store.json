@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797410943420,
+  "updatedAt": 1797416057164,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -27721,7 +27721,19 @@
       "email": "",
       "city": "Kahramanmaras Merkez",
       "password": "omer6489",
-      "createdAt": "10.12.2026"
+      "createdAt": "10.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795458156456",
+          "slug": "isikli-star-master",
+          "sku": "01",
+          "name": "Işıklı Star master",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
+          "unitPrice": 185,
+          "stock": 99,
+          "quantity": 10
+        }
+      ]
     },
     {
       "id": "bayi-1796843961024",
