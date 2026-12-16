@@ -26027,7 +26027,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797407763081,
+  "updatedAt": 1797407769840,
   "members": [
     {
       "id": "bayi-1797363197559",
@@ -28343,7 +28343,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467378659-sefel-IMG_4571.jpeg",
           "unitPrice": 560,
           "stock": 99,
-          "quantity": 1
+          "quantity": 2
         },
         {
           "productId": "custom-1795467229130",
