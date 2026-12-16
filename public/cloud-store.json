@@ -15923,7 +15923,8 @@
           "dosya": "Y-2612 YILBAŞI.pdf",
           "sayfa": 3
         }
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "yilbasi-yj25-181",
@@ -26202,7 +26203,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797429964300,
+  "updatedAt": 1797429996336,
   "members": [
     {
       "id": "bayi-1797424284423",
