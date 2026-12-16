@@ -26027,7 +26027,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797407279093,
+  "updatedAt": 1797407294188,
   "members": [
     {
       "id": "bayi-1797363197559",
@@ -28354,6 +28354,16 @@
           "unitPrice": 560,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795467229130",
+          "slug": "isikli-sesli-uyku-arkadasim-pembe-ayicik-30-cm",
+          "sku": "ENS-D08E",
+          "name": "Işıklı sesli uyku arkadaşım pembe ayıcık 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467186896-bml9q-IMG_4569.jpeg",
+          "unitPrice": 560,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
