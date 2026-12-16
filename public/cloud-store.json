@@ -26027,7 +26027,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797404270908,
+  "updatedAt": 1797404271980,
   "members": [
     {
       "id": "bayi-1797363197559",
@@ -29201,16 +29201,6 @@
       "password": "hastug1607",
       "createdAt": "30.11.2026",
       "cart": [
-        {
-          "productId": "custom-1796402660020",
-          "slug": "dilek-feneri",
-          "sku": "ENS-0EQD",
-          "name": "dilek feneri",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411619023-3h378.jpg",
-          "unitPrice": 45,
-          "stock": 99,
-          "quantity": 2
-        },
         {
           "productId": "custom-1795591286472",
           "slug": "paslanmaz-filtreli-termos",
