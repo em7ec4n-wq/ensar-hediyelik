@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797450807271,
+  "updatedAt": 1797450805796,
   "members": [
     {
       "id": "bayi-1797450637675",
@@ -26387,6 +26387,36 @@
       "password": "1528",
       "createdAt": "16.12.2026",
       "cart": [
+        {
+          "productId": "custom-1795797836006",
+          "slug": "kalste-ses-super-super",
+          "sku": "ENS-QJUU",
+          "name": "kalite ses süper süper",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795797817505-ut0bw-7a73cb89-c521-4aaf-b0a5-fbf5bfb78772.jpeg",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795683348525",
+          "slug": "isikli-sokak-lambali-biblo-10",
+          "sku": "ENS-9ID0",
+          "name": "ışıklı sokak lambalı biblo 10",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683336314-6f73n-IMG_0777.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795683170808",
+          "slug": "isikli-sokak-lambali-biblo",
+          "sku": "ENS-B7MS",
+          "name": "ışıklı sokak lambalı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683092616-tz5l5-IMG_0772.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
         {
           "productId": "custom-1797283024703",
           "slug": "muzikli-atlikarinca",
