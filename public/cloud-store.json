@@ -26206,7 +26206,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797430640600,
+  "updatedAt": 1797430660925,
   "members": [
     {
       "id": "bayi-1797424284423",
@@ -26324,6 +26324,16 @@
           "sku": "ENS-WAL9",
           "name": "kristal lüx lamba  2",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619053710-q5wfx-IMG_9381.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795619406664",
+          "slug": "kristal-oval-lamba",
+          "sku": "ENS-G9PI",
+          "name": "kristal oval lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619394615-snbra-IMG_9387.png",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 1
