@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797449882727,
+  "updatedAt": 1797449990847,
   "members": [
     {
       "id": "bayi-1797442640595",
@@ -26395,16 +26395,6 @@
           "unitPrice": 340,
           "stock": 99,
           "quantity": 3
-        },
-        {
-          "productId": "custom-1795782227087",
-          "slug": "ithal-polyester-kaplumbaga-biblo",
-          "sku": "ENS-29O5",
-          "name": "ithal polyester kaplumbağa biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795782198236-ahaud-IMG_4878.webp",
-          "unitPrice": 175,
-          "stock": 99,
-          "quantity": 2
         },
         {
           "productId": "custom-1795683348525",
