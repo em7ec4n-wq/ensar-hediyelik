@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797445700956,
+  "updatedAt": 1797445723071,
   "members": [
     {
       "id": "bayi-1797442640595",
@@ -26502,6 +26502,16 @@
           "sku": "ENS-MNP6",
           "name": "sevgili temalı fanus",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615394173-5h6mj-d110b659-4ba9-4a8a-89d8-16bfc0c21f1f.jpeg",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795615437320",
+          "slug": "isikli-cicek-buketi",
+          "sku": "ENS-4GEX",
+          "name": "ışıklı çiçek buketi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615423077-0cjcv-6d5ee5c5-979c-4e36-a0c7-3ffd4af87cbe.jpeg",
           "unitPrice": 250,
           "stock": 99,
           "quantity": 2
