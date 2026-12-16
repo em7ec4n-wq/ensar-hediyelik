@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797420582297,
+  "updatedAt": 1797420871489,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -29780,6 +29780,16 @@
           "unitPrice": 60,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1795681380504",
+          "slug": "silikon-isikli-kalp-byk",
+          "sku": "ENS-9J8E",
+          "name": "silikon ışıklı kalp byk",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795681355228-j7sm3-IMG_0752.webp",
+          "unitPrice": 125,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
