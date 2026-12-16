@@ -26234,8 +26234,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797440252032,
+  "updatedAt": 1797440919608,
   "members": [
+    {
+      "id": "bayi-1797440919252",
+      "companyName": "Sammy",
+      "contactName": "Esma Nur Seçilmiş",
+      "phone": "05467201000",
+      "email": "",
+      "city": "İstanbul",
+      "password": "Samet1234.",
+      "createdAt": "16.12.2026"
+    },
     {
       "id": "bayi-1797440251492",
       "companyName": "Melek Bijuteri Akşehir",
