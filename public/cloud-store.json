@@ -15173,7 +15173,8 @@
       ],
       "giftTypes": [
         "Yılbaşı Ürünleri"
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "custom-1795430177131",
@@ -26194,7 +26195,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797429784276,
+  "updatedAt": 1797429904206,
   "members": [
     {
       "id": "bayi-1797424284423",
