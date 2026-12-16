@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1797432937697",
+      "sku": "ENS-FTN1",
+      "slug": "lux-lale-bahce",
+      "name": "lüx lale bahçe",
+      "shortName": "lüx lale bahçe",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 290,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797432916760-3ismi-ED9A8156-77FF-4085-8DCB-DA257BD827DF.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797432916760-3ismi-ED9A8156-77FF-4085-8DCB-DA257BD827DF.png"
+      ],
+      "imageAlt": "lüx lale bahçe (ENS-FTN1)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797426739261",
       "sku": "ENS-S2A5",
       "slug": "saatli-isikli-cakmak",
@@ -26206,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797430660925,
+  "updatedAt": 1797432943100,
   "members": [
     {
       "id": "bayi-1797424284423",
