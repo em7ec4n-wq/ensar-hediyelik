@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797446549845,
+  "updatedAt": 1797449685956,
   "members": [
     {
       "id": "bayi-1797442640595",
@@ -26592,6 +26592,56 @@
           "sku": "ENS-FSCK",
           "name": "büyük boy kar küresi 3",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628993766-35sir-bc84fa84-f363-4c27-a1d4-9705da39aeb9.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795620159239",
+          "slug": "orta-boy-kar-kure-2",
+          "sku": "ENS-JUZ5",
+          "name": "orta boy kar küre 22",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795620146552-73y23-634FBD72-2CEF-450B-A4CD-8EBC3F67B63B.png",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795462738717",
+          "slug": "enstruman-m-kutu-2",
+          "sku": "111",
+          "name": "Enstrüman m kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795462699834-4wapz-IMG_9293.png",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795530744812",
+          "slug": "isikli-buyuk-boy-atli-karinca",
+          "sku": "004",
+          "name": "Işıklı büyük boy atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530723580-b96hg-IMG_9355.jpeg",
+          "unitPrice": 180,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "yilbasi-120cm100t",
+          "slug": "cam-agaci-120-cm-120cm100t",
+          "sku": "120CM100T",
+          "name": "Çam Ağaçı 120 Cm",
+          "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/120cm100t-01.webp",
+          "unitPrice": 320,
+          "stock": 999,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795692334260",
+          "slug": "buyuk-boy-metal-calar-saat-4",
+          "sku": "ENS-8LSP",
+          "name": "Büyük boy metal  çalar saat 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692303400-tbejf-079f566f-e07e-4053-83fd-9e15c341e34e.jpeg",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 2
