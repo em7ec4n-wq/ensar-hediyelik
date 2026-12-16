@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797433878921,
+  "updatedAt": 1797433947947,
   "members": [
     {
       "id": "bayi-1797433878285",
@@ -26275,6 +26275,16 @@
           "unitPrice": 900,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795614755411",
+          "slug": "yuzuk-kutusu",
+          "sku": "ENS-H56H",
+          "name": "yüzük kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614702123-rg4f6-b08796e8-ddc2-4855-bd64-a9597d3a30ef.jpeg",
+          "unitPrice": 350,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
