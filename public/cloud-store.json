@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797462871768,
+  "updatedAt": 1797462876519,
   "members": [
     {
       "id": "bayi-1797461262059",
@@ -26254,7 +26254,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796056506-4jtvs-IMG_4925.webp",
           "unitPrice": 270,
           "stock": 99,
-          "quantity": 15
+          "quantity": 10
         },
         {
           "productId": "custom-1796398344962",
