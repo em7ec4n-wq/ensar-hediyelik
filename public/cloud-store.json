@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797450805796,
+  "updatedAt": 1797450810609,
   "members": [
     {
       "id": "bayi-1797450637675",
@@ -26387,96 +26387,6 @@
       "password": "1528",
       "createdAt": "16.12.2026",
       "cart": [
-        {
-          "productId": "custom-1795797836006",
-          "slug": "kalste-ses-super-super",
-          "sku": "ENS-QJUU",
-          "name": "kalite ses süper süper",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795797817505-ut0bw-7a73cb89-c521-4aaf-b0a5-fbf5bfb78772.jpeg",
-          "unitPrice": 340,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795683348525",
-          "slug": "isikli-sokak-lambali-biblo-10",
-          "sku": "ENS-9ID0",
-          "name": "ışıklı sokak lambalı biblo 10",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683336314-6f73n-IMG_0777.webp",
-          "unitPrice": 260,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795683170808",
-          "slug": "isikli-sokak-lambali-biblo",
-          "sku": "ENS-B7MS",
-          "name": "ışıklı sokak lambalı biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683092616-tz5l5-IMG_0772.webp",
-          "unitPrice": 260,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1797283024703",
-          "slug": "muzikli-atlikarinca",
-          "sku": "ENS-7Y9Y",
-          "name": "müzikli atlıkarınca",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283010237-fkadz-IMG_0868.jpeg",
-          "unitPrice": 190,
-          "stock": 99,
-          "quantity": 4
-        },
-        {
-          "productId": "custom-1795772536248",
-          "slug": "metal-motor-byk",
-          "sku": "ENS-J2JL",
-          "name": "metal motor byk",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795772507629-afyk7-IMG_4862.webp",
-          "unitPrice": 375,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795619030590",
-          "slug": "kristal-lux-lamba",
-          "sku": "ENS-R65J",
-          "name": "kristal lüx lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619016851-dw0pt-IMG_9384.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795619133622",
-          "slug": "kristal-lux-lamba-2",
-          "sku": "ENS-WAL9",
-          "name": "kristal lüx lamba  2",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619053710-q5wfx-IMG_9381.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795619406664",
-          "slug": "kristal-oval-lamba",
-          "sku": "ENS-G9PI",
-          "name": "kristal oval lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619394615-snbra-IMG_9387.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795793145736",
-          "slug": "10-lu-kare-kuru",
-          "sku": "ENS-DC1R",
-          "name": "10 lu kare kuru",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793129147-d8jqz-IMG_9801.webp",
-          "unitPrice": 850,
-          "stock": 99,
-          "quantity": 2
-        },
         {
           "productId": "custom-1795615437320",
           "slug": "isikli-cicek-buketi",
