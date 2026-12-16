@@ -26203,7 +26203,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797430010814,
+  "updatedAt": 1797430027697,
   "members": [
     {
       "id": "bayi-1797424284423",
@@ -26254,6 +26254,16 @@
           "unitPrice": 175,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795698037658",
+          "slug": "kartal-biblo",
+          "sku": "ENS-SK13",
+          "name": "kartal biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795698012941-1k92k-IMG_4848.webp",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
