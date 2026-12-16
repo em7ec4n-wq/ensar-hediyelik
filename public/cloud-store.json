@@ -16349,7 +16349,8 @@
           "dosya": "Y-2612 YILBAŞI.pdf",
           "sayfa": 5
         }
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "yilbasi-1545-m",
@@ -26204,7 +26205,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797430028966,
+  "updatedAt": 1797430062584,
   "members": [
     {
       "id": "bayi-1797424284423",
