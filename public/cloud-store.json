@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797422187870,
+  "updatedAt": 1797422227315,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -29851,6 +29851,16 @@
           "unitPrice": 160,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795546678067",
+          "slug": "yilisik-ordek-aksesuar-pelus-45-cm",
+          "sku": "ENS-WWE1",
+          "name": "yılışık ördek aksesuar peluş 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795546648469-8gdu7-IMG_4595.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
