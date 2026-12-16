@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797450814581,
+  "updatedAt": 1797450817785,
   "members": [
     {
       "id": "bayi-1797450637675",
@@ -26386,118 +26386,7 @@
       "city": "DENİZLİ/SARAYKÖY",
       "password": "1528",
       "createdAt": "16.12.2026",
-      "cart": [
-        {
-          "productId": "custom-1795628560797",
-          "slug": "buyuk-boy-kar-kuresi",
-          "sku": "ENS-L2WY",
-          "name": "büyük boy kar küresi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628646086-atyqd.jpg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795629085108",
-          "slug": "buyuk-boy-kar-kuresi-4",
-          "sku": "ENS-J1QY",
-          "name": "büyük boy kar küresi 4",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629024698-10bm4-5addfe64-0994-49f8-80ff-eed973374d68.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795708961244",
-          "slug": "325-tl",
-          "sku": "ENS-ST91",
-          "name": "kar küresi büyük boy",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708958270-wrx8z-D2057F3D-7A82-48E0-8F57-C1519E4AD188.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795708510041",
-          "slug": "buyuk-boy-kar-kure-2",
-          "sku": "ENS-E50Q",
-          "name": "büyük boy kar küre 2",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708949300-2z4jg-36D87638-872E-4388-9D9C-B735757FAC4C.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795629014532",
-          "slug": "buyuk-boy-kar-kuresi-3",
-          "sku": "ENS-FSCK",
-          "name": "büyük boy kar küresi 3",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628993766-35sir-bc84fa84-f363-4c27-a1d4-9705da39aeb9.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795620159239",
-          "slug": "orta-boy-kar-kure-2",
-          "sku": "ENS-JUZ5",
-          "name": "orta boy kar küre 22",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795620146552-73y23-634FBD72-2CEF-450B-A4CD-8EBC3F67B63B.png",
-          "unitPrice": 190,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795530744812",
-          "slug": "isikli-buyuk-boy-atli-karinca",
-          "sku": "004",
-          "name": "Işıklı büyük boy atlı karınca",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530723580-b96hg-IMG_9355.jpeg",
-          "unitPrice": 180,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "yilbasi-120cm100t",
-          "slug": "cam-agaci-120-cm-120cm100t",
-          "sku": "120CM100T",
-          "name": "Çam Ağaçı 120 Cm",
-          "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/120cm100t-01.webp",
-          "unitPrice": 320,
-          "stock": 999,
-          "quantity": 4
-        },
-        {
-          "productId": "custom-1795692334260",
-          "slug": "buyuk-boy-metal-calar-saat-4",
-          "sku": "ENS-8LSP",
-          "name": "Büyük boy metal  çalar saat 4",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692303400-tbejf-079f566f-e07e-4053-83fd-9e15c341e34e.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795692221713",
-          "slug": "buyuk-boy-metal-calar-saat-3-2",
-          "sku": "ENS-G2NT",
-          "name": "Büyük boy metal  çalar saat 3",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692186902-4agth-efde15df-b133-4911-8b3a-46bc0db49406.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795466123532",
-          "slug": "metal-lux-saat",
-          "sku": "123",
-          "name": "Metal lüx saat",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795466090629-c4oa7-a09933f8-6d3e-409a-a820-f4f08623702b.jpeg",
-          "unitPrice": 285,
-          "stock": 99,
-          "quantity": 2
-        }
-      ]
+      "cart": []
     },
     {
       "id": "bayi-1797410943067",
