@@ -26234,8 +26234,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797450223397,
+  "updatedAt": 1797450638075,
   "members": [
+    {
+      "id": "bayi-1797450637675",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5366373399",
+      "city": "",
+      "password": "Takıto1",
+      "createdAt": "16.12.2026"
+    },
     {
       "id": "bayi-1797442640595",
       "companyName": "Bilim kitap kırtasiye",
