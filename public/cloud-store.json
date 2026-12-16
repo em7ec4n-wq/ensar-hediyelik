@@ -450,22 +450,22 @@
   ],
   "products": [
     {
-      "id": "custom-1797426501976",
-      "sku": "ENS-FAMK",
-      "slug": "buyuk-boy-dijital-saat",
-      "name": "büyük boy dijital saat",
-      "shortName": "büyük boy dijital saat",
+      "id": "custom-1797426623979",
+      "sku": "ENS-7720",
+      "slug": "kucuk-boy-dijital-saat",
+      "name": "küçük boy dijital saat",
+      "shortName": "küçük boy dijital saat",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 250,
+      "price": 200,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426485557-rm5uk-049B9FD5-FFE7-4E81-9812-43E8D39B9A64.png",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426612515-w28fn-11C7328A-6BA9-474D-8413-4B14D72F83B2.png",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426485557-rm5uk-049B9FD5-FFE7-4E81-9812-43E8D39B9A64.png"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426612515-w28fn-11C7328A-6BA9-474D-8413-4B14D72F83B2.png"
       ],
-      "imageAlt": "büyük boy dijital saat (ENS-FAMK)",
+      "imageAlt": "küçük boy dijital saat (ENS-7720)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -26142,7 +26142,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797426631519,
+  "updatedAt": 1797426632191,
   "members": [
     {
       "id": "bayi-1797424284423",
