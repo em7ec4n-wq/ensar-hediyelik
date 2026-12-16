@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797449710460,
+  "updatedAt": 1797449735229,
   "members": [
     {
       "id": "bayi-1797442640595",
@@ -26653,6 +26653,16 @@
           "name": "Büyük boy metal  çalar saat 3",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692186902-4agth-efde15df-b133-4911-8b3a-46bc0db49406.jpeg",
           "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795466123532",
+          "slug": "metal-lux-saat",
+          "sku": "123",
+          "name": "Metal lüx saat",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795466090629-c4oa7-a09933f8-6d3e-409a-a820-f4f08623702b.jpeg",
+          "unitPrice": 285,
           "stock": 99,
           "quantity": 2
         }
