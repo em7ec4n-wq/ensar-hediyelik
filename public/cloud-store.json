@@ -26206,7 +26206,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797430073659,
+  "updatedAt": 1797430203239,
   "members": [
     {
       "id": "bayi-1797424284423",
@@ -26255,6 +26255,26 @@
           "name": "ithal polyester kaplumbağa biblo",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795782198236-ahaud-IMG_4878.webp",
           "unitPrice": 175,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795698037658",
+          "slug": "kartal-biblo",
+          "sku": "ENS-SK13",
+          "name": "kartal biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795698012941-1k92k-IMG_4848.webp",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795683348525",
+          "slug": "isikli-sokak-lambali-biblo-10",
+          "sku": "ENS-9ID0",
+          "name": "ışıklı sokak lambalı biblo 10",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683336314-6f73n-IMG_0777.webp",
+          "unitPrice": 260,
           "stock": 99,
           "quantity": 2
         }
