@@ -15566,7 +15566,8 @@
           "dosya": "Y-2612 YILBAŞI.pdf",
           "sayfa": 1
         }
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "yilbasi-6169-05",
@@ -26195,7 +26196,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797429904206,
+  "updatedAt": 1797429913844,
   "members": [
     {
       "id": "bayi-1797424284423",
