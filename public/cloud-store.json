@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797449685956,
+  "updatedAt": 1797449710460,
   "members": [
     {
       "id": "bayi-1797442640595",
@@ -26642,6 +26642,16 @@
           "sku": "ENS-8LSP",
           "name": "Büyük boy metal  çalar saat 4",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692303400-tbejf-079f566f-e07e-4053-83fd-9e15c341e34e.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795692221713",
+          "slug": "buyuk-boy-metal-calar-saat-3-2",
+          "sku": "ENS-G2NT",
+          "name": "Büyük boy metal  çalar saat 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692186902-4agth-efde15df-b133-4911-8b3a-46bc0db49406.jpeg",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 2
