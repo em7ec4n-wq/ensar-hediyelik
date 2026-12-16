@@ -26027,7 +26027,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797406907984,
+  "updatedAt": 1797407279093,
   "members": [
     {
       "id": "bayi-1797363197559",
@@ -28344,6 +28344,16 @@
           "unitPrice": 215,
           "stock": 999,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1795467485944",
+          "slug": "isikli-sesli-uyku-arkadasim-pelus-ayicik-kahverengi-30-cm",
+          "sku": "ENS-43PJ",
+          "name": "Işıklı sesli uyku arkadaşım peluş ayıcık kahverengi 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467378659-sefel-IMG_4571.jpeg",
+          "unitPrice": 560,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
