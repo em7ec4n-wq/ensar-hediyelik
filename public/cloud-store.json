@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797421233899,
+  "updatedAt": 1797422167670,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -29831,6 +29831,16 @@
           "stock": 99,
           "quantity": 4,
           "note": "Beyaz, krem, vişne, pembe"
+        },
+        {
+          "productId": "custom-1795547162681",
+          "slug": "yilisik-sari-sapkali-ordek-aksesuar-45-cm",
+          "sku": "ENS-100A",
+          "name": "yılışık sarı şapkalı ördek aksesuar 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547132559-c0wem-IMG_4603.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
