@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797450638075,
+  "updatedAt": 1797450730255,
   "members": [
     {
       "id": "bayi-1797450637675",
@@ -26243,7 +26243,19 @@
       "phone": "5366373399",
       "city": "",
       "password": "Takıto1",
-      "createdAt": "16.12.2026"
+      "createdAt": "16.12.2026",
+      "cart": [
+        {
+          "productId": "yilbasi-a-1-6",
+          "slug": "sakalli-noel-baba-23cm-a-1-6",
+          "sku": "A-1-6",
+          "name": "Sakallı Noel Baba 23Cm",
+          "image": "/ensar-yilbasi/gorseller/noel-baba/a-1-6-01.webp",
+          "unitPrice": 55,
+          "stock": 999,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1797442640595",
