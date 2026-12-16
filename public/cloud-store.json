@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797434974807,
+  "updatedAt": 1797435228854,
   "members": [
     {
       "id": "bayi-1797433878285",
@@ -30242,6 +30242,16 @@
           "name": "yb anahtarlık  paket 12 li",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047591715-id9rv-IMG_9920.jpeg",
           "unitPrice": 324,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793340654",
+          "slug": "yazili-kupa-bardak-koli-60-adetli",
+          "sku": "ENS-FGWA",
+          "name": "yazılı kupa bardak koli 60 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793310713-c33pa-281c81fa-9394-49a1-a762-1a9634882223.jpeg",
+          "unitPrice": 3900,
           "stock": 99,
           "quantity": 1
         }
