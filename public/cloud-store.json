@@ -26027,7 +26027,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797404284085,
+  "updatedAt": 1797404284745,
   "members": [
     {
       "id": "bayi-1797363197559",
@@ -29211,17 +29211,6 @@
           "stock": 99,
           "quantity": 2,
           "note": "Siyah ve krem"
-        },
-        {
-          "productId": "custom-1795591407690",
-          "slug": "travel-tumbler-500-ml",
-          "sku": "ENS-K7JU",
-          "name": "travel tumbler 500 ml",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597485482-odszu.jpg",
-          "unitPrice": 300,
-          "stock": 99,
-          "quantity": 1,
-          "note": "Siyah ve mavi"
         }
       ]
     },
