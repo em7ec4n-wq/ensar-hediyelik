@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1797426501976",
+      "sku": "ENS-FAMK",
+      "slug": "buyuk-boy-dijital-saat",
+      "name": "büyük boy dijital saat",
+      "shortName": "büyük boy dijital saat",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426485557-rm5uk-049B9FD5-FFE7-4E81-9812-43E8D39B9A64.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426485557-rm5uk-049B9FD5-FFE7-4E81-9812-43E8D39B9A64.png"
+      ],
+      "imageAlt": "büyük boy dijital saat (ENS-FAMK)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797362451426",
       "sku": "ENS-9AML",
       "slug": "lux-divit-set",
@@ -26116,7 +26142,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797424284923,
+  "updatedAt": 1797426631519,
   "members": [
     {
       "id": "bayi-1797424284423",
