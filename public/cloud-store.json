@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1797426691281",
+      "sku": "ENS-1OUA",
+      "slug": "saatli-anahtarlikli-isikli-saat",
+      "name": "saatli anahtarlıklı ışıklı saat",
+      "shortName": "saatli anahtarlıklı ışıklı saat",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426672907-cujee-04A57DFE-246D-4A5D-9AFA-4DF1D2EED1FB.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426672907-cujee-04A57DFE-246D-4A5D-9AFA-4DF1D2EED1FB.png"
+      ],
+      "imageAlt": "saatli anahtarlıklı ışıklı saat (ENS-1OUA)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797426623979",
       "sku": "ENS-7720",
       "slug": "kucuk-boy-dijital-saat",
@@ -26142,7 +26168,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797426632191,
+  "updatedAt": 1797426699393,
   "members": [
     {
       "id": "bayi-1797424284423",
