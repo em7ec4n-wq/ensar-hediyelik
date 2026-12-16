@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797420944407,
+  "updatedAt": 1797421233899,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -29820,6 +29820,17 @@
           "unitPrice": 95,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795547656394",
+          "slug": "pelus-ayicik-25-cm",
+          "sku": "ENS-OKV2",
+          "name": "peluş ayıcık 25 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547643968-b4281-IMG_4612.jpeg",
+          "unitPrice": 155,
+          "stock": 99,
+          "quantity": 4,
+          "note": "Beyaz, krem, vişne, pembe"
         }
       ]
     },
