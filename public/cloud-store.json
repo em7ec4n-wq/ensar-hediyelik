@@ -26234,8 +26234,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797440919608,
+  "updatedAt": 1797442641052,
   "members": [
+    {
+      "id": "bayi-1797442640595",
+      "companyName": "Bilim kitap kırtasiye",
+      "contactName": "Remzi Akfırat",
+      "phone": "5324371896",
+      "email": "",
+      "city": "Siverek",
+      "password": "861907R63r.",
+      "createdAt": "16.12.2026"
+    },
     {
       "id": "bayi-1797440919252",
       "companyName": "Sammy",
