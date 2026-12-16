@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797449990847,
+  "updatedAt": 1797450044496,
   "members": [
     {
       "id": "bayi-1797442640595",
@@ -26473,16 +26473,6 @@
           "name": "10 lu kare kuru",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793129147-d8jqz-IMG_9801.webp",
           "unitPrice": 850,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795615414105",
-          "slug": "sevgili-temali-fanus",
-          "sku": "ENS-MNP6",
-          "name": "sevgili temalı fanus",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615394173-5h6mj-d110b659-4ba9-4a8a-89d8-16bfc0c21f1f.jpeg",
-          "unitPrice": 250,
           "stock": 99,
           "quantity": 2
         },
