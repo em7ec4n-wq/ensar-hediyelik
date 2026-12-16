@@ -26194,7 +26194,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797428184925,
+  "updatedAt": 1797428425749,
   "members": [
     {
       "id": "bayi-1797424284423",
@@ -26212,6 +26212,16 @@
           "sku": "ENS-SXTL",
           "name": "sevgili lüx ışıklı ahşap",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795801092902-rut9z-C4CFD05E-5E72-4F41-8B5F-06A4E3EF8504.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795800789997",
+          "slug": "isikli-lux-fanus",
+          "sku": "ENS-3ZT6",
+          "name": "ışıklı lüx fanus",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795800777125-sqrv5-50F37AD9-EB16-4CC4-9322-ADB2DFED4D90.png",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 2
