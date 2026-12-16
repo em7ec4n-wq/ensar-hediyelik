@@ -26234,8 +26234,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797432943100,
+  "updatedAt": 1797433742885,
   "members": [
+    {
+      "id": "bayi-1797433742194",
+      "companyName": "Glow bujiteri",
+      "contactName": "Tuğba İnan",
+      "phone": "05344632771",
+      "email": "",
+      "city": "Afyonkarahisar Sandıklı",
+      "password": "632771tm",
+      "createdAt": "16.12.2026"
+    },
     {
       "id": "bayi-1797424284423",
       "companyName": "HEDİYELİK  EŞYA",
