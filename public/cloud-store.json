@@ -26116,8 +26116,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797422227315,
+  "updatedAt": 1797424284923,
   "members": [
+    {
+      "id": "bayi-1797424284423",
+      "companyName": "HEDİYELİK  EŞYA",
+      "contactName": "ÇETİN  KARAMAN",
+      "phone": "05465208645",
+      "email": "",
+      "city": "DENİZLİ/SARAYKÖY",
+      "password": "1528",
+      "createdAt": "16.12.2026"
+    },
     {
       "id": "bayi-1797410943067",
       "companyName": "ANI MOB İLT BİL HALI SAN TİC LTD ŞTİ",
