@@ -26027,7 +26027,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797406856466,
+  "updatedAt": 1797406907984,
   "members": [
     {
       "id": "bayi-1797363197559",
@@ -28332,6 +28332,16 @@
           "name": "Yılbaşı Ağaç Süsü",
           "image": "/ensar-yilbasi/gorseller/agac-susleri/6169-09-01.webp",
           "unitPrice": 135,
+          "stock": 999,
+          "quantity": 5
+        },
+        {
+          "productId": "yilbasi-6169-14",
+          "slug": "yilbasi-agac-susu-6169-14",
+          "sku": "6169-14",
+          "name": "Yılbaşı Ağaç Süsü",
+          "image": "/ensar-yilbasi/gorseller/agac-susleri/6169-14-01.webp",
+          "unitPrice": 215,
           "stock": 999,
           "quantity": 5
         }
