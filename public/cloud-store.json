@@ -15888,7 +15888,8 @@
           "dosya": "Y-2612 YILBAŞI.pdf",
           "sayfa": 3
         }
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "yilbasi-yj25-174",
@@ -26203,7 +26204,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797430027697,
+  "updatedAt": 1797430028966,
   "members": [
     {
       "id": "bayi-1797424284423",
@@ -26254,16 +26255,6 @@
           "unitPrice": 175,
           "stock": 99,
           "quantity": 2
-        },
-        {
-          "productId": "custom-1795698037658",
-          "slug": "kartal-biblo",
-          "sku": "ENS-SK13",
-          "name": "kartal biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795698012941-1k92k-IMG_4848.webp",
-          "unitPrice": 510,
-          "stock": 99,
-          "quantity": 1
         }
       ]
     },
