@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797433958154,
+  "updatedAt": 1797433966699,
   "members": [
     {
       "id": "bayi-1797433878285",
@@ -26293,6 +26293,16 @@
           "name": "3 lü kalp kutu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793532880-rjj89-IMG_9806.webp",
           "unitPrice": 190,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793178247",
+          "slug": "10-lu-kalp-kutu",
+          "sku": "ENS-0KIY",
+          "name": "10 lu kalp kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793160781-9ojtb-IMG_9800.jpeg",
+          "unitPrice": 850,
           "stock": 99,
           "quantity": 1
         }
