@@ -26234,8 +26234,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797437590566,
+  "updatedAt": 1797440252032,
   "members": [
+    {
+      "id": "bayi-1797440251492",
+      "companyName": "Melek Bijuteri Akşehir",
+      "contactName": "Melek kılıç özdil",
+      "phone": "5056480377",
+      "email": "",
+      "city": "KONYA Akşehir",
+      "password": "42hsyn42Mk.",
+      "createdAt": "16.12.2026"
+    },
     {
       "id": "bayi-1797437590151",
       "companyName": "Toptan Bayi",
