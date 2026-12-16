@@ -23442,6 +23442,95 @@
   ],
   "orders": [
     {
+      "id": "ENS-844167",
+      "createdAt": "2026-12-16T07:57:24.167Z",
+      "customerName": "Roza çiçek evi",
+      "customerEmail": "",
+      "customerPhone": "05379520050",
+      "address": "Altıok mahallesi 601 sokak no 28 A \nBismil/Diyarbakır",
+      "city": "",
+      "paymentMethod": "havale-eft",
+      "notes": "Havale",
+      "items": [
+        {
+          "productId": "custom-1795464181758",
+          "sku": "103",
+          "slug": "kalp-el-isitici",
+          "name": "Kalp el ısıtıcı",
+          "quantity": 10,
+          "unitPrice": 50
+        },
+        {
+          "productId": "yilbasi-6169-02",
+          "sku": "6169-02",
+          "slug": "yilbasi-agac-susu-6169-02",
+          "name": "Yılbaşı Ağaç Süsü",
+          "quantity": 5,
+          "unitPrice": 77
+        },
+        {
+          "productId": "yilbasi-6169-01",
+          "sku": "6169-01",
+          "slug": "yilbasi-agac-susu-6169-01",
+          "name": "Yılbaşı Ağaç Süsü",
+          "quantity": 5,
+          "unitPrice": 66
+        },
+        {
+          "productId": "yilbasi-6169-03",
+          "sku": "6169-03",
+          "slug": "yilbasi-agac-susu-6169-03",
+          "name": "Yılbaşı Ağaç Süsü",
+          "quantity": 5,
+          "unitPrice": 89
+        },
+        {
+          "productId": "yilbasi-6169-05",
+          "sku": "6169-05",
+          "slug": "yilbasi-agac-susu-6169-05",
+          "name": "Yılbaşı Ağaç Süsü",
+          "quantity": 5,
+          "unitPrice": 160
+        },
+        {
+          "productId": "yilbasi-6169-09",
+          "sku": "6169-09",
+          "slug": "yilbasi-agac-susu-6169-09",
+          "name": "Yılbaşı Ağaç Süsü",
+          "quantity": 5,
+          "unitPrice": 135
+        },
+        {
+          "productId": "yilbasi-6169-14",
+          "sku": "6169-14",
+          "slug": "yilbasi-agac-susu-6169-14",
+          "name": "Yılbaşı Ağaç Süsü",
+          "quantity": 5,
+          "unitPrice": 215
+        },
+        {
+          "productId": "custom-1795467485944",
+          "sku": "ENS-43PJ",
+          "slug": "isikli-sesli-uyku-arkadasim-pelus-ayicik-kahverengi-30-cm",
+          "name": "Işıklı sesli uyku arkadaşım peluş ayıcık kahverengi 30 cm",
+          "quantity": 2,
+          "unitPrice": 560
+        },
+        {
+          "productId": "custom-1795467229130",
+          "sku": "ENS-D08E",
+          "slug": "isikli-sesli-uyku-arkadasim-pembe-ayicik-30-cm",
+          "name": "Işıklı sesli uyku arkadaşım pembe ayıcık 30 cm",
+          "quantity": 3,
+          "unitPrice": 560
+        }
+      ],
+      "subtotal": 7010,
+      "shippingFee": 0,
+      "total": 7010,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-447661",
       "createdAt": "2026-12-14T14:44:07.661Z",
       "customerName": "Jumbo group ambalaj limited şirketi",
@@ -26027,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797407773269,
+  "updatedAt": 1797407844903,
   "members": [
     {
       "id": "bayi-1797363197559",
