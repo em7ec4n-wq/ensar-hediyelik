@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797422167670,
+  "updatedAt": 1797422187870,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -29838,6 +29838,16 @@
           "sku": "ENS-100A",
           "name": "yılışık sarı şapkalı ördek aksesuar 45 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547132559-c0wem-IMG_4603.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795547066879",
+          "slug": "yilisik-koyun-aksesuar-pelus-45-cm",
+          "sku": "ENS-DU92",
+          "name": "yılışık koyun aksesuar peluş 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547039590-ylhs9-IMG_4601.jpeg",
           "unitPrice": 160,
           "stock": 99,
           "quantity": 2
