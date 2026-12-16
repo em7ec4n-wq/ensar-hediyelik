@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797420897620,
+  "updatedAt": 1797420913664,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -29798,6 +29798,16 @@
           "name": "silikon ışıklı kalp kçk",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795681169592-kh64b-IMG_0752.webp",
           "unitPrice": 55,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795681284128",
+          "slug": "silikon-isikli-kalp",
+          "sku": "ENS-RQ42",
+          "name": "silikon ışıklı kalp orta",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795681290541-zb6kw-IMG_0752.webp",
+          "unitPrice": 75,
           "stock": 99,
           "quantity": 2
         }
