@@ -26116,7 +26116,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797416284299,
+  "updatedAt": 1797420582297,
   "members": [
     {
       "id": "bayi-1797410943067",
@@ -29769,7 +29769,19 @@
       "phone": "05436063461",
       "city": "",
       "password": "ts34446161",
-      "createdAt": "28.11.2026"
+      "createdAt": "28.11.2026",
+      "cart": [
+        {
+          "productId": "custom-1795681619281",
+          "slug": "isikli-melek",
+          "sku": "ENS-P35Q",
+          "name": "ışıklı melek",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795681566605-7jnjr-IMG_0755.webp",
+          "unitPrice": 60,
+          "stock": 99,
+          "quantity": 4
+        }
+      ]
     },
     {
       "id": "bayi-1795865059978",
