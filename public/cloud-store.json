@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797433774095,
+  "updatedAt": 1797433804097,
   "members": [
     {
       "id": "bayi-1797433774659",
@@ -26254,7 +26254,19 @@
       "email": "",
       "city": "Afyonkarahisar Sandıklı",
       "password": "632771tm",
-      "createdAt": "16.12.2026"
+      "createdAt": "16.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1796390762515",
+          "slug": "mini-kar-kure-paket-12-li",
+          "sku": "ENS-RS2I",
+          "name": "mini kar küre paket 12 li",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796390732683-0up86-image.jpg",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1797424284423",
