@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797495374612,
+  "updatedAt": 1797495400413,
   "members": [
     {
       "id": "bayi-1797461262059",
@@ -31752,6 +31752,16 @@
           "unitPrice": 10,
           "stock": 99,
           "quantity": 40
+        },
+        {
+          "productId": "custom-1795945652915",
+          "slug": "denge-balans-topu-new",
+          "sku": "ENS-ZU10",
+          "name": "denge balans topu new",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945616901-0l87q-IMG_4996.webp",
+          "unitPrice": 355,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
