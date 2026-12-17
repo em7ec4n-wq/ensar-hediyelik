@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797495572530,
+  "updatedAt": 1797495585649,
   "members": [
     {
       "id": "bayi-1797461262059",
@@ -31780,6 +31780,16 @@
           "name": "balerin müzik kutu 1",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411616978-rvnr3.jpg",
           "unitPrice": 375,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795530703240",
+          "slug": "istiridye-balerin-m-kutu",
+          "sku": "004",
+          "name": "İstiridye balerin m kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530685764-dbghq-IMG_9353.jpeg",
+          "unitPrice": 290,
           "stock": 99,
           "quantity": 2
         }
