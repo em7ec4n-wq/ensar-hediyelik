@@ -26235,8 +26235,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797535066702,
+  "updatedAt": 1797536301357,
   "members": [
+    {
+      "id": "bayi-1797536301106",
+      "companyName": "Özsümer",
+      "contactName": "İlknur özsümer",
+      "phone": "05071918565",
+      "email": "",
+      "city": "Soke",
+      "password": "5131248",
+      "createdAt": "17.12.2026"
+    },
     {
       "id": "bayi-1797521541009",
       "companyName": "DK Atelier",
