@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797495585649,
+  "updatedAt": 1797495602448,
   "members": [
     {
       "id": "bayi-1797461262059",
@@ -31790,6 +31790,16 @@
           "name": "İstiridye balerin m kutu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530685764-dbghq-IMG_9353.jpeg",
           "unitPrice": 290,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795458568168",
+          "slug": "nostalji-gorunumlu-tel-muzik-kutusu-2",
+          "sku": "ENS-MTN5",
+          "name": "Nostalji görünümlü tel müzik kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458530251-eshv2-IMG_5635.jpeg",
+          "unitPrice": 550,
           "stock": 99,
           "quantity": 2
         }
