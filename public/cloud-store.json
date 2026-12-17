@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797534690781,
+  "updatedAt": 1797535066702,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -26550,6 +26550,16 @@
           "unitPrice": 275,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1797283234869",
+          "slug": "mini-boy-kar-kuresi-paket-12-adetli",
+          "sku": "ENS-WU3R",
+          "name": "mini boy kar küresi paket 12 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283208548-mv58i-0F920FD1-B685-46C5-ACF4-8D96E5EB5291.png",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
