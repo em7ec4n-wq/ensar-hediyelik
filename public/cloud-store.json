@@ -26235,8 +26235,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797518267739,
+  "updatedAt": 1797521541424,
   "members": [
+    {
+      "id": "bayi-1797521541009",
+      "companyName": "DK Atelier",
+      "contactName": "Funda Tutku Kocayiğit",
+      "phone": "5324025298",
+      "email": "",
+      "city": "",
+      "password": "Damla123.",
+      "createdAt": "17.12.2026"
+    },
     {
       "id": "bayi-1797518267294",
       "companyName": "Toptan Bayi",
