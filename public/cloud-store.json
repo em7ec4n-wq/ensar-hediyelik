@@ -26234,7 +26234,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797495447986,
+  "updatedAt": 1797495572530,
   "members": [
     {
       "id": "bayi-1797461262059",
@@ -31770,6 +31770,16 @@
           "name": "sulu kalpli tıpalı şişe biblo",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792209784-crcwe-IMG_4902.webp",
           "unitPrice": 175,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796400303586",
+          "slug": "balerin-muzik-kutu-1",
+          "sku": "ENS-PJYX",
+          "name": "balerin müzik kutu 1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411616978-rvnr3.jpg",
+          "unitPrice": 375,
           "stock": 99,
           "quantity": 2
         }
