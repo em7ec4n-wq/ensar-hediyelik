@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797529630271,
+  "updatedAt": 1797529632871,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30551,36 +30551,6 @@
       "password": "20101985",
       "createdAt": "27.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795619168949",
-          "slug": "kristal-ay-lamba",
-          "sku": "ENS-WWEW",
-          "name": "kristal ay lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619155085-bwu55-IMG_9389.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795619251187",
-          "slug": "kristal-yildiz-lamba",
-          "sku": "ENS-R7WN",
-          "name": "kristal yıldız lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619234335-7rc43-IMG_9388.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795619291340",
-          "slug": "kristal-lux-ucgen-lamba",
-          "sku": "ENS-90CQ",
-          "name": "kristal lüx üçgen lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619277466-6r0qw-IMG_9385.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
         {
           "productId": "custom-1795619406664",
           "slug": "kristal-oval-lamba",
