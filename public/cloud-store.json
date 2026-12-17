@@ -1932,7 +1932,8 @@
       ],
       "giftTypes": [
         "Hediyelik Ürünler"
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "custom-1796319797584",
@@ -26234,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797501136529,
+  "updatedAt": 1797501151975,
   "members": [
     {
       "id": "bayi-1797461262059",
