@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797529628409,
+  "updatedAt": 1797529630271,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30551,26 +30551,6 @@
       "password": "20101985",
       "createdAt": "27.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795619030590",
-          "slug": "kristal-lux-lamba",
-          "sku": "ENS-R65J",
-          "name": "kristal lüx lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619016851-dw0pt-IMG_9384.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795619133622",
-          "slug": "kristal-lux-lamba-2",
-          "sku": "ENS-WAL9",
-          "name": "kristal lüx lamba  2",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619053710-q5wfx-IMG_9381.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
         {
           "productId": "custom-1795619168949",
           "slug": "kristal-ay-lamba",
