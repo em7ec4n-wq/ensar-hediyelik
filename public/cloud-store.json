@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797536301357,
+  "updatedAt": 1797536475943,
   "members": [
     {
       "id": "bayi-1797536301106",
@@ -26245,7 +26245,20 @@
       "email": "",
       "city": "Soke",
       "password": "5131248",
-      "createdAt": "17.12.2026"
+      "createdAt": "17.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795692334260",
+          "slug": "buyuk-boy-metal-calar-saat-4",
+          "sku": "ENS-8LSP",
+          "name": "Büyük boy metal  çalar saat 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692303400-tbejf-079f566f-e07e-4053-83fd-9e15c341e34e.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1,
+          "note": "Vizon renk olsun"
+        }
+      ]
     },
     {
       "id": "bayi-1797521541009",
