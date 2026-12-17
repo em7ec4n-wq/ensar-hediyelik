@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797529635723,
+  "updatedAt": 1797529637263,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30551,26 +30551,6 @@
       "password": "20101985",
       "createdAt": "27.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795679509731",
-          "slug": "sulu-kum-saati-3",
-          "sku": "ENS-FABN",
-          "name": "sulu kum saati 3",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679473145-0t01o-IMG_4798.webp",
-          "unitPrice": 205,
-          "stock": 99,
-          "quantity": 4
-        },
-        {
-          "productId": "custom-1795679402396",
-          "slug": "sulu-kum-saati-1",
-          "sku": "ENS-NL3V",
-          "name": "sulu kum saati 1",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679355275-3o7o3-IMG_4797.webp",
-          "unitPrice": 180,
-          "stock": 99,
-          "quantity": 4
-        },
         {
           "productId": "prod-460",
           "slug": "15-dakikalik-metal-kum-saati",
