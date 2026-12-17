@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797529618688,
+  "updatedAt": 1797529620954,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30551,26 +30551,6 @@
       "password": "20101985",
       "createdAt": "27.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795791198856",
-          "slug": "sulu-sise-biblo-4",
-          "sku": "ENS-TZZL",
-          "name": "sulu şişe biblo 4",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791180681-8fz3q-IMG_4890.webp",
-          "unitPrice": 175,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795791230795",
-          "slug": "sulu-sise-biblo-5",
-          "sku": "ENS-R4HD",
-          "name": "sulu şişe biblo 5",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791211415-e4y3q-IMG_4889.webp",
-          "unitPrice": 175,
-          "stock": 99,
-          "quantity": 3
-        },
         {
           "productId": "custom-1795792295081",
           "slug": "sulu-kalpli-tipali-sise-biblo",
