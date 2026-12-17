@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797521541424,
+  "updatedAt": 1797529608584,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30717,7 +30717,7 @@
           "sku": "ENS-NDT9",
           "name": "aşk ölçer",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795537212127-jia2m.png",
-          "unitPrice": 90,
+          "unitPrice": 100,
           "stock": 99,
           "quantity": 6
         },
