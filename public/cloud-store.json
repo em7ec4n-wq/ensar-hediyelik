@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797529619841,
+  "updatedAt": 1797529624078,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30551,46 +30551,6 @@
       "password": "20101985",
       "createdAt": "27.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795791230795",
-          "slug": "sulu-sise-biblo-5",
-          "sku": "ENS-R4HD",
-          "name": "sulu şişe biblo 5",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791211415-e4y3q-IMG_4889.webp",
-          "unitPrice": 175,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795792295081",
-          "slug": "sulu-kalpli-tipali-sise-biblo",
-          "sku": "ENS-LNRM",
-          "name": "sulu kalpli tıpalı şişe biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792209784-crcwe-IMG_4902.webp",
-          "unitPrice": 175,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795792372219",
-          "slug": "isikli-kalpli-sulu-biblo",
-          "sku": "ENS-USBE",
-          "name": "ışıklı kalpli sulu biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792348953-x8xrq-IMG_4903.webp",
-          "unitPrice": 165,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795793005582",
-          "slug": "kuru-guk",
-          "sku": "ENS-Y92K",
-          "name": "kuru gük",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792992514-13vsx-IMG_9799.jpeg",
-          "unitPrice": 30,
-          "stock": 99,
-          "quantity": 12
-        },
         {
           "productId": "custom-1795789703116",
           "slug": "selale-5",
