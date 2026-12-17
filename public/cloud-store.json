@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797529638050,
+  "updatedAt": 1797529631100,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30550,7 +30550,89 @@
       "city": "Bartin",
       "password": "20101985",
       "createdAt": "27.11.2026",
-      "cart": []
+      "cart": [
+        {
+          "productId": "custom-1795619251187",
+          "slug": "kristal-yildiz-lamba",
+          "sku": "ENS-R7WN",
+          "name": "kristal yıldız lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619234335-7rc43-IMG_9388.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795619291340",
+          "slug": "kristal-lux-ucgen-lamba",
+          "sku": "ENS-90CQ",
+          "name": "kristal lüx üçgen lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619277466-6r0qw-IMG_9385.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795619406664",
+          "slug": "kristal-oval-lamba",
+          "sku": "ENS-G9PI",
+          "name": "kristal oval lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619394615-snbra-IMG_9387.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795536240579",
+          "slug": "ask-olcer",
+          "sku": "ENS-NDT9",
+          "name": "aşk ölçer",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795537212127-jia2m.png",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795530744812",
+          "slug": "isikli-buyuk-boy-atli-karinca",
+          "sku": "004",
+          "name": "Işıklı büyük boy atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530723580-b96hg-IMG_9355.jpeg",
+          "unitPrice": 180,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795679509731",
+          "slug": "sulu-kum-saati-3",
+          "sku": "ENS-FABN",
+          "name": "sulu kum saati 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679473145-0t01o-IMG_4798.webp",
+          "unitPrice": 205,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795679402396",
+          "slug": "sulu-kum-saati-1",
+          "sku": "ENS-NL3V",
+          "name": "sulu kum saati 1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679355275-3o7o3-IMG_4797.webp",
+          "unitPrice": 180,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "prod-460",
+          "slug": "15-dakikalik-metal-kum-saati",
+          "sku": "ENS-KS-460",
+          "name": "15 Dakikalık Metal Gövdeli Dekoratif Kum Saati",
+          "image": "/ensar-web/gorseller/kategori-kum-saati.webp",
+          "unitPrice": 389,
+          "stock": 22,
+          "quantity": 2,
+          "selectedOption": "15 Dakika"
+        }
+      ]
     },
     {
       "id": "bayi-1795801164080",
