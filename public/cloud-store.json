@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797529636495,
+  "updatedAt": 1797529638050,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30550,29 +30550,7 @@
       "city": "Bartin",
       "password": "20101985",
       "createdAt": "27.11.2026",
-      "cart": [
-        {
-          "productId": "custom-1795679402396",
-          "slug": "sulu-kum-saati-1",
-          "sku": "ENS-NL3V",
-          "name": "sulu kum saati 1",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679355275-3o7o3-IMG_4797.webp",
-          "unitPrice": 180,
-          "stock": 99,
-          "quantity": 4
-        },
-        {
-          "productId": "prod-460",
-          "slug": "15-dakikalik-metal-kum-saati",
-          "sku": "ENS-KS-460",
-          "name": "15 Dakikalık Metal Gövdeli Dekoratif Kum Saati",
-          "image": "/ensar-web/gorseller/kategori-kum-saati.webp",
-          "unitPrice": 389,
-          "stock": 22,
-          "quantity": 2,
-          "selectedOption": "15 Dakika"
-        }
-      ]
+      "cart": []
     },
     {
       "id": "bayi-1795801164080",
