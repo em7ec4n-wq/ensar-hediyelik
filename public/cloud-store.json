@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797533562552,
+  "updatedAt": 1797533602855,
   "members": [
     {
       "id": "bayi-1797521541009",
@@ -30560,6 +30560,16 @@
           "unitPrice": 190,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1796401077416",
+          "slug": "telefon-vamtuzu",
+          "sku": "ENS-SXWY",
+          "name": "telefon vamtuzu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
+          "unitPrice": 10,
+          "stock": 99,
+          "quantity": 200
         }
       ]
     },
