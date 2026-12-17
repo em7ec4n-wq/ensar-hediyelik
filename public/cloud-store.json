@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797536475943,
+  "updatedAt": 1797536540023,
   "members": [
     {
       "id": "bayi-1797536301106",
@@ -26257,6 +26257,17 @@
           "stock": 99,
           "quantity": 1,
           "note": "Vizon renk olsun"
+        },
+        {
+          "productId": "custom-1795692221713",
+          "slug": "buyuk-boy-metal-calar-saat-3-2",
+          "sku": "ENS-G2NT",
+          "name": "Büyük boy metal  çalar saat 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692186902-4agth-efde15df-b133-4911-8b3a-46bc0db49406.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1,
+          "note": "Mavi olsun"
         }
       ]
     },
