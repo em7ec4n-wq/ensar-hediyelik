@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604776038,
+  "updatedAt": 1797607100361,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30691,7 +30691,7 @@
           "sku": "001",
           "name": "İstiridye inci kolye",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
-          "unitPrice": 85,
+          "unitPrice": 100,
           "stock": 99,
           "quantity": 6
         },
