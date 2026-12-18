@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797609263930,
+  "updatedAt": 1797609311282,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30546,6 +30546,16 @@
           "name": "Tırmanan Noel Baba",
           "image": "/ensar-yilbasi/gorseller/noel-baba/mf-10-01.webp",
           "unitPrice": 855,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-mf-110",
+          "slug": "cam-agaci-hareketli-mf-110",
+          "sku": "MF-110",
+          "name": "Çam Ağacı Hareketli",
+          "image": "/ensar-yilbasi/gorseller/yilbasi-agaclari/mf-110-01.webp",
+          "unitPrice": 495,
           "stock": 999,
           "quantity": 1
         }
