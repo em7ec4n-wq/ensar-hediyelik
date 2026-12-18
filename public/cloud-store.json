@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797607990883,
+  "updatedAt": 1797607993669,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30398,18 +30398,7 @@
       "city": "",
       "password": "Demirci_08",
       "createdAt": "28.11.2026",
-      "cart": [
-        {
-          "productId": "custom-1795530744812",
-          "slug": "isikli-buyuk-boy-atli-karinca",
-          "sku": "004",
-          "name": "Işıklı büyük boy atlı karınca",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530723580-b96hg-IMG_9355.jpeg",
-          "unitPrice": 180,
-          "stock": 99,
-          "quantity": 1
-        }
-      ]
+      "cart": []
     },
     {
       "id": "bayi-1795887132214",
