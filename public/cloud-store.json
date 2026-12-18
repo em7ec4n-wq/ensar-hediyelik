@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797608417260,
+  "updatedAt": 1797608519562,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30508,6 +30508,16 @@
           "unitPrice": 450,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795797836006",
+          "slug": "kalste-ses-super-super",
+          "sku": "ENS-QJUU",
+          "name": "kalite ses süper süper",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795797817505-ut0bw-7a73cb89-c521-4aaf-b0a5-fbf5bfb78772.jpeg",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
