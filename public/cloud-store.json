@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604579912,
+  "updatedAt": 1797604583000,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26360,7 +26360,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467100479-rzcwa-IMG_4568.jpeg",
           "unitPrice": 560,
           "stock": 99,
-          "quantity": 1
+          "quantity": 2
         }
       ]
     },
