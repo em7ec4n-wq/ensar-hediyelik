@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797609188549,
+  "updatedAt": 1797609200858,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30526,6 +30526,16 @@
           "name": "Yılbaşı Şapka paket 12 li",
           "image": "/ensar-yilbasi/gorseller/aksesuarlar/9103-003-01.webp",
           "unitPrice": 480,
+          "stock": 999,
+          "quantity": 1
+        },
+        {
+          "productId": "yilbasi-9103-002",
+          "slug": "yilbasi-sapka-isikli-9103-002",
+          "sku": "9103-002",
+          "name": "Yılbaşı Şapka Işıklı paket 12 li",
+          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/9103-002-01.webp",
+          "unitPrice": 660,
           "stock": 999,
           "quantity": 1
         }
