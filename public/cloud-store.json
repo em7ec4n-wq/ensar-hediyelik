@@ -26235,8 +26235,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797611032467,
+  "updatedAt": 1797614957637,
   "members": [
+    {
+      "id": "bayi-1797614956218",
+      "companyName": "Minikbihediye",
+      "contactName": "Gülçin Akçan",
+      "phone": "5555778330",
+      "email": "",
+      "city": "İzmir",
+      "password": "270891Game",
+      "createdAt": "18.12.2026"
+    },
     {
       "id": "bayi-1797611031981",
       "companyName": "Arya hediyelik",
