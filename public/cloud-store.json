@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797608095345,
+  "updatedAt": 1797608105994,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30415,6 +30415,16 @@
           "sku": "ENS-CM7G",
           "name": "büyük boy kar küresi 5",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629096968-hwrpb-e9f63fc3-85e1-48ef-9c42-0cb568bf33c2.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795629085108",
+          "slug": "buyuk-boy-kar-kuresi-4",
+          "sku": "ENS-J1QY",
+          "name": "büyük boy kar küresi 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629024698-10bm4-5addfe64-0994-49f8-80ff-eed973374d68.jpeg",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 1
