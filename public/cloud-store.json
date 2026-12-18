@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797603551639,
+  "updatedAt": 1797603732694,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26245,7 +26245,19 @@
       "email": "",
       "city": "İzmir",
       "password": "Gulhan35",
-      "createdAt": "18.12.2026"
+      "createdAt": "18.12.2026",
+      "cart": [
+        {
+          "productId": "yilbasi-mf-30",
+          "slug": "kardan-adam-silikon-isik-12cm-mf-30",
+          "sku": "MF-30",
+          "name": "Kardan Adam Silikon Işık 12Cm",
+          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/mf-30-01.webp",
+          "unitPrice": 82,
+          "stock": 999,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1797536301106",
