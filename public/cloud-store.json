@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797608244293,
+  "updatedAt": 1797608285805,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30466,6 +30466,16 @@
           "name": "orta boy karakter kar küresi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628666695-c232x.jpg",
           "unitPrice": 190,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1797432937697",
+          "slug": "lux-lale-bahce",
+          "sku": "ENS-FTN1",
+          "name": "lüx lale bahçe",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797432916760-3ismi-ED9A8156-77FF-4085-8DCB-DA257BD827DF.png",
+          "unitPrice": 290,
           "stock": 99,
           "quantity": 1
         }
