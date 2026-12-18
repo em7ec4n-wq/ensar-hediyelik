@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797607989438,
+  "updatedAt": 1797607990883,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30399,46 +30399,6 @@
       "password": "Demirci_08",
       "createdAt": "28.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795708961244",
-          "slug": "325-tl",
-          "sku": "ENS-ST91",
-          "name": "kar küresi büyük boy",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708958270-wrx8z-D2057F3D-7A82-48E0-8F57-C1519E4AD188.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795629175993",
-          "slug": "buyuk-boy-kar-kuresi-7",
-          "sku": "ENS-DQVS",
-          "name": "büyük boy kar küresi 7",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629161900-tytge-c5d06909-7210-4bcc-bd7d-1a3a0dabda59.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795628560797",
-          "slug": "buyuk-boy-kar-kuresi",
-          "sku": "ENS-L2WY",
-          "name": "büyük boy kar küresi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628646086-atyqd.jpg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795629085108",
-          "slug": "buyuk-boy-kar-kuresi-4",
-          "sku": "ENS-J1QY",
-          "name": "büyük boy kar küresi 4",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629024698-10bm4-5addfe64-0994-49f8-80ff-eed973374d68.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 1
-        },
         {
           "productId": "custom-1795530744812",
           "slug": "isikli-buyuk-boy-atli-karinca",
