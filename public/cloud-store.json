@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797603907120,
+  "updatedAt": 1797604413818,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26290,6 +26290,17 @@
           "stock": 999,
           "quantity": 5,
           "note": "Karışık"
+        },
+        {
+          "productId": "custom-1795446108214",
+          "slug": "sevimli-tavsan-pelus-pembe-35-cm-ens-08213",
+          "sku": "ENS-08213",
+          "name": "Sevimli tavşan peluş pembe 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795446067481-u9x4d-IMG_4531.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 1,
+          "note": "Pembe"
         }
       ]
     },
