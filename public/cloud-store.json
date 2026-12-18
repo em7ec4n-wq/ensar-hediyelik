@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797603791251,
+  "updatedAt": 1797603805508,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26265,6 +26265,17 @@
           "name": "Kardan Adam Silikon Işık 14 Cm",
           "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/mf-40-01.webp",
           "unitPrice": 99,
+          "stock": 999,
+          "quantity": 5,
+          "note": "Karışık olsun"
+        },
+        {
+          "productId": "yilbasi-mf-50",
+          "slug": "kardan-adam-silikon-isik-18-cm-mf-50",
+          "sku": "MF-50",
+          "name": "Kardan Adam Silikon Işık 18 Cm",
+          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/mf-50-01.webp",
+          "unitPrice": 125,
           "stock": 999,
           "quantity": 5,
           "note": "Karışık olsun"
