@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604715841,
+  "updatedAt": 1797604776038,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26444,6 +26444,16 @@
           "stock": 99,
           "quantity": 2,
           "note": "2 tane mavi"
+        },
+        {
+          "productId": "custom-1795692067550",
+          "slug": "nostaljik-radyo-9",
+          "sku": "ENS-6OCN",
+          "name": "nostaljik radyo 9",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692059239-kbbmq-c67ae3d8-4ff2-4ed3-86ed-6b1194941861.jpeg",
+          "unitPrice": 725,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
