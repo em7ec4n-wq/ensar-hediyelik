@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797603732694,
+  "updatedAt": 1797603759436,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26255,7 +26255,8 @@
           "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/mf-30-01.webp",
           "unitPrice": 82,
           "stock": 999,
-          "quantity": 1
+          "quantity": 10,
+          "note": "5 Kırmızı olsun 5 karışık olsun"
         }
       ]
     },
