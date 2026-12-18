@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604468740,
+  "updatedAt": 1797604484538,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26309,6 +26309,16 @@
           "name": "Şapkalı pembe peluş 27 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795429982397-taku9-IMG_4510.jpeg",
           "unitPrice": 335,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795445498480",
+          "slug": "kalpli-fiyonklu-pelus-ayicik-beyaz-35-cm-ens-98480",
+          "sku": "ENS-98480",
+          "name": "Kalpli fiyonklu peluş ayıcık beyaz 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445480008-fs200-IMG_4526.jpeg",
+          "unitPrice": 405,
           "stock": 99,
           "quantity": 1
         }
