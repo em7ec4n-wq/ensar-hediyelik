@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797609976136,
+  "updatedAt": 1797609985133,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30586,6 +30586,16 @@
           "name": "star master masa lambası",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682430742-dbh3r-IMG_0763.webp",
           "unitPrice": 100,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795682173889",
+          "slug": "star-master",
+          "sku": "ENS-9Q6M",
+          "name": "star master",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682054874-6xghh-IMG_0761.webp",
+          "unitPrice": 160,
           "stock": 99,
           "quantity": 2
         }
