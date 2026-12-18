@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604634223,
+  "updatedAt": 1797604648655,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26383,6 +26383,16 @@
           "stock": 99,
           "quantity": 1,
           "note": "Mor"
+        },
+        {
+          "productId": "custom-1795547433309",
+          "slug": "fermuarli-surpriz-pelus-cilek-tabsan-50-cm",
+          "sku": "ENS-JDT6",
+          "name": "fermuarlı sürpriz peluş çilek tabşan 50 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547387038-dzmd2-IMG_4607.jpeg",
+          "unitPrice": 270,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
