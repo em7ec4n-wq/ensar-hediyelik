@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797607100361,
+  "updatedAt": 1797607989438,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30399,16 +30399,6 @@
       "password": "Demirci_08",
       "createdAt": "28.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795708510041",
-          "slug": "buyuk-boy-kar-kure-2",
-          "sku": "ENS-E50Q",
-          "name": "büyük boy kar küre 2",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708949300-2z4jg-36D87638-872E-4388-9D9C-B735757FAC4C.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 1
-        },
         {
           "productId": "custom-1795708961244",
           "slug": "325-tl",
