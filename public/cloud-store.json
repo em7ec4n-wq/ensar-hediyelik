@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604680334,
+  "updatedAt": 1797604685285,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26420,6 +26420,16 @@
           "sku": "ENS-KO90",
           "name": "ayakta unicorn fuşya 30 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795549323403-7zwl1-IMG_4629.jpeg",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795549417955",
+          "slug": "ayakta-unicorn-beyaz",
+          "sku": "ENS-WXTG",
+          "name": "ayakta unicorn beyaz",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795549392831-w3zbu-IMG_4630.jpeg",
           "unitPrice": 200,
           "stock": 99,
           "quantity": 1
