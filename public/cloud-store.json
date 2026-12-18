@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604604594,
+  "updatedAt": 1797604634223,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26369,6 +26369,17 @@
           "name": "Asorti welsoft oturan peluş ayıcık 35 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467842794-895fd-IMG_4576.jpeg",
           "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1,
+          "note": "Mor"
+        },
+        {
+          "productId": "custom-1795468051729",
+          "slug": "asorti-welsoft-oturan-kutulu-love-kalpli-ayicik-45-cm",
+          "sku": "ENS-ZNIB",
+          "name": "Asorti welsoft oturan kutulu love kalpli ayıcık 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467992197-8v9rm-IMG_4578.jpeg",
+          "unitPrice": 400,
           "stock": 99,
           "quantity": 1,
           "note": "Mor"
