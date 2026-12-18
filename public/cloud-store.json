@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604508834,
+  "updatedAt": 1797604514173,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26328,6 +26328,16 @@
           "sku": "ENS-55801",
           "name": "Patili peluş ayıcık pembe 50 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795446326444-d8xt8-IMG_4535.jpeg",
+          "unitPrice": 505,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795446298660",
+          "slug": "patili-pelus-ayicik-kahverengi-50-cm-ens-98660",
+          "sku": "ENS-98660",
+          "name": "Patili peluş ayıcık kahverengi 50 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795446251848-mes3h-IMG_4534.jpeg",
           "unitPrice": 505,
           "stock": 99,
           "quantity": 1
