@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797603805508,
+  "updatedAt": 1797603907120,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26279,6 +26279,17 @@
           "stock": 999,
           "quantity": 5,
           "note": "Karışık olsun"
+        },
+        {
+          "productId": "yilbasi-jm2387-2",
+          "slug": "yilbasi-kure-midi-jm2387-2",
+          "sku": "JM2387-2",
+          "name": "Yılbaşı Küre Midi",
+          "image": "/ensar-yilbasi/gorseller/kar-kureleri/jm2387-2-01.webp",
+          "unitPrice": 295,
+          "stock": 999,
+          "quantity": 5,
+          "note": "Karışık"
         }
       ]
     },
