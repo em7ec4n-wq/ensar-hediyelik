@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604526836,
+  "updatedAt": 1797604579912,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26349,6 +26349,16 @@
           "name": "Yunus balığı peluş 60 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795466414997-n6ih0-IMG_4562.jpeg",
           "unitPrice": 355,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795467144537",
+          "slug": "isikli-sesli-uyku-arkadasim-pelus-koala",
+          "sku": "ENS-BC5R",
+          "name": "Işıklı sesli uyku arkadaşım peluş koala",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467100479-rzcwa-IMG_4568.jpeg",
+          "unitPrice": 560,
           "stock": 99,
           "quantity": 1
         }
