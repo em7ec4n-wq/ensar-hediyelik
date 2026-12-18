@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797609311282,
+  "updatedAt": 1797609593969,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30558,6 +30558,16 @@
           "unitPrice": 495,
           "stock": 999,
           "quantity": 1
+        },
+        {
+          "productId": "yilbasi-b4-9209-83",
+          "slug": "yilbasi-pls-fanus-b4-9209-83",
+          "sku": "B4-9209-83",
+          "name": "Yılbaşı Pls.Fanus",
+          "image": "/ensar-yilbasi/gorseller/fanuslar/b4-9209-83-01.webp",
+          "unitPrice": 400,
+          "stock": 999,
+          "quantity": 4
         }
       ]
     },
