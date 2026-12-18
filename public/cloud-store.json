@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797604484538,
+  "updatedAt": 1797604508834,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -26319,6 +26319,16 @@
           "name": "Kalpli fiyonklu peluş ayıcık beyaz 35 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445480008-fs200-IMG_4526.jpeg",
           "unitPrice": 405,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795446355802",
+          "slug": "patili-pelus-ayicik-pembe-50-cm-ens-55801",
+          "sku": "ENS-55801",
+          "name": "Patili peluş ayıcık pembe 50 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795446326444-d8xt8-IMG_4535.jpeg",
+          "unitPrice": 505,
           "stock": 99,
           "quantity": 1
         }
