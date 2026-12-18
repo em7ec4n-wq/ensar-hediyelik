@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797607993669,
+  "updatedAt": 1797608053900,
   "members": [
     {
       "id": "bayi-1797603551345",
@@ -30398,7 +30398,18 @@
       "city": "",
       "password": "Demirci_08",
       "createdAt": "28.11.2026",
-      "cart": []
+      "cart": [
+        {
+          "productId": "custom-1797282750121",
+          "slug": "mini-boy-kar-kuresi-paketler-12-adetten-olusmaktadir",
+          "sku": "ENS-U6J9",
+          "name": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282734365-ao7sf-2DE8BCDB-C3F4-4C40-86E6-0C96DE2F38BF.png",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1795887132214",
