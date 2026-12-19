@@ -26261,8 +26261,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797704925711,
+  "updatedAt": 1797709081102,
   "members": [
+    {
+      "id": "bayi-1797709080184",
+      "companyName": "Yağmur kozmetik",
+      "contactName": "ömer çetin",
+      "phone": "05439100492",
+      "email": "",
+      "city": "Diyadin",
+      "password": "htcomr0468.",
+      "createdAt": "19.12.2026"
+    },
     {
       "id": "bayi-1797704835609",
       "companyName": "Toptan Bayi",
