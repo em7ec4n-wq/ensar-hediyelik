@@ -25382,7 +25382,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797677856812,
+  "updatedAt": 1797683846887,
   "members": [
     {
       "id": "bayi-1797677856833",
@@ -29151,7 +29151,129 @@
       "phone": "5437257878",
       "city": "",
       "password": "1907mye1907",
-      "createdAt": "27.11.2026"
+      "createdAt": "27.11.2026",
+      "cart": [
+        {
+          "productId": "custom-1795793614872",
+          "slug": "dekoratif-poly-biblo",
+          "sku": "ENS-4590",
+          "name": "dekoratif poly biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793587742-ksu41-IMG_4909.webp",
+          "unitPrice": 185,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795796418120",
+          "slug": "uyku-arladasi",
+          "sku": "ENS-KNZ8",
+          "name": "uyku arladaşı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796401793-6geby-C37E745C-83D4-41AD-9AEC-4A7F5BE4D67A.png",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795683190972",
+          "slug": "isikli-sokak-lambali-biblo-5",
+          "sku": "ENS-36HT",
+          "name": "ışıklı sokak lambalı biblo 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683179317-som4n-IMG_0773.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795682942087",
+          "slug": "sokak-lambali-biblo",
+          "sku": "ENS-AZNZ",
+          "name": "sokak lambalı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682876331-lm9yz-IMG_0769.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795614984765",
+          "slug": "sarjli-cakmak-mercedes",
+          "sku": "ENS-I19V",
+          "name": "şarjlı çakmak mercedes",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614963304-805hl-a8aa298b-4c78-4d2d-9f72-6187ebadf4d6.jpeg",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795614956235",
+          "slug": "sarjli-cakmak-volkawagen",
+          "sku": "ENS-PYXA",
+          "name": "sarjlı çakmak volkawagen",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614912825-kkmm4-95ea5192-177b-4c02-bb78-67c1115c78ca.jpeg",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795531666079",
+          "slug": "yuvarlak-sihirli-ayna",
+          "sku": "003",
+          "name": "Yuvarlak sihirli ayna",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531642181-y8lpf-IMG_9379.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1795531582307",
+          "slug": "kalp-sihirli-ayna",
+          "sku": "1111",
+          "name": "Kalp sihirli ayna",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531553753-ljphp-IMG_3394.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1795458156456",
+          "slug": "isikli-star-master",
+          "sku": "01",
+          "name": "Işıklı Star master",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
+          "unitPrice": 185,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795708961244",
+          "slug": "325-tl",
+          "sku": "ENS-ST91",
+          "name": "kar küresi büyük boy",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708958270-wrx8z-D2057F3D-7A82-48E0-8F57-C1519E4AD188.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795629155568",
+          "slug": "buyuk-boy-kar-kuresi-6",
+          "sku": "ENS-4I8U",
+          "name": "büyük boy kar küresi 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629120898-yihwp-9f3bbff1-6a24-4dce-8223-92ef7fd27951.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795629112209",
+          "slug": "buyuk-boy-kar-kuresi-5",
+          "sku": "ENS-CM7G",
+          "name": "büyük boy kar küresi 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629096968-hwrpb-e9f63fc3-85e1-48ef-9c42-0cb568bf33c2.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "bayi-1795763321279",
