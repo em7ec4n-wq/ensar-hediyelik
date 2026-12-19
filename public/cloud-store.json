@@ -25382,8 +25382,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797684124980,
+  "updatedAt": 1797684481586,
   "members": [
+    {
+      "id": "bayi-1797684481166",
+      "companyName": "Yok yok",
+      "contactName": "Azime Durmuş",
+      "phone": "05446349344",
+      "email": "",
+      "city": "Denizli",
+      "password": "2742az",
+      "createdAt": "19.12.2026"
+    },
     {
       "id": "bayi-1797677856833",
       "companyName": "Toptan Bayi",
