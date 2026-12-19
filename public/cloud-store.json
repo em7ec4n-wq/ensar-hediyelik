@@ -25382,7 +25382,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797684113094,
+  "updatedAt": 1797684124980,
   "members": [
     {
       "id": "bayi-1797677856833",
@@ -29352,6 +29352,16 @@
           "unitPrice": 340,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795548798680",
+          "slug": "cift-tarafli-kedi-pelus-25-cm",
+          "sku": "ENS-ANIR",
+          "name": "çift taraflı kedi peluş 25 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795548776040-1mb70-IMG_4618.jpeg",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
