@@ -26235,7 +26235,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797667374625,
+  "updatedAt": 1797674574904,
   "members": [
     {
       "id": "bayi-1797667374138",
@@ -32340,7 +32340,259 @@
       "email": "dermanzeynep05@gmail.com",
       "city": "Trabzon/Çaykara",
       "password": "",
-      "createdAt": "25.11.2026"
+      "createdAt": "25.11.2026",
+      "cart": [
+        {
+          "productId": "custom-1796398344962",
+          "slug": "isikli-fanus-lale",
+          "sku": "ENS-E0ES",
+          "name": "ışıklı fanus lale",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398330864-lf6q8-4db6e647-1eac-45d3-b5c2-b202ad74fe5e.jpeg",
+          "unitPrice": 220,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796401077416",
+          "slug": "telefon-vamtuzu",
+          "sku": "ENS-SXWY",
+          "name": "telefon vamtuzu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
+          "unitPrice": 10,
+          "stock": 99,
+          "quantity": 25
+        },
+        {
+          "productId": "custom-1796402660020",
+          "slug": "dilek-feneri",
+          "sku": "ENS-0EQD",
+          "name": "dilek feneri",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411619023-3h378.jpg",
+          "unitPrice": 45,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1795798027831",
+          "slug": "nostalji-somine-radyo-buyuk-blu",
+          "sku": "ENS-1E4D",
+          "name": "nostalji şömine radyo büyük blu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795798006120-uokcr-IMG_9840.jpeg",
+          "unitPrice": 1050,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795797836006",
+          "slug": "kalste-ses-super-super",
+          "sku": "ENS-QJUU",
+          "name": "kalite ses süper süper",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795797817505-ut0bw-7a73cb89-c521-4aaf-b0a5-fbf5bfb78772.jpeg",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795795254816",
+          "slug": "dilek-sisesi",
+          "sku": "ENS-OOKR",
+          "name": "dilek şişesi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795229076-o4fqq-IMG_9823.jpeg",
+          "unitPrice": 20,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793145736",
+          "slug": "10-lu-kare-kuru",
+          "sku": "ENS-DC1R",
+          "name": "10 lu kare kuru",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793129147-d8jqz-IMG_9801.webp",
+          "unitPrice": 850,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795791076992",
+          "slug": "tel-askisi",
+          "sku": "ENS-OUSU",
+          "name": "tel askısı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791056973-jtztq-AD9D63EA-4F6D-42A3-B79B-915D62A40FEC.png",
+          "unitPrice": 50,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1795531472299",
+          "slug": "kalpli-yuzuk-kutusu",
+          "sku": "003",
+          "name": "Kalpli yüzük kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531451284-y3kuc-IMG_9377.jpeg",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795531320735",
+          "slug": "parfum-sisesi",
+          "sku": "005",
+          "name": "Parfüm şişesi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531297603-cklp9-IMG_9376.jpeg",
+          "unitPrice": 25,
+          "stock": 99,
+          "quantity": 12
+        },
+        {
+          "productId": "custom-1795464181758",
+          "slug": "kalp-el-isitici",
+          "sku": "103",
+          "name": "Kalp el ısıtıcı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795464162281-z4ui5-IMG_9077.jpeg",
+          "unitPrice": 50,
+          "stock": 99,
+          "quantity": 12
+        },
+        {
+          "productId": "custom-1795458156456",
+          "slug": "isikli-star-master",
+          "sku": "01",
+          "name": "Işıklı Star master",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
+          "unitPrice": 185,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795615437320",
+          "slug": "isikli-cicek-buketi",
+          "sku": "ENS-4GEX",
+          "name": "ışıklı çiçek buketi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615423077-0cjcv-6d5ee5c5-979c-4e36-a0c7-3ffd4af87cbe.jpeg",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795620920506",
+          "slug": "lux-ital-fanus",
+          "sku": "ENS-KXHR",
+          "name": "lüx ital fanus",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795620904446-2drfa-7fe3b644-ae92-4f6c-8b78-d68d943830b9.jpeg",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795460077765",
+          "slug": "istiridye-inci-kolye",
+          "sku": "001",
+          "name": "İstiridye inci kolye",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795792434431",
+          "slug": "cantali-kupa-bardak",
+          "sku": "ENS-9MN8",
+          "name": "çantalı kupa bardak",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792397111-bnfmh-F760825A-050B-40D9-803F-A14C917846DE.png",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795791987911",
+          "slug": "cicekli-cam-bardak",
+          "sku": "ENS-49MV",
+          "name": "çiçekli cam bardak",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791975104-yy2xr-IMG_9792.jpeg",
+          "unitPrice": 90,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1795625162941",
+          "slug": "buyuk-boy-silikon-anahtarlik14",
+          "sku": "ENS-7DNF",
+          "name": "büyük boy silikon anahtarlık14",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795625104910-8p510-9fd2bee3-ffdb-4bf8-910d-b1a5cb3d36f5.jpeg",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795622194255",
+          "slug": "silikon-anahtarlik-5",
+          "sku": "ENS-USRF",
+          "name": "büyük boy silikon anahtarlık 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795622177607-ymrka-bd91dda0-58fc-48cf-977d-aa9bef69cbef.jpeg",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795622010685",
+          "slug": "silikon-anahtarlik-3",
+          "sku": "ENS-S3I8",
+          "name": "büyük boy silikon anahtarlık 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628663092-wl56v.jpg",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795622113999",
+          "slug": "silikon-anahtarlik4",
+          "sku": "ENS-MX7X",
+          "name": "büyük boy silikon anahtarlık4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628661284-g7f1p.jpg",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795692509356",
+          "slug": "kucuk-boy-calar-saat-2",
+          "sku": "ENS-K26E",
+          "name": "Küçük boy çalar saat 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692499828-87b99-e5832175-3af4-4cdb-bff2-709fe574b6c5.jpeg",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795692146809",
+          "slug": "buyuk-boy-metal-calar-saat",
+          "sku": "ENS-NIXH",
+          "name": "Büyük boy metal  çalar saat",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692102749-ffyik-ec8a399b-322d-4949-828d-15d3f1ca319c.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795682466899",
+          "slug": "star-master-masa-lambasi",
+          "sku": "ENS-HXL6",
+          "name": "star master masa lambası",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682430742-dbh3r-IMG_0763.webp",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795615244549",
+          "slug": "gul-fanus",
+          "sku": "ENS-O2YK",
+          "name": "gül fanus",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615207073-0n2c1-5867f5f2-3607-475e-91a3-87ca2bd3327f.jpeg",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     }
   ]
 }
