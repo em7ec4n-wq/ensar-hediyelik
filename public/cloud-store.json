@@ -26365,7 +26365,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797674750346,
+  "updatedAt": 1797676174540,
   "members": [
     {
       "id": "bayi-1797667374138",
@@ -29116,7 +29116,369 @@
       "phone": "05465001615",
       "city": "",
       "password": "1234",
-      "createdAt": "07.12.2026"
+      "createdAt": "07.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795796418120",
+          "slug": "uyku-arladasi",
+          "sku": "ENS-KNZ8",
+          "name": "uyku arladaşı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796401793-6geby-C37E745C-83D4-41AD-9AEC-4A7F5BE4D67A.png",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795550575677",
+          "slug": "asorti-kapibara-pelus-35-cm",
+          "sku": "ENS-AI5S",
+          "name": "asorti kapibara peluş 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795550545004-4e4mw-IMG_4639.jpeg",
+          "unitPrice": 365,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795549417955",
+          "slug": "ayakta-unicorn-beyaz",
+          "sku": "ENS-WXTG",
+          "name": "ayakta unicorn beyaz",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795549392831-w3zbu-IMG_4630.jpeg",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795549373122",
+          "slug": "ayakta-unicorn-fusya-30-cm",
+          "sku": "ENS-KO90",
+          "name": "ayakta unicorn fuşya 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795549323403-7zwl1-IMG_4629.jpeg",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795549312582",
+          "slug": "ayakta-unicorn-lila-30-cm",
+          "sku": "ENS-GO2Q",
+          "name": "ayakta unicorn lila 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795549293885-bvswi-IMG_4628.jpeg",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795549276179",
+          "slug": "ayakta-unicorn-pembe-30-cm",
+          "sku": "ENS-EVH2",
+          "name": "ayakta unicorn pembe 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795549259395-egfdd-IMG_4627.jpeg",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795549161917",
+          "slug": "oturan-unicorn-fusya-35-cm",
+          "sku": "ENS-2WYH",
+          "name": "oturan unicorn fuşya 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795549127498-7zlk3-IMG_4624.jpeg",
+          "unitPrice": 235,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795547694295",
+          "slug": "avokado-pelus-55-cm",
+          "sku": "ENS-85RR",
+          "name": "avokado peluş 55 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547666657-6owik-IMG_4613.jpeg",
+          "unitPrice": 265,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795547629268",
+          "slug": "dinazor-pelus-yesil-45-cm",
+          "sku": "ENS-8XPF",
+          "name": "dinazor peluş yeşil 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547613232-9iejp-IMG_4611.jpeg",
+          "unitPrice": 280,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795547656394",
+          "slug": "pelus-ayicik-25-cm",
+          "sku": "ENS-OKV2",
+          "name": "peluş ayıcık 25 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547643968-b4281-IMG_4612.jpeg",
+          "unitPrice": 155,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795468051729",
+          "slug": "asorti-welsoft-oturan-kutulu-love-kalpli-ayicik-45-cm",
+          "sku": "ENS-ZNIB",
+          "name": "Asorti welsoft oturan kutulu love kalpli ayıcık 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467992197-8v9rm-IMG_4578.jpeg",
+          "unitPrice": 400,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795467876029",
+          "slug": "asorti-welsoft-oturan-pelus-ayicik-35-cm",
+          "sku": "ENS-KVWW",
+          "name": "Asorti welsoft oturan peluş ayıcık 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467842794-895fd-IMG_4576.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795467229130",
+          "slug": "isikli-sesli-uyku-arkadasim-pembe-ayicik-30-cm",
+          "sku": "ENS-D08E",
+          "name": "Işıklı sesli uyku arkadaşım pembe ayıcık 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467186896-bml9q-IMG_4569.jpeg",
+          "unitPrice": 560,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795467144537",
+          "slug": "isikli-sesli-uyku-arkadasim-pelus-koala",
+          "sku": "ENS-BC5R",
+          "name": "Işıklı sesli uyku arkadaşım peluş koala",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467100479-rzcwa-IMG_4568.jpeg",
+          "unitPrice": 560,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795466962049",
+          "slug": "asorti-welsoft-iyi-ki-varsin-kalpli-oturan-pelus-ayicik-85-cm",
+          "sku": "ENS-FLZC",
+          "name": "Asorti welsoft iyi ki varsın kalpli oturan peluş ayıcık 85 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795466903938-04nwf-IMG_4566.jpeg",
+          "unitPrice": 670,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795466283524",
+          "slug": "kaplumbaga-pelus-40-cm",
+          "sku": "ENS-7LLN",
+          "name": "Kaplumbağa peluş 40 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795466241841-o2e03-IMG_4551.jpeg",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795446217041",
+          "slug": "sevimli-tavsan-gri-pelus-35-cm-ens-17040",
+          "sku": "ENS-17040",
+          "name": "Sevimli tavşan gri peluş 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795446186886-odgpo-IMG_4533.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795446162787",
+          "slug": "sevimli-tavsan-pelus-kahverengi-35-cm-ens-62786",
+          "sku": "ENS-62786",
+          "name": "Sevimli tavşan peluş kahverengi 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795446127013-7ganx-IMG_4532.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795446108214",
+          "slug": "sevimli-tavsan-pelus-pembe-35-cm-ens-08213",
+          "sku": "ENS-08213",
+          "name": "Sevimli tavşan peluş pembe 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795446067481-u9x4d-IMG_4531.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795445862857",
+          "slug": "cizgili-oturan-asil-kedi-pelus-30-cm-ens-62855",
+          "sku": "ENS-62855",
+          "name": "Çizgili oturan asil kedi peluş 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445653778-qg8gk-IMG_4529.jpeg",
+          "unitPrice": 405,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795445455060",
+          "slug": "kalpli-fiyonklu-pelus-ayicik-kahverengi-35-cm-ens-55060",
+          "sku": "ENS-55060",
+          "name": "Kalpli fiyonklu peluş ayıcık kahverengi 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445405047-ct3uy-IMG_4525.jpeg",
+          "unitPrice": 405,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795445374334",
+          "slug": "kalpli-fiyonklu-pelus-ayicik-kahverengi-35-cm-ens-74334",
+          "sku": "ENS-74334",
+          "name": "Kalpli fiyonklu peluş ayıcık koyukahverengi 35 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445322155-aezk5-IMG_4524.jpeg",
+          "unitPrice": 405,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795444826088",
+          "slug": "kirpi-pelus-24cm-ens-26088",
+          "sku": "ENS-26088",
+          "name": "Kirpi peluş kahverengi 24 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795444800823-gf8ft-IMG_4518.jpeg",
+          "unitPrice": 295,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795444866536",
+          "slug": "kirpi-krem-pelus-24-cm-ens-66536",
+          "sku": "ENS-66536",
+          "name": "Kirpi krem peluş 24 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795444849959-meqi6-IMG_4519.jpeg",
+          "unitPrice": 295,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795430177131",
+          "slug": "fermuarli-penguen-pelus-pembe-26-cm-ens-77131",
+          "sku": "ENS-77131",
+          "name": "Fermuarlı penguen peluş pembe 26 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795430169590-udo1v-IMG_4512.jpeg",
+          "unitPrice": 305,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795430067833",
+          "slug": "fermuarli-penguen-pelus-mavi-26-cm-ens-67833",
+          "sku": "ENS-67833",
+          "name": "Fermuarlı penguen peluş mavi 26 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795430078243-5h4mz-IMG_4511.jpeg",
+          "unitPrice": 305,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795428731782",
+          "slug": "sapkali-civciv-pelus-mavi-27-cm-ens-31782",
+          "sku": "ENS-31782",
+          "name": "Şapkalı civciv peluş mavi 27 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795428698524-r3uxj-IMG_4503.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795428632876",
+          "slug": "sapkali-civciv-pelus-pembe-27-cm-ens-32875",
+          "sku": "ENS-32875",
+          "name": "Şapkalı civciv peluş pembe 27 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795428593949-ty4pe-IMG_4502.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795428042634",
+          "slug": "penguen-pelus-30-cm-ens-42633",
+          "sku": "ENS-42633",
+          "name": "Penguen peluş 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795428000869-tra1u-IMG_4500.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796390762515",
+          "slug": "mini-kar-kure-paket-12-li",
+          "sku": "ENS-RS2I",
+          "name": "mini kar küre paket 12 li",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796390732683-0up86-image.jpg",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795462738717",
+          "slug": "enstruman-m-kutu-2",
+          "sku": "111",
+          "name": "Enstrüman m kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795462699834-4wapz-IMG_9293.png",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795460599490",
+          "slug": "muzik-kut-gitar-2",
+          "sku": "32",
+          "name": "Müzik kut.gitar",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460560953-3b0pa-IMG_9299.png",
+          "unitPrice": 245,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795458156456",
+          "slug": "isikli-star-master",
+          "sku": "01",
+          "name": "Işıklı Star master",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
+          "unitPrice": 185,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1797282750121",
+          "slug": "mini-boy-kar-kuresi-paketler-12-adetten-olusmaktadir",
+          "sku": "ENS-U6J9",
+          "name": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282734365-ao7sf-2DE8BCDB-C3F4-4C40-86E6-0C96DE2F38BF.png",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1797282485910",
+          "slug": "paket-12-adetlidir",
+          "sku": "ENS-8M7I",
+          "name": "paket 12 adetlidir",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282454899-kv7hs-36E4B213-C98A-45B8-BCE9-9AC3B26A2AD2.png",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795600176003",
+          "slug": "orta-boy-koca-ayi-kar-kuresi",
+          "sku": "ENS-NB7N",
+          "name": "orta boy koca ayı kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600155820-cpexu-1771ee28-4911-442e-ae4b-b2781ee263a6.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "bayi-1796632165048",
