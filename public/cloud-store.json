@@ -26235,8 +26235,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797614957637,
+  "updatedAt": 1797667374625,
   "members": [
+    {
+      "id": "bayi-1797667374138",
+      "companyName": "Esmaharbi185@gmail.com",
+      "contactName": "Esma Harbi",
+      "phone": "5396659461",
+      "email": "",
+      "city": "Trabzon",
+      "password": "Asya.61",
+      "createdAt": "19.12.2026"
+    },
     {
       "id": "bayi-1797614956218",
       "companyName": "Minikbihediye",
