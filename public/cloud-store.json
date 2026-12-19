@@ -450,6 +450,754 @@
   ],
   "products": [
     {
+      "id": "custom-1797282485910",
+      "sku": "ENS-8M7I",
+      "slug": "paket-12-adetlidir",
+      "name": "paket 12 adetlidir",
+      "shortName": "paket 12 adetlidir",
+      "categorySlug": "mini-boy-kar-kuresi",
+      "extraCategorySlugs": [
+        "kar-kureleri"
+      ],
+      "description": "",
+      "price": 900,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282454899-kv7hs-36E4B213-C98A-45B8-BCE9-9AC3B26A2AD2.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282454899-kv7hs-36E4B213-C98A-45B8-BCE9-9AC3B26A2AD2.png"
+      ],
+      "imageAlt": "paket 12 adetlidir (ENS-8M7I)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Mini Boy Kar Küresi"
+      ]
+    },
+    {
+      "id": "custom-1797282530720",
+      "sku": "ENS-MS5E",
+      "slug": "mini-kar-kure-paket-karisik-12-adetli",
+      "name": "mini kar küre paket karışık 12 adetli",
+      "shortName": "mini kar küre paket karışık 12 adetli",
+      "categorySlug": "mini-boy-kar-kuresi",
+      "extraCategorySlugs": [
+        "kar-kureleri"
+      ],
+      "description": "",
+      "price": 900,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282497704-vh7mn-027C4628-B255-4E6F-9D2A-0406F067EC51.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282497704-vh7mn-027C4628-B255-4E6F-9D2A-0406F067EC51.png"
+      ],
+      "imageAlt": "mini kar küre paket karışık 12 adetli (ENS-MS5E)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Mini Boy Kar Küresi"
+      ]
+    },
+    {
+      "id": "custom-1797282750121",
+      "sku": "ENS-U6J9",
+      "slug": "mini-boy-kar-kuresi-paketler-12-adetten-olusmaktadir",
+      "name": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
+      "shortName": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
+      "categorySlug": "mini-boy-kar-kuresi",
+      "extraCategorySlugs": [
+        "kar-kureleri"
+      ],
+      "description": "",
+      "price": 900,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282734365-ao7sf-2DE8BCDB-C3F4-4C40-86E6-0C96DE2F38BF.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282734365-ao7sf-2DE8BCDB-C3F4-4C40-86E6-0C96DE2F38BF.png"
+      ],
+      "imageAlt": "mini boy kar küresi paketler 12 adetten oluşmaktadır (ENS-U6J9)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Mini Boy Kar Küresi"
+      ]
+    },
+    {
+      "id": "custom-1797283024703",
+      "sku": "ENS-7Y9Y",
+      "slug": "muzikli-atlikarinca",
+      "name": "müzikli atlıkarınca",
+      "shortName": "müzikli atlıkarınca",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 190,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283010237-fkadz-IMG_0868.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283010237-fkadz-IMG_0868.jpeg"
+      ],
+      "imageAlt": "müzikli atlıkarınca (ENS-7Y9Y)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797283234869",
+      "sku": "ENS-WU3R",
+      "slug": "mini-boy-kar-kuresi-paket-12-adetli",
+      "name": "mini boy kar küresi paket 12 adetli",
+      "shortName": "mini boy kar küresi paket 12 adetli",
+      "categorySlug": "mini-boy-kar-kureleri",
+      "extraCategorySlugs": [
+        "cam-kureler"
+      ],
+      "description": "",
+      "price": 900,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283208548-mv58i-0F920FD1-B685-46C5-ACF4-8D96E5EB5291.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283208548-mv58i-0F920FD1-B685-46C5-ACF4-8D96E5EB5291.png"
+      ],
+      "imageAlt": "mini boy kar küresi paket 12 adetli (ENS-WU3R)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Mini Boy Kar Küreleri"
+      ]
+    },
+    {
+      "id": "custom-1797283647924",
+      "sku": "ENS-55NY",
+      "slug": "sevimli-slikon-lamba",
+      "name": "sevimli slikon lamba",
+      "shortName": "sevimli slikon lamba",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 300,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283623130-jnv4y-IMG_0872.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283623130-jnv4y-IMG_0872.webp"
+      ],
+      "imageAlt": "sevimli slikon lamba (ENS-55NY)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797283691729",
+      "sku": "ENS-9S5A",
+      "slug": "sevimli-renk-degisen-slikon-lamba",
+      "name": "sevimli renk değişen slikon lamba3",
+      "shortName": "sevimli renk değişen slikon lamba3",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 300,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283664641-2i69y-IMG_0873.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283664641-2i69y-IMG_0873.jpeg"
+      ],
+      "imageAlt": "sevimli renk değişen slikon lamba (ENS-9S5A)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284140043",
+      "sku": "ENS-VBZ4",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir",
+      "name": "küçük boy rgb fişli küre renk değişir",
+      "shortName": "küçük boy rgb fişli küre renk değişir",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284083903-uyeda-C00AE1E9-EC6E-4593-A42F-5CD0EDC36533.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284083903-uyeda-C00AE1E9-EC6E-4593-A42F-5CD0EDC36533.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir (ENS-VBZ4)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284231405",
+      "sku": "ENS-T29Q",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-2",
+      "name": "küçük boy rgb fişli küre renk değişir 2",
+      "shortName": "küçük boy rgb fişli küre renk değişir 2",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284209007-s5bf3-BBB5C1C2-8C5F-4CCC-A697-97A23A81C0BC.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284209007-s5bf3-BBB5C1C2-8C5F-4CCC-A697-97A23A81C0BC.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 2 (ENS-T29Q)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284329926",
+      "sku": "ENS-4LJ2",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-4",
+      "name": "küçük boy rgb fişli küre renk değişir 4",
+      "shortName": "küçük boy rgb fişli küre renk değişir 4",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284317733-xrk6l-065E3FAE-440F-4226-8AB6-B8E30D9B6DDC.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284317733-xrk6l-065E3FAE-440F-4226-8AB6-B8E30D9B6DDC.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 4 (ENS-4LJ2)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284378944",
+      "sku": "ENS-KTGE",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-5",
+      "name": "küçük boy rgb fişli küre renk değişir 5",
+      "shortName": "küçük boy rgb fişli küre renk değişir 5",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284370971-wl0u0-4490E16F-A602-40FC-AD6C-391599A65F89.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284370971-wl0u0-4490E16F-A602-40FC-AD6C-391599A65F89.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 5 (ENS-KTGE)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284420680",
+      "sku": "ENS-7XX8",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-01",
+      "name": "küçük boy rgb fişli küre renk değişir 01",
+      "shortName": "küçük boy rgb fişli küre renk değişir 01",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284406651-yme29-C14BEF98-782C-4F0A-B3DA-01573319AD50.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284406651-yme29-C14BEF98-782C-4F0A-B3DA-01573319AD50.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 01 (ENS-7XX8)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284456625",
+      "sku": "ENS-FXA4",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-00",
+      "name": "küçük boy rgb fişli küre renk değişir 00",
+      "shortName": "küçük boy rgb fişli küre renk değişir 00",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284442699-t0f3f-A6E91786-142E-4312-B0BB-97FAC6772C76.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284442699-t0f3f-A6E91786-142E-4312-B0BB-97FAC6772C76.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 00 (ENS-FXA4)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284521922",
+      "sku": "ENS-DAQI",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-11",
+      "name": "küçük boy rgb fişli küre renk değişir 11",
+      "shortName": "küçük boy rgb fişli küre renk değişir 11",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284507148-z878i-F2902383-0680-422C-AA61-2C162A1A683D.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284507148-z878i-F2902383-0680-422C-AA61-2C162A1A683D.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 11 (ENS-DAQI)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284557922",
+      "sku": "ENS-R488",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-21",
+      "name": "küçük boy rgb fişli küre renk değişir 21",
+      "shortName": "küçük boy rgb fişli küre renk değişir 21",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284546681-0mlfg-A4BF7375-A7AA-4AD8-9403-79C3CCF04AA9.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284546681-0mlfg-A4BF7375-A7AA-4AD8-9403-79C3CCF04AA9.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 21 (ENS-R488)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284609759",
+      "sku": "ENS-5P8Y",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-27",
+      "name": "küçük boy rgb fişli küre renk değişir 27",
+      "shortName": "küçük boy rgb fişli küre renk değişir 27",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284637464-aahqq-099B03A6-B8A6-42A7-8886-76474746CF83.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284637464-aahqq-099B03A6-B8A6-42A7-8886-76474746CF83.png",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284592895-q63oc-1D407D0F-753C-48E5-ADBA-B60E26F1975F.jpeg",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284595646-kkq9u-IMG_0836.jpeg",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284597485-32cuk-IMG_0834.jpeg",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284601272-qkqg4-099B03A6-B8A6-42A7-8886-76474746CF83.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 27 (ENS-5P8Y)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284676270",
+      "sku": "ENS-XUQR",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-12",
+      "name": "küçük boy rgb fişli küre renk değişir 12",
+      "shortName": "küçük boy rgb fişli küre renk değişir 12",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284659217-ey656-CE7E4FC2-A39A-4990-89C3-29363CF7BFE5.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284659217-ey656-CE7E4FC2-A39A-4990-89C3-29363CF7BFE5.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 12 (ENS-XUQR)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284710820",
+      "sku": "ENS-CKY0",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-001",
+      "name": "küçük boy rgb fişli küre renk değişir 001",
+      "shortName": "küçük boy rgb fişli küre renk değişir 001",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284696563-8ymyt-C1EF62A9-CE44-4469-8DD4-A658B99B932A.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284696563-8ymyt-C1EF62A9-CE44-4469-8DD4-A658B99B932A.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 001 (ENS-CKY0)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797284743313",
+      "sku": "ENS-N6Q0",
+      "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-009",
+      "name": "küçük boy rgb fişli küre renk değişir 009",
+      "shortName": "küçük boy rgb fişli küre renk değişir 009",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "cam-kureler-2"
+      ],
+      "description": "",
+      "price": 125,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284729880-dcem8-FF4F07CF-83CB-416B-BE0D-715BE1C1CBD3.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284729880-dcem8-FF4F07CF-83CB-416B-BE0D-715BE1C1CBD3.png"
+      ],
+      "imageAlt": "küçük boy rgb fişli küre renk değişir 009 (ENS-N6Q0)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797285450555",
+      "sku": "ENS-ADJ0",
+      "slug": "sokak-lambasi-1",
+      "name": "sokak lambası 1",
+      "shortName": "sokak lambası 1",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285428537-jd6za-EA991BEA-CD7D-4184-905D-6665AD4E326A.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285428537-jd6za-EA991BEA-CD7D-4184-905D-6665AD4E326A.png"
+      ],
+      "imageAlt": "sokak lambası 1 (ENS-ADJ0)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797285586455",
+      "sku": "ENS-ZFWG",
+      "slug": "sokak-lamba-5",
+      "name": "sokak lamba 5",
+      "shortName": "sokak lamba 5",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285569765-4md2d-527B4396-F94D-45CF-AE9D-ACE894D0706B.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285569765-4md2d-527B4396-F94D-45CF-AE9D-ACE894D0706B.png"
+      ],
+      "imageAlt": "sokak lamba 5 (ENS-ZFWG)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797285980588",
+      "sku": "ENS-TI0L",
+      "slug": "kar-sokak-lamba4",
+      "name": "kar sokak lamba4",
+      "shortName": "kar sokak lamba4",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png"
+      ],
+      "imageAlt": "kar sokak lamba4 (ENS-TI0L)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797362451426",
+      "sku": "ENS-9AML",
+      "slug": "lux-divit-set",
+      "name": "lüx divit set",
+      "shortName": "lüx divit set",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 650,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797362434716-dkby5-B1757DAC-ADA9-47B2-BA6C-9735BEFF4F37.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797362434716-dkby5-B1757DAC-ADA9-47B2-BA6C-9735BEFF4F37.png"
+      ],
+      "imageAlt": "lüx divit set (ENS-9AML)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797426623979",
+      "sku": "ENS-7720",
+      "slug": "kucuk-boy-dijital-saat",
+      "name": "küçük boy dijital saat",
+      "shortName": "küçük boy dijital saat",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 200,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426612515-w28fn-11C7328A-6BA9-474D-8413-4B14D72F83B2.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426612515-w28fn-11C7328A-6BA9-474D-8413-4B14D72F83B2.png"
+      ],
+      "imageAlt": "küçük boy dijital saat (ENS-7720)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797426691281",
+      "sku": "ENS-1OUA",
+      "slug": "saatli-anahtarlikli-isikli-saat",
+      "name": "saatli anahtarlıklı ışıklı saat",
+      "shortName": "saatli anahtarlıklı ışıklı saat",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426672907-cujee-04A57DFE-246D-4A5D-9AFA-4DF1D2EED1FB.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426672907-cujee-04A57DFE-246D-4A5D-9AFA-4DF1D2EED1FB.png"
+      ],
+      "imageAlt": "saatli anahtarlıklı ışıklı saat (ENS-1OUA)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797426739261",
+      "sku": "ENS-S2A5",
+      "slug": "saatli-isikli-cakmak",
+      "name": "saatli ışıklı çakmak",
+      "shortName": "saatli ışıklı çakmak",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426725260-6idmp-B298B27F-BAE6-4549-A361-897B3CB0895A.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426725260-6idmp-B298B27F-BAE6-4549-A361-897B3CB0895A.png"
+      ],
+      "imageAlt": "saatli ışıklı çakmak (ENS-S2A5)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1797432937697",
+      "sku": "ENS-FTN1",
+      "slug": "lux-lale-bahce",
+      "name": "lüx lale bahçe",
+      "shortName": "lüx lale bahçe",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 290,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797432916760-3ismi-ED9A8156-77FF-4085-8DCB-DA257BD827DF.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797432916760-3ismi-ED9A8156-77FF-4085-8DCB-DA257BD827DF.png"
+      ],
+      "imageAlt": "lüx lale bahçe (ENS-FTN1)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1796464602755",
       "sku": "ENS-N2HA",
       "slug": "metal-mostalji-araba-buyuk",
@@ -25382,7 +26130,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797685809990,
+  "updatedAt": 1797687150941,
   "members": [
     {
       "id": "bayi-1797684481166",
