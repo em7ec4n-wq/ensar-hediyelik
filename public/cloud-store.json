@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1797674576394",
+      "sku": "ENS-IE11",
+      "slug": "metal-calar-saat",
+      "name": "metal çalar saat",
+      "shortName": "metal çalar saat",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 275,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797674559030-9nkuo-3e05e1d3-0bb7-451c-9455-bd8ae8dc375f.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797674559030-9nkuo-3e05e1d3-0bb7-451c-9455-bd8ae8dc375f.jpeg"
+      ],
+      "imageAlt": "metal çalar saat (ENS-IE11)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797674614800",
       "sku": "ENS-U6L8",
       "slug": "metal-buyuk-boy-calar-saat",
@@ -26261,7 +26287,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797674649985,
+  "updatedAt": 1797674655223,
   "members": [
     {
       "id": "bayi-1797667374138",
