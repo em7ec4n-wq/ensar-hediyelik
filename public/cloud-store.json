@@ -26365,7 +26365,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797676183284,
+  "updatedAt": 1797676223205,
   "members": [
     {
       "id": "bayi-1797667374138",
@@ -29119,16 +29119,6 @@
       "createdAt": "07.12.2026",
       "cart": [
         {
-          "productId": "custom-1795796418120",
-          "slug": "uyku-arladasi",
-          "sku": "ENS-KNZ8",
-          "name": "uyku arladaşı",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796401793-6geby-C37E745C-83D4-41AD-9AEC-4A7F5BE4D67A.png",
-          "unitPrice": 375,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
           "productId": "custom-1795550575677",
           "slug": "asorti-kapibara-pelus-35-cm",
           "sku": "ENS-AI5S",
@@ -29484,6 +29474,16 @@
           "sku": "ENS-NGUJ",
           "name": "orta boy sevgili kar küresi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795600056444",
+          "slug": "orta-boy-karakter-kar-kuresi",
+          "sku": "ENS-6GYV",
+          "name": "orta boy karakter kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628666695-c232x.jpg",
           "unitPrice": 190,
           "stock": 99,
           "quantity": 2
