@@ -23545,6 +23545,137 @@
   ],
   "orders": [
     {
+      "id": "ENS-843735",
+      "createdAt": "2026-12-19T14:00:43.735Z",
+      "customerName": "Sema Karaduman",
+      "customerEmail": "",
+      "customerPhone": "5334751610",
+      "address": "B",
+      "city": "",
+      "paymentMethod": "havale-eft",
+      "notes": "Eft",
+      "items": [
+        {
+          "productId": "custom-1797285980588",
+          "sku": "ENS-TI0L",
+          "slug": "kar-sokak-lamba4",
+          "name": "kar sokak lamba4",
+          "quantity": 1,
+          "unitPrice": 250
+        },
+        {
+          "productId": "custom-1795801141149",
+          "sku": "ENS-HB9M",
+          "slug": "sevgili-isikli-biplo",
+          "name": "sevgili ışıklı biplo",
+          "note": "Kırmızı",
+          "quantity": 99,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1796398344962",
+          "sku": "ENS-E0ES",
+          "slug": "isikli-fanus-lale",
+          "name": "ışıklı fanus lale",
+          "quantity": 1,
+          "unitPrice": 220
+        },
+        {
+          "productId": "custom-1795531582307",
+          "sku": "1111",
+          "slug": "kalp-sihirli-ayna",
+          "name": "Kalp sihirli ayna",
+          "quantity": 1,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795531071454",
+          "sku": "ENS-B461",
+          "slug": "mini-atli-karinca",
+          "name": "Mini atlı karınca",
+          "quantity": 1,
+          "unitPrice": 150
+        },
+        {
+          "productId": "custom-1795464181758",
+          "sku": "103",
+          "slug": "kalp-el-isitici",
+          "name": "Kalp el ısıtıcı",
+          "quantity": 1,
+          "unitPrice": 45
+        },
+        {
+          "productId": "custom-1795793178247",
+          "sku": "ENS-0KIY",
+          "slug": "10-lu-kalp-kutu",
+          "name": "10 lu kalp kutu",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "custom-1796225119191",
+          "sku": "ENS-3DSB",
+          "slug": "lux-kolye-set",
+          "name": "lüx kolye set",
+          "quantity": 1,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796319069038",
+          "sku": "ENS-Z5ID",
+          "slug": "bayan-set-01",
+          "name": "bayan set 01",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796225153727",
+          "sku": "ENS-ZRME",
+          "slug": "lux-saatli-set",
+          "name": "lüx saatli set",
+          "quantity": 1,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796401748738",
+          "sku": "ENS-LV0B",
+          "slug": "lux-cantali-kolye-yuzuk-kutu",
+          "name": "lüx çantalı kolye yüzük kutu",
+          "note": "Kırmızı, beyaz, pembe",
+          "quantity": 200,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1796400339727",
+          "sku": "ENS-1NJH",
+          "slug": "kalp-balerin-m-kuti",
+          "name": "kalp balerin m kutı",
+          "quantity": 100,
+          "unitPrice": 350
+        },
+        {
+          "productId": "custom-1796400303586",
+          "sku": "ENS-PJYX",
+          "slug": "balerin-muzik-kutu-1",
+          "name": "balerin müzik kutu 1",
+          "quantity": 50,
+          "unitPrice": 375
+        },
+        {
+          "productId": "custom-1795793546694",
+          "sku": "ENS-FNME",
+          "slug": "3-lu-kalp-kutu",
+          "name": "3 lü kalp kutu",
+          "quantity": 500,
+          "unitPrice": 190
+        }
+      ],
+      "subtotal": 216850,
+      "shippingFee": 0,
+      "total": 216850,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-447661",
       "createdAt": "2026-12-14T14:44:07.661Z",
       "customerName": "Jumbo group ambalaj limited şirketi",
@@ -26130,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797687150941,
+  "updatedAt": 1797688844252,
   "members": [
     {
       "id": "bayi-1797684481166",
