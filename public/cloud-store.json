@@ -25382,7 +25382,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797684481586,
+  "updatedAt": 1797685771586,
   "members": [
     {
       "id": "bayi-1797684481166",
@@ -29370,6 +29370,16 @@
           "name": "çift taraflı kedi peluş 25 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795548776040-1mb70-IMG_4618.jpeg",
           "unitPrice": 100,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795945593874",
+          "slug": "metal-denge-balansi",
+          "sku": "ENS-YAU0",
+          "name": "metal denge balansı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945566088-kize1-IMG_4995.webp",
+          "unitPrice": 85,
           "stock": 99,
           "quantity": 4
         }
