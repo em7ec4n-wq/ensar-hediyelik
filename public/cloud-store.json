@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1797674645370",
+      "sku": "ENS-ND9H",
+      "slug": "buyuk-boy-calar-saat",
+      "name": "büyük boy çalar saat",
+      "shortName": "büyük boy çalar saat",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 275,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797674633053-diulv-59a13b54-1324-468e-a33e-6335aa40a738.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797674633053-diulv-59a13b54-1324-468e-a33e-6335aa40a738.jpeg"
+      ],
+      "imageAlt": "büyük boy çalar saat (ENS-ND9H)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797674576394",
       "sku": "ENS-IE11",
       "slug": "metal-calar-saat",
@@ -26287,7 +26313,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797674657089,
+  "updatedAt": 1797674659125,
   "members": [
     {
       "id": "bayi-1797667374138",
