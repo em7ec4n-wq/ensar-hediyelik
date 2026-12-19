@@ -26365,7 +26365,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797676174540,
+  "updatedAt": 1797676183284,
   "members": [
     {
       "id": "bayi-1797667374138",
@@ -29474,6 +29474,16 @@
           "sku": "ENS-NB7N",
           "name": "orta boy koca ayı kar küresi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600155820-cpexu-1771ee28-4911-442e-ae4b-b2781ee263a6.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795600261205",
+          "slug": "orta-boy-sevgili-kar-kuresi",
+          "sku": "ENS-NGUJ",
+          "name": "orta boy sevgili kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
           "unitPrice": 190,
           "stock": 99,
           "quantity": 2
