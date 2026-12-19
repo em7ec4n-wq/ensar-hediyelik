@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1797674691754",
+      "sku": "ENS-3LHS",
+      "slug": "eskitme-buyuk-boy-calar-saat",
+      "name": "eskitme büyük boy çalar saat",
+      "shortName": "eskitme büyük boy çalar saat",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 275,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797674670676-22sgm-3eb92d3d-e22e-4325-8e9d-f703f9504342.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797674670676-22sgm-3eb92d3d-e22e-4325-8e9d-f703f9504342.jpeg"
+      ],
+      "imageAlt": "eskitme büyük boy çalar saat (ENS-3LHS)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797674645370",
       "sku": "ENS-ND9H",
       "slug": "buyuk-boy-calar-saat",
@@ -26313,7 +26339,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797674659125,
+  "updatedAt": 1797674701913,
   "members": [
     {
       "id": "bayi-1797667374138",
