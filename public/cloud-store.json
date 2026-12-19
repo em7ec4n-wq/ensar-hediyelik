@@ -25382,7 +25382,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797685797316,
+  "updatedAt": 1797685809990,
   "members": [
     {
       "id": "bayi-1797684481166",
@@ -29399,6 +29399,16 @@
           "sku": "ENS-YVDR",
           "name": "dönme dolap gold balans",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944899738-ejstm-IMG_4979.webp",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795944758684",
+          "slug": "denge-bakansi-6",
+          "sku": "ENS-N9IF",
+          "name": "denge balansı pilli 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944530639-24nu5-IMG_4975.webp",
           "unitPrice": 225,
           "stock": 99,
           "quantity": 2
