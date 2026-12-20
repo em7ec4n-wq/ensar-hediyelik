@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797740528726,
+  "updatedAt": 1797753151341,
   "members": [
     {
       "id": "bayi-1797709080184",
@@ -26987,7 +26987,292 @@
       "email": "",
       "city": "Batman",
       "password": "emre7234",
-      "createdAt": "10.12.2026"
+      "createdAt": "10.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1796397306326",
+          "slug": "sevimli-panda-sallanan-masa-lamba",
+          "sku": "ENS-ONEU",
+          "name": "sevimli panda sallanan masa lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397290006-5lpnb-IMG_0413.jpeg",
+          "unitPrice": 185,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1796397275527",
+          "slug": "cocuk-masa-lamba",
+          "sku": "ENS-RBIT",
+          "name": "çocuk masa lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397261985-shozg-IMG_0411.jpeg",
+          "unitPrice": 145,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1796397331698",
+          "slug": "cocuk-mas-lamba",
+          "sku": "ENS-AW8V",
+          "name": "çocuk mas lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397317990-yw2k1-IMG_0410.jpeg",
+          "unitPrice": 145,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1796398205687",
+          "slug": "perde",
+          "sku": "ENS-37XE",
+          "name": "peri led",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398240561-mo1xp-1df5394f-5ece-4ed9-863c-c1ad66b48b06.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 16
+        },
+        {
+          "productId": "custom-1796047487923",
+          "slug": "sevimli-panda-gece-lambasi-renk-degisir",
+          "sku": "ENS-Z4Q3",
+          "name": "sevimli panda gece lambası renk değişir",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047455521-7pnti-IMG_9914.jpeg",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 8
+        },
+        {
+          "productId": "custom-1795801103021",
+          "slug": "sevgili-lux-isikli-ahsap",
+          "sku": "ENS-SXTL",
+          "name": "sevgili lüx ışıklı ahşap",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795801092902-rut9z-C4CFD05E-5E72-4F41-8B5F-06A4E3EF8504.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795794119197",
+          "slug": "pls-isikli-lamba-7",
+          "sku": "ENS-CZJS",
+          "name": "pls ışıklı lamba 7",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794102543-aorjj-IMG_4921.webp",
+          "unitPrice": 55,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1796398344962",
+          "slug": "isikli-fanus-lale",
+          "sku": "ENS-E0ES",
+          "name": "ışıklı fanus lale",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398330864-lf6q8-4db6e647-1eac-45d3-b5c2-b202ad74fe5e.jpeg",
+          "unitPrice": 220,
+          "stock": 99,
+          "quantity": 8
+        },
+        {
+          "productId": "custom-1795794078173",
+          "slug": "pls-isikli-lamba",
+          "sku": "ENS-C1N7",
+          "name": "pls ışıklı lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794046154-6dokc-IMG_4920.webp",
+          "unitPrice": 55,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795794982248",
+          "slug": "isikli-silikon-biblo-7",
+          "sku": "ENS-3EQD",
+          "name": "ışıklı silikon biblo 7",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794967863-kgqi3-IMG_4933.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795795770115",
+          "slug": "silikpn-hello-kity-lamba",
+          "sku": "ENS-BDOS",
+          "name": "silikpn hello kitty lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795751703-rlezm-d75315b5-4e4b-4476-a96c-b8205e6bbde1.jpeg",
+          "unitPrice": 500,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795531472299",
+          "slug": "kalpli-yuzuk-kutusu",
+          "sku": "003",
+          "name": "Kalpli yüzük kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531451284-y3kuc-IMG_9377.jpeg",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 12
+        },
+        {
+          "productId": "custom-1795531433863",
+          "slug": "isikli-kare-yuzuk-kutusu",
+          "sku": "004",
+          "name": "Işıklı kare yüzük kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531416578-9hr27-IMG_9378.jpeg",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 12
+        },
+        {
+          "productId": "custom-1795458156456",
+          "slug": "isikli-star-master",
+          "sku": "01",
+          "name": "Işıklı Star master",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
+          "unitPrice": 185,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1795793937237",
+          "slug": "pls-isikli-lamba3",
+          "sku": "ENS-BM60",
+          "name": "pls ışıklı lamba3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793922199-poosj-IMG_4916.webp",
+          "unitPrice": 55,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1796227005964",
+          "slug": "erkek-set",
+          "sku": "ENS-AYIX",
+          "name": "erkek set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796226996561-gnm04-9C369A5E-9491-4141-A659-FDC70192E7EF.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1796226947927",
+          "slug": "erkek-lux-set",
+          "sku": "ENS-0GPJ",
+          "name": "erkek lüx set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796226925959-69in6-5914519A-5F24-4AC8-9DF7-4EF1D34EF218.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1796225153727",
+          "slug": "lux-saatli-set",
+          "sku": "ENS-ZRME",
+          "name": "lüx saatli set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225136097-n5fh0-A5B8F086-F306-4654-8C36-89E3320753C4.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795796418120",
+          "slug": "uyku-arladasi",
+          "sku": "ENS-KNZ8",
+          "name": "uyku arladaşı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796401793-6geby-C37E745C-83D4-41AD-9AEC-4A7F5BE4D67A.png",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795547694295",
+          "slug": "avokado-pelus-55-cm",
+          "sku": "ENS-85RR",
+          "name": "avokado peluş 55 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547666657-6owik-IMG_4613.jpeg",
+          "unitPrice": 265,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795547346625",
+          "slug": "zurafa-pelus-100-cm",
+          "sku": "ENS-VA5M",
+          "name": "zürafa peluş 100 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547320853-lagua-IMG_4606.jpeg",
+          "unitPrice": 435,
+          "stock": 99,
+          "quantity": 4,
+          "note": "Karışık renk"
+        },
+        {
+          "productId": "custom-1795467655459",
+          "slug": "salas-pelus-ayicik-160-cm",
+          "sku": "ENS-FSYG",
+          "name": "Salaş peluş ayıcık 🧸 160 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467573234-x0h66-IMG_4572.jpeg",
+          "unitPrice": 1350,
+          "stock": 99,
+          "quantity": 6,
+          "note": "Karışık renk"
+        },
+        {
+          "productId": "custom-1795445166187",
+          "slug": "sempatik-esek-kirmizi-pelus-27-cm-ens-66186",
+          "sku": "ENS-66186",
+          "name": "Sempatik eşek kırmızı peluş 27 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445160193-degzz-IMG_4520.jpeg",
+          "unitPrice": 295,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795445214917",
+          "slug": "sempatik-esek-pelus-pembe-27-cm-ens-14917",
+          "sku": "ENS-14917",
+          "name": "Sempatik eşek peluş pembe 27 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445207086-jcoxf-IMG_4521.jpeg",
+          "unitPrice": 295,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795446414621",
+          "slug": "gri-yavrulu-fil-pelus-55-cm-ens-14620",
+          "sku": "ENS-14620",
+          "name": "Gri yavrulu fil  peluş 55 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795446423680-0t1he-IMG_4536.jpeg",
+          "unitPrice": 535,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795466865827",
+          "slug": "metal-kumbara",
+          "sku": "022",
+          "name": "Metal kumbara",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795466842600-tlv2r-IMG_9315.png",
+          "unitPrice": 155,
+          "stock": 99,
+          "quantity": 12
+        },
+        {
+          "productId": "custom-1796319009904",
+          "slug": "bayan-set",
+          "sku": "ENS-CK0Q",
+          "name": "bayan set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796318993100-eyjtt-FE55949C-98EA-445A-9F22-83CACD5F5A5F.png",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795793466656",
+          "slug": "taraftar-kupa-koli-60-adetli",
+          "sku": "ENS-XKUX",
+          "name": "taraftar kupa koli 60 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793434254-vdtb2-8623e982-c0a8-4f1f-8fb0-bcf6f69b2020.jpeg",
+          "unitPrice": 5400,
+          "stock": 99,
+          "quantity": 1,
+          "note": "Karışık olaun"
+        }
+      ]
     },
     {
       "id": "bayi-1796893779371",
