@@ -26261,8 +26261,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797753151341,
+  "updatedAt": 1797761802459,
   "members": [
+    {
+      "id": "bayi-1797761801961",
+      "companyName": "Akay Home",
+      "contactName": "Ahmet Akay",
+      "phone": "05462249806",
+      "email": "",
+      "city": "Ankara",
+      "password": "Ahmet.0606",
+      "createdAt": "20.12.2026"
+    },
     {
       "id": "bayi-1797709080184",
       "companyName": "Yağmur kozmetik",
