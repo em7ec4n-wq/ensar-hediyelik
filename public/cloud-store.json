@@ -26261,8 +26261,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797761802459,
+  "updatedAt": 1797787175917,
   "members": [
+    {
+      "id": "bayi-1797787175555",
+      "companyName": "Jasmines garden",
+      "contactName": "Yasemin sayman",
+      "phone": "05317837819",
+      "email": "",
+      "city": "Kocaeli /Başiskele",
+      "password": "161277Ys.",
+      "createdAt": "20.12.2026"
+    },
     {
       "id": "bayi-1797761801961",
       "companyName": "Akay Home",
