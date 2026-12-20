@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797709081102,
+  "updatedAt": 1797740528726,
   "members": [
     {
       "id": "bayi-1797709080184",
@@ -28042,7 +28042,429 @@
       "email": "",
       "city": "Bekilli",
       "password": "Ng886945.",
-      "createdAt": "03.12.2026"
+      "createdAt": "03.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795620126924",
+          "slug": "orta-boy-kar-kure",
+          "sku": "ENS-PRX2",
+          "name": "orta  boy kar küre",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795620110767-ewz9y-1E9783D2-D179-4CBB-96A0-9D77CDAC2F0B.png",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795708510041",
+          "slug": "buyuk-boy-kar-kure-2",
+          "sku": "ENS-E50Q",
+          "name": "büyük boy kar küre 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708949300-2z4jg-36D87638-872E-4388-9D9C-B735757FAC4C.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795629175993",
+          "slug": "buyuk-boy-kar-kuresi-7",
+          "sku": "ENS-DQVS",
+          "name": "büyük boy kar küresi 7",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629161900-tytge-c5d06909-7210-4bcc-bd7d-1a3a0dabda59.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795629155568",
+          "slug": "buyuk-boy-kar-kuresi-6",
+          "sku": "ENS-4I8U",
+          "name": "büyük boy kar küresi 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629120898-yihwp-9f3bbff1-6a24-4dce-8223-92ef7fd27951.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795629112209",
+          "slug": "buyuk-boy-kar-kuresi-5",
+          "sku": "ENS-CM7G",
+          "name": "büyük boy kar küresi 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629096968-hwrpb-e9f63fc3-85e1-48ef-9c42-0cb568bf33c2.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795629085108",
+          "slug": "buyuk-boy-kar-kuresi-4",
+          "sku": "ENS-J1QY",
+          "name": "büyük boy kar küresi 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629024698-10bm4-5addfe64-0994-49f8-80ff-eed973374d68.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795629014532",
+          "slug": "buyuk-boy-kar-kuresi-3",
+          "sku": "ENS-FSCK",
+          "name": "büyük boy kar küresi 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628993766-35sir-bc84fa84-f363-4c27-a1d4-9705da39aeb9.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795628644313",
+          "slug": "buyuk-boy-kar-kuresi-2",
+          "sku": "ENS-242X",
+          "name": "büyük boy kar küresi 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628628333-os8n0-94da3d66-95fe-4d96-991b-18d5b01465fe.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795628560797",
+          "slug": "buyuk-boy-kar-kuresi",
+          "sku": "ENS-L2WY",
+          "name": "büyük boy kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628646086-atyqd.jpg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795620159239",
+          "slug": "orta-boy-kar-kure-2",
+          "sku": "ENS-JUZ5",
+          "name": "orta boy kar küre 22",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795620146552-73y23-634FBD72-2CEF-450B-A4CD-8EBC3F67B63B.png",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795600261205",
+          "slug": "orta-boy-sevgili-kar-kuresi",
+          "sku": "ENS-NGUJ",
+          "name": "orta boy sevgili kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795600176003",
+          "slug": "orta-boy-koca-ayi-kar-kuresi",
+          "sku": "ENS-NB7N",
+          "name": "orta boy koca ayı kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600155820-cpexu-1771ee28-4911-442e-ae4b-b2781ee263a6.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795600132884",
+          "slug": "orta-boy-labubu-kar-kuresi",
+          "sku": "ENS-4H3H",
+          "name": "orta boy labubu kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600073271-bzzmq-8264e9c4-e439-46a4-b78b-d407882ae6be.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795600056444",
+          "slug": "orta-boy-karakter-kar-kuresi",
+          "sku": "ENS-6GYV",
+          "name": "orta boy karakter kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628666695-c232x.jpg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795599882997",
+          "slug": "orta-boy-kar-kuresi",
+          "sku": "ENS-JT6B",
+          "name": "orta boy kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795599843626-h4u9m-5493a9bb-e7ff-4cdb-9688-e56f6d15c2a0.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795801103021",
+          "slug": "sevgili-lux-isikli-ahsap",
+          "sku": "ENS-SXTL",
+          "name": "sevgili lüx ışıklı ahşap",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795801092902-rut9z-C4CFD05E-5E72-4F41-8B5F-06A4E3EF8504.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795800789997",
+          "slug": "isikli-lux-fanus",
+          "sku": "ENS-3ZT6",
+          "name": "ışıklı lüx fanus",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795800777125-sqrv5-50F37AD9-EB16-4CC4-9322-ADB2DFED4D90.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795598331903",
+          "slug": "isikli-ask-gemisi-sevgili-temali-biblo",
+          "sku": "ENS-TBU8",
+          "name": "ışıklı aşk gemisi sevgili temalı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795598286966-6h15j-4900411e-1d33-4889-a603-2ae317fe2ea7.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795598268380",
+          "slug": "koltukta-oturan-sevgili-temali-isikli-biblo",
+          "sku": "ENS-RIRZ",
+          "name": "koltukta oturan sevgili temalı ışıklı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795598240616-hjmmv-76be1196-3155-410c-b3cc-c29b141685bb.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795598046061",
+          "slug": "isikli-oturan-sevgili-temali-biblo",
+          "sku": "ENS-6P2U",
+          "name": "ışıklı oturan sevgili temalı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795598024295-mb93a-7fa06082-1a89-4b47-a092-56ea839d3d86.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795597970290",
+          "slug": "cilgin-motorcu-isikli-nene-dede-biblosu",
+          "sku": "ENS-H434",
+          "name": "çılgın motorcu ışıklı nene-dede biblosu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597927522-t80kd-5c69a2c3-5a39-496c-8eb6-fa8916cfb3e7.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795597872103",
+          "slug": "isikli-oturan-sevgili-love-yazili-biblo",
+          "sku": "ENS-X4UV",
+          "name": "ışıklı oturan sevgili love yazılı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597845607-hpaj5-bbdfd08a-bf8c-4f3c-b1ad-e75cab5b6b4d.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795530651873",
+          "slug": "bavul-m-kutu",
+          "sku": "009",
+          "name": "Bavul m kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795534380374-ucteb.jpg",
+          "unitPrice": 290,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795530703240",
+          "slug": "istiridye-balerin-m-kutu",
+          "sku": "004",
+          "name": "İstiridye balerin m kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530685764-dbghq-IMG_9353.jpeg",
+          "unitPrice": 290,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795462396773",
+          "slug": "dikis-mak-nostalji-m-kutu",
+          "sku": "ENS-I6CN",
+          "name": "Dikiş mak nostalji m kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795462356327-9nb5t-IMG_9290.png",
+          "unitPrice": 425,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795462281445",
+          "slug": "dikis-mak-m-kutu-2",
+          "sku": "88",
+          "name": "Dikiş mak m kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795468115969-cqtu4.png",
+          "unitPrice": 425,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795460599490",
+          "slug": "muzik-kut-gitar-2",
+          "sku": "32",
+          "name": "Müzik kut.gitar",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460560953-3b0pa-IMG_9299.png",
+          "unitPrice": 245,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795460514487",
+          "slug": "m-kutu-kalp",
+          "sku": "25",
+          "name": "M kutu kalp",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795468117772-g409d.png",
+          "unitPrice": 475,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795774326817",
+          "slug": "isikli-sulu-gitar-biblo",
+          "sku": "ENS-JOX7",
+          "name": "ışıklı sulu gitar biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795774286369-hwc7e-IMG_4869.webp",
+          "unitPrice": 165,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795679752543",
+          "slug": "sulu-kum-saati-8",
+          "sku": "ENS-AY5O",
+          "name": "sulu kum saati 8",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679740931-g2h9f-IMG_4804.webp",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795679733791",
+          "slug": "sulu-kum-saati-7",
+          "sku": "ENS-VL00",
+          "name": "sulu kum saati 7",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679710877-a3qdu-IMG_4803.webp",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795679682041",
+          "slug": "sulu-kum-saati-6",
+          "sku": "ENS-H4C7",
+          "name": "sulu kum saati 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679659127-wvk1e-IMG_4802.webp",
+          "unitPrice": 170,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795679509731",
+          "slug": "sulu-kum-saati-3",
+          "sku": "ENS-FABN",
+          "name": "sulu kum saati 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679473145-0t01o-IMG_4798.webp",
+          "unitPrice": 205,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795794793298",
+          "slug": "isikli-silikon-biblo-3",
+          "sku": "ENS-2P7E",
+          "name": "ışıklı silikon biblo 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794775343-vflzi-IMG_4929.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795795037490",
+          "slug": "isikli-silikon-biblo-9",
+          "sku": "ENS-3IMS",
+          "name": "ışıklı silikon biblo 9",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795019813-3i4sz-IMG_4935.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795795103051",
+          "slug": "isikli-silikon-biblo-10",
+          "sku": "ENS-Q9AV",
+          "name": "ışıklı silikon biblo 10",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795070569-ybc1t-IMG_4936.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795795140064",
+          "slug": "isikli-silikon-biblo-11",
+          "sku": "ENS-IK06",
+          "name": "ışıklı silikon biblo 11",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795126332-r7hqs-IMG_4926.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795794479645",
+          "slug": "pelus-cep-ayna2",
+          "sku": "ENS-IA8T",
+          "name": "peluş cep ayna2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794464740-1h55d-IMG_9814.jpeg",
+          "unitPrice": 75,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1795794448270",
+          "slug": "pelus-cep-ayna",
+          "sku": "ENS-HK6L",
+          "name": "peluş cep ayna",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794435776-zhxi7-IMG_9815.jpeg",
+          "unitPrice": 75,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1795793145736",
+          "slug": "10-lu-kare-kuru",
+          "sku": "ENS-DC1R",
+          "name": "10 lu kare kuru",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793129147-d8jqz-IMG_9801.webp",
+          "unitPrice": 850,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793178247",
+          "slug": "10-lu-kalp-kutu",
+          "sku": "ENS-0KIY",
+          "name": "10 lu kalp kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793160781-9ojtb-IMG_9800.jpeg",
+          "unitPrice": 850,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793005582",
+          "slug": "kuru-guk",
+          "sku": "ENS-Y92K",
+          "name": "kuru gük",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792992514-13vsx-IMG_9799.jpeg",
+          "unitPrice": 30,
+          "stock": 99,
+          "quantity": 10
+        }
+      ]
     },
     {
       "id": "bayi-1796320286992",
