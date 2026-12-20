@@ -26261,8 +26261,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797787175917,
+  "updatedAt": 1797795891539,
   "members": [
+    {
+      "id": "bayi-1797795891207",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5308944356",
+      "city": "",
+      "password": "19931993",
+      "createdAt": "20.12.2026"
+    },
     {
       "id": "bayi-1797787175555",
       "companyName": "Jasmines garden",
