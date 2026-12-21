@@ -26261,8 +26261,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797840279308,
+  "updatedAt": 1797840623005,
   "members": [
+    {
+      "id": "bayi-1797840621878",
+      "companyName": "Kurtoğlu toptan",
+      "contactName": "Mehmet Kurtoğlu",
+      "phone": "5074688298",
+      "email": "",
+      "city": "Hatay Antakya",
+      "password": "ali1234",
+      "createdAt": "21.12.2026"
+    },
     {
       "id": "bayi-1797840277392",
       "companyName": "EVİM STİL A.V.M",
