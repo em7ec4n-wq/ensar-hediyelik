@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797840623005,
+  "updatedAt": 1797843348202,
   "members": [
     {
       "id": "bayi-1797840621878",
@@ -26281,7 +26281,19 @@
       "email": "",
       "city": "KONYA Selçuklu",
       "password": "evimstil42",
-      "createdAt": "21.12.2026"
+      "createdAt": "21.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795683348525",
+          "slug": "isikli-sokak-lambali-biblo-10",
+          "sku": "ENS-9ID0",
+          "name": "ışıklı sokak lambalı biblo 10",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683336314-6f73n-IMG_0777.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "bayi-1797835306928",
