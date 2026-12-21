@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797839140808,
+  "updatedAt": 1797839149901,
   "members": [
     {
       "id": "bayi-1797835306928",
@@ -27597,16 +27597,6 @@
           "name": "Yılbaşı Şapka Yaldızlı paket 12 li",
           "image": "/ensar-yilbasi/gorseller/aksesuarlar/9103-001-01.webp",
           "unitPrice": 840,
-          "stock": 999,
-          "quantity": 1
-        },
-        {
-          "productId": "yilbasi-cm48-2",
-          "slug": "cuce-biblo-48cm-cm48-2",
-          "sku": "CM48-2",
-          "name": "Cüce Biblo 48Cm",
-          "image": "/ensar-yilbasi/gorseller/biblolar-ve-dekorlar/cm48-2-01.webp",
-          "unitPrice": 375,
           "stock": 999,
           "quantity": 1
         },
