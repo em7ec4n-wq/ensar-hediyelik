@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797843427621,
+  "updatedAt": 1797843440018,
   "members": [
     {
       "id": "bayi-1797840621878",
@@ -26309,6 +26309,16 @@
           "sku": "ENS-N7NR",
           "name": "Küçük boy motorlu stantlı kırmızı motor biblo",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795693079333-zwxgt-366816bf-a2ab-4483-93c1-88f2b7234b3a.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795693060983",
+          "slug": "kucuk-boy-motorlu-stantli-siyah-motor-biblo",
+          "sku": "ENS-QLX7",
+          "name": "Küçük boy motorlu stantlı siyah motor biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795693046668-cntde-3ae2f5ce-42f3-4f73-9cd7-2678b9fa6733.jpeg",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 1
