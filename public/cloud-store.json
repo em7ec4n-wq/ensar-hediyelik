@@ -23545,6 +23545,232 @@
   ],
   "orders": [
     {
+      "id": "ENS-239046",
+      "createdAt": "2026-12-21T10:00:39.046Z",
+      "customerName": "Faruk erk",
+      "customerEmail": "",
+      "customerPhone": "05397033738",
+      "address": "Hakkari derecik merkez",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "custom-1796047487923",
+          "sku": "ENS-Z4Q3",
+          "slug": "sevimli-panda-gece-lambasi-renk-degisir",
+          "name": "sevimli panda gece lambası renk değişir",
+          "quantity": 4,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1795800789997",
+          "sku": "ENS-3ZT6",
+          "slug": "isikli-lux-fanus",
+          "name": "ışıklı lüx fanus",
+          "quantity": 1,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795800757579",
+          "sku": "ENS-SKLB",
+          "slug": "isikli-fanus-kux",
+          "name": "ışıklı fanus küx",
+          "quantity": 1,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795531433863",
+          "sku": "004",
+          "slug": "isikli-kare-yuzuk-kutusu",
+          "name": "Işıklı kare yüzük kutusu",
+          "quantity": 5,
+          "unitPrice": 100
+        },
+        {
+          "productId": "custom-1796319171072",
+          "sku": "ENS-5FJM",
+          "slug": "bayan-set21",
+          "name": "bayan set21",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796319123054",
+          "sku": "ENS-6DW5",
+          "slug": "bayan-set5",
+          "name": "bayan set5",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796319069038",
+          "sku": "ENS-Z5ID",
+          "slug": "bayan-set-01",
+          "name": "bayan set 01",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796319009904",
+          "sku": "ENS-CK0Q",
+          "slug": "bayan-set",
+          "name": "bayan set",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796227204578",
+          "sku": "ENS-N6HH",
+          "slug": "erkek-set-2",
+          "name": "erkek set",
+          "quantity": 1,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796227005964",
+          "sku": "ENS-AYIX",
+          "slug": "erkek-set",
+          "name": "erkek set",
+          "quantity": 1,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796226947927",
+          "sku": "ENS-0GPJ",
+          "slug": "erkek-lux-set",
+          "name": "erkek lüx set",
+          "quantity": 2,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796225153727",
+          "sku": "ENS-ZRME",
+          "slug": "lux-saatli-set",
+          "name": "lüx saatli set",
+          "quantity": 1,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796225119191",
+          "sku": "ENS-3DSB",
+          "slug": "lux-kolye-set",
+          "name": "lüx kolye set",
+          "quantity": 1,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1795793873561",
+          "sku": "ENS-W3S6",
+          "slug": "pls-isikli-panda",
+          "name": "pls ışıklı panda",
+          "quantity": 3,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795793937237",
+          "sku": "ENS-BM60",
+          "slug": "pls-isikli-lamba3",
+          "name": "pls ışıklı lamba3",
+          "quantity": 3,
+          "unitPrice": 55
+        },
+        {
+          "productId": "custom-1795796045061",
+          "sku": "ENS-PEOZ",
+          "slug": "ahsap-isikli-cerceve-3",
+          "name": "ahşap ışıklı çerçeve 3",
+          "quantity": 1,
+          "unitPrice": 375
+        },
+        {
+          "productId": "custom-1795796090617",
+          "sku": "ENS-1YZC",
+          "slug": "isikli-cerceve",
+          "name": "ışıklı çerçeve",
+          "note": "Karıkşık olsun",
+          "quantity": 2,
+          "unitPrice": 270
+        },
+        {
+          "productId": "custom-1795682785235",
+          "sku": "ENS-V9I5",
+          "slug": "isikli-hava-nemlemdirici",
+          "name": "ışıklı hava nemlemdirici",
+          "note": "Karışık olsun",
+          "quantity": 3,
+          "unitPrice": 600
+        },
+        {
+          "productId": "custom-1795791987911",
+          "sku": "ENS-49MV",
+          "slug": "cicekli-cam-bardak",
+          "name": "çiçekli cam bardak",
+          "quantity": 3,
+          "unitPrice": 90
+        },
+        {
+          "productId": "custom-1796314291893",
+          "sku": "ENS-RIYN",
+          "slug": "erkek-cuzdanli-set4",
+          "name": "erkek cüzdanlı set4",
+          "quantity": 1,
+          "unitPrice": 390
+        },
+        {
+          "productId": "custom-1796314237151",
+          "sku": "ENS-2B1B",
+          "slug": "erkek-cuzdanli-set-1",
+          "name": "erkek cüzdanlı set 1",
+          "quantity": 1,
+          "unitPrice": 390
+        },
+        {
+          "productId": "custom-1797283691729",
+          "sku": "ENS-9S5A",
+          "slug": "sevimli-renk-degisen-slikon-lamba",
+          "name": "sevimli renk değişen slikon lamba3",
+          "quantity": 2,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1797362451426",
+          "sku": "ENS-9AML",
+          "slug": "lux-divit-set",
+          "name": "lüx divit set",
+          "quantity": 1,
+          "unitPrice": 650
+        },
+        {
+          "productId": "custom-1796398205687",
+          "sku": "ENS-37XE",
+          "slug": "perde",
+          "name": "peri led",
+          "quantity": 10,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1796402660020",
+          "sku": "ENS-0EQD",
+          "slug": "dilek-feneri",
+          "name": "dilek feneri",
+          "quantity": 20,
+          "unitPrice": 45
+        },
+        {
+          "productId": "custom-1795795799280",
+          "sku": "ENS-OWFP",
+          "slug": "silikpn-panda-lamba",
+          "name": "silikpn panda lamba",
+          "quantity": 2,
+          "unitPrice": 300
+        }
+      ],
+      "subtotal": 14595,
+      "shippingFee": 0,
+      "total": 14595,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-993796",
       "createdAt": "2026-12-21T09:39:53.796Z",
       "customerName": "muhammed bayır evim stil avm",
@@ -26673,7 +26899,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797845995811,
+  "updatedAt": 1797847239442,
   "members": [
     {
       "id": "bayi-1797840621878",
