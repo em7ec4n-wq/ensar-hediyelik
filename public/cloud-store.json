@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797843518147,
+  "updatedAt": 1797843554362,
   "members": [
     {
       "id": "bayi-1797840621878",
@@ -26350,6 +26350,16 @@
           "name": "sokak lamba biblo 2",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683038997-28kp3-IMG_0771.webp",
           "unitPrice": 260,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795619406664",
+          "slug": "kristal-oval-lamba",
+          "sku": "ENS-G9PI",
+          "name": "kristal oval lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619394615-snbra-IMG_9387.png",
+          "unitPrice": 275,
           "stock": 99,
           "quantity": 1
         }
