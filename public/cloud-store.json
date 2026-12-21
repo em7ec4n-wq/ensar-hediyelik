@@ -26261,8 +26261,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797834444472,
+  "updatedAt": 1797835308125,
   "members": [
+    {
+      "id": "bayi-1797835306928",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5544151665",
+      "city": "",
+      "password": "adem1978.",
+      "createdAt": "21.12.2026"
+    },
     {
       "id": "bayi-1797834443967",
       "companyName": "Sema Hediyelik",
