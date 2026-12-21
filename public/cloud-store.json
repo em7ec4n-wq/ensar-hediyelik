@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797839161785,
+  "updatedAt": 1797839170634,
   "members": [
     {
       "id": "bayi-1797835306928",
@@ -27599,16 +27599,6 @@
           "unitPrice": 840,
           "stock": 999,
           "quantity": 1
-        },
-        {
-          "productId": "custom-1795795845356",
-          "slug": "silikon-civciv-lamba",
-          "sku": "ENS-INZ9",
-          "name": "silikon civciv lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795807583-jrbla-10076aac-b032-494e-8c86-839c122bd678.jpeg",
-          "unitPrice": 300,
-          "stock": 99,
-          "quantity": 24
         },
         {
           "productId": "yilbasi-6961-13",
