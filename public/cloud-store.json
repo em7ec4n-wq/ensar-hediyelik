@@ -23545,6 +23545,418 @@
   ],
   "orders": [
     {
+      "id": "ENS-993796",
+      "createdAt": "2026-12-21T09:39:53.796Z",
+      "customerName": "muhammed bayır evim stil avm",
+      "customerEmail": "",
+      "customerPhone": "05364542410",
+      "address": "selçuj mah hocacihan tekke cad 111.F",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "custom-1795683348525",
+          "sku": "ENS-9ID0",
+          "slug": "isikli-sokak-lambali-biblo-10",
+          "name": "ışıklı sokak lambalı biblo 10",
+          "quantity": 2,
+          "unitPrice": 260
+        },
+        {
+          "productId": "custom-1795693115040",
+          "sku": "ENS-KAYQ",
+          "slug": "kucuk-boy-motorlu-stantli-mavi-motor-biblo",
+          "name": "Küçük boy motorlu stantlı mavi motor biblo",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795693092870",
+          "sku": "ENS-N7NR",
+          "slug": "kucuk-boy-motorlu-stantli-kirmizi-motor-biblo",
+          "name": "Küçük boy motorlu stantlı kırmızı motor biblo",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795693060983",
+          "sku": "ENS-QLX7",
+          "slug": "kucuk-boy-motorlu-stantli-siyah-motor-biblo",
+          "name": "Küçük boy motorlu stantlı siyah motor biblo",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795683207663",
+          "sku": "ENS-LH0C",
+          "slug": "isikli-sokak-lambali-biblo-6",
+          "name": "ışıklı sokak lambalı biblo 6",
+          "quantity": 2,
+          "unitPrice": 260
+        },
+        {
+          "productId": "custom-1795683170808",
+          "sku": "ENS-B7MS",
+          "slug": "isikli-sokak-lambali-biblo",
+          "name": "ışıklı sokak lambalı biblo",
+          "quantity": 2,
+          "unitPrice": 260
+        },
+        {
+          "productId": "custom-1795683059161",
+          "sku": "ENS-ZY5V",
+          "slug": "sokak-lamba-biblo-2",
+          "name": "sokak lamba biblo 2",
+          "quantity": 1,
+          "unitPrice": 260
+        },
+        {
+          "productId": "custom-1795619406664",
+          "sku": "ENS-G9PI",
+          "slug": "kristal-oval-lamba",
+          "name": "kristal oval lamba",
+          "quantity": 1,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795464016527",
+          "sku": "ENS-F7KJ",
+          "slug": "deri-defter-5",
+          "name": "Deri defter",
+          "note": "3 kırmızı 3 yeşil",
+          "quantity": 6,
+          "unitPrice": 135
+        },
+        {
+          "productId": "custom-1795793145736",
+          "sku": "ENS-DC1R",
+          "slug": "10-lu-kare-kuru",
+          "name": "10 lu kare kuru",
+          "note": "2 kırmızı 2 paket de siyah",
+          "quantity": 4,
+          "unitPrice": 850
+        },
+        {
+          "productId": "custom-1795793178247",
+          "sku": "ENS-0KIY",
+          "slug": "10-lu-kalp-kutu",
+          "name": "10 lu kalp kutu",
+          "quantity": 1,
+          "unitPrice": 850
+        },
+        {
+          "productId": "custom-1795943658820",
+          "sku": "ENS-GMM9",
+          "slug": "orta-denge-balans-topu",
+          "name": "orta denge balans topu",
+          "quantity": 1,
+          "unitPrice": 155
+        },
+        {
+          "productId": "custom-1795884976019",
+          "sku": "ENS-OAMI",
+          "slug": "aynali-denge-balans-topu-orta",
+          "name": "aynalı denge balans topu orta",
+          "quantity": 1,
+          "unitPrice": 225
+        },
+        {
+          "productId": "custom-1795945547767",
+          "sku": "ENS-N37K",
+          "slug": "denge-balansii-toplu",
+          "name": "denge balansıı toplu",
+          "note": "1 er adet",
+          "quantity": 1,
+          "unitPrice": 85
+        },
+        {
+          "productId": "custom-1795945593874",
+          "sku": "ENS-YAU0",
+          "slug": "metal-denge-balansi",
+          "name": "metal denge balansı",
+          "quantity": 2,
+          "unitPrice": 85
+        },
+        {
+          "productId": "custom-1796226947927",
+          "sku": "ENS-0GPJ",
+          "slug": "erkek-lux-set",
+          "name": "erkek lüx set",
+          "quantity": 4,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796401077416",
+          "sku": "ENS-SXWY",
+          "slug": "telefon-vamtuzu",
+          "name": "telefon vamtuzu",
+          "note": "100 ad",
+          "quantity": 100,
+          "unitPrice": 10
+        },
+        {
+          "productId": "custom-1796398205687",
+          "sku": "ENS-37XE",
+          "slug": "perde",
+          "name": "peri led",
+          "quantity": 12,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1796398036677",
+          "sku": "ENS-AZ9R",
+          "slug": "led-isikli-yildiz-perde",
+          "name": "led ışıklı yıldız perde",
+          "quantity": 6,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1797432937697",
+          "sku": "ENS-FTN1",
+          "slug": "lux-lale-bahce",
+          "name": "lüx lale bahçe",
+          "quantity": 4,
+          "unitPrice": 290
+        },
+        {
+          "productId": "custom-1797362451426",
+          "sku": "ENS-9AML",
+          "slug": "lux-divit-set",
+          "name": "lüx divit set",
+          "quantity": 4,
+          "unitPrice": 650
+        },
+        {
+          "productId": "custom-1797283647924",
+          "sku": "ENS-55NY",
+          "slug": "sevimli-slikon-lamba",
+          "name": "sevimli slikon lamba",
+          "quantity": 2,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1797284231405",
+          "sku": "ENS-T29Q",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-2",
+          "name": "küçük boy rgb fişli küre renk değişir 2",
+          "quantity": 2,
+          "unitPrice": 125
+        },
+        {
+          "productId": "custom-1797284378944",
+          "sku": "ENS-KTGE",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-5",
+          "name": "küçük boy rgb fişli küre renk değişir 5",
+          "quantity": 2,
+          "unitPrice": 125
+        },
+        {
+          "productId": "custom-1797284420680",
+          "sku": "ENS-7XX8",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-01",
+          "name": "küçük boy rgb fişli küre renk değişir 01",
+          "quantity": 2,
+          "unitPrice": 125
+        },
+        {
+          "productId": "custom-1797284521922",
+          "sku": "ENS-DAQI",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-11",
+          "name": "küçük boy rgb fişli küre renk değişir 11",
+          "quantity": 2,
+          "unitPrice": 125
+        },
+        {
+          "productId": "custom-1797284557922",
+          "sku": "ENS-R488",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-21",
+          "name": "küçük boy rgb fişli küre renk değişir 21",
+          "quantity": 2,
+          "unitPrice": 125
+        },
+        {
+          "productId": "custom-1797284743313",
+          "sku": "ENS-N6Q0",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-009",
+          "name": "küçük boy rgb fişli küre renk değişir 009",
+          "quantity": 3,
+          "unitPrice": 125
+        },
+        {
+          "productId": "custom-1795600176003",
+          "sku": "ENS-NB7N",
+          "slug": "orta-boy-koca-ayi-kar-kuresi",
+          "name": "orta boy koca ayı kar küresi",
+          "quantity": 2,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795600261205",
+          "sku": "ENS-NGUJ",
+          "slug": "orta-boy-sevgili-kar-kuresi",
+          "name": "orta boy sevgili kar küresi",
+          "quantity": 2,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1797282485910",
+          "sku": "ENS-8M7I",
+          "slug": "paket-12-adetlidir",
+          "name": "paket 12 adetlidir",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1797282750121",
+          "sku": "ENS-U6J9",
+          "slug": "mini-boy-kar-kuresi-paketler-12-adetten-olusmaktadir",
+          "name": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1796390762515",
+          "sku": "ENS-RS2I",
+          "slug": "mini-kar-kure-paket-12-li",
+          "name": "mini kar küre paket 12 li",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1795708961244",
+          "sku": "ENS-ST91",
+          "slug": "325-tl",
+          "name": "kar küresi büyük boy",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795708510041",
+          "sku": "ENS-E50Q",
+          "slug": "buyuk-boy-kar-kure-2",
+          "name": "büyük boy kar küre 2",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795629155568",
+          "sku": "ENS-4I8U",
+          "slug": "buyuk-boy-kar-kuresi-6",
+          "name": "büyük boy kar küresi 6",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795629085108",
+          "sku": "ENS-J1QY",
+          "slug": "buyuk-boy-kar-kuresi-4",
+          "name": "büyük boy kar küresi 4",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1796400339727",
+          "sku": "ENS-1NJH",
+          "slug": "kalp-balerin-m-kuti",
+          "name": "kalp balerin m kutı",
+          "quantity": 1,
+          "unitPrice": 350
+        },
+        {
+          "productId": "custom-1795462396773",
+          "sku": "ENS-I6CN",
+          "slug": "dikis-mak-nostalji-m-kutu",
+          "name": "Dikiş mak nostalji m kutu",
+          "quantity": 2,
+          "unitPrice": 425
+        },
+        {
+          "productId": "custom-1795460599490",
+          "sku": "32",
+          "slug": "muzik-kut-gitar-2",
+          "name": "Müzik kut.gitar",
+          "quantity": 2,
+          "unitPrice": 245
+        },
+        {
+          "productId": "custom-1795460675297",
+          "sku": "35",
+          "slug": "muzik-kut-daktilo",
+          "name": "Müzik kut.daktilo",
+          "quantity": 2,
+          "unitPrice": 465
+        },
+        {
+          "productId": "custom-1795458568168",
+          "sku": "ENS-MTN5",
+          "slug": "nostalji-gorunumlu-tel-muzik-kutusu-2",
+          "name": "Nostalji görünümlü tel müzik kutusu",
+          "quantity": 2,
+          "unitPrice": 550
+        },
+        {
+          "productId": "custom-1796319195284",
+          "sku": "ENS-AG93",
+          "slug": "bayan-set09",
+          "name": "bayan set09",
+          "quantity": 2,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796319171072",
+          "sku": "ENS-5FJM",
+          "slug": "bayan-set21",
+          "name": "bayan set21",
+          "quantity": 2,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796225153727",
+          "sku": "ENS-ZRME",
+          "slug": "lux-saatli-set",
+          "name": "lüx saatli set",
+          "quantity": 2,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796225119191",
+          "sku": "ENS-3DSB",
+          "slug": "lux-kolye-set",
+          "name": "lüx kolye set",
+          "quantity": 2,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1795620920506",
+          "sku": "ENS-KXHR",
+          "slug": "lux-ital-fanus",
+          "name": "lüx ital fanus",
+          "quantity": 2,
+          "unitPrice": 250
+        },
+        {
+          "productId": "custom-1796313365296",
+          "sku": "ENS-SE30",
+          "slug": "erkek-saatli-set-4",
+          "name": "erkek saatli set 4",
+          "quantity": 1,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1795620159239",
+          "sku": "ENS-JUZ5",
+          "slug": "orta-boy-kar-kure-2",
+          "name": "orta boy kar küre 22",
+          "quantity": 2,
+          "unitPrice": 190
+        }
+      ],
+      "subtotal": 35655,
+      "shippingFee": 0,
+      "total": 35655,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-843735",
       "createdAt": "2026-12-19T14:00:43.735Z",
       "customerName": "Sema Karaduman",
@@ -26261,7 +26673,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797844304910,
+  "updatedAt": 1797845995811,
   "members": [
     {
       "id": "bayi-1797840621878",
