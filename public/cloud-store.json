@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797843348202,
+  "updatedAt": 1797843410405,
   "members": [
     {
       "id": "bayi-1797840621878",
@@ -26292,6 +26292,16 @@
           "unitPrice": 260,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795693115040",
+          "slug": "kucuk-boy-motorlu-stantli-mavi-motor-biblo",
+          "sku": "ENS-KAYQ",
+          "name": "Küçük boy motorlu stantlı mavi motor biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795693101907-6wt20-8049915a-28c5-4460-ac38-4eec8273753b.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
