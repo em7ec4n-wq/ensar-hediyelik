@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797844162820,
+  "updatedAt": 1797844193265,
   "members": [
     {
       "id": "bayi-1797840621878",
@@ -26435,6 +26435,16 @@
           "unitPrice": 85,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1796226947927",
+          "slug": "erkek-lux-set",
+          "sku": "ENS-0GPJ",
+          "name": "erkek lüx set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796226925959-69in6-5914519A-5F24-4AC8-9DF7-4EF1D34EF218.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
