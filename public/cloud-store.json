@@ -26899,8 +26899,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797847239442,
+  "updatedAt": 1797848316786,
   "members": [
+    {
+      "id": "bayi-1797848316409",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5495633807",
+      "city": "",
+      "password": "Atakan.25815",
+      "createdAt": "21.12.2026"
+    },
     {
       "id": "bayi-1797840621878",
       "companyName": "Kurtoğlu toptan",
