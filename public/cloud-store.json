@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797844091811,
+  "updatedAt": 1797844108953,
   "members": [
     {
       "id": "bayi-1797840621878",
@@ -26402,6 +26402,16 @@
           "name": "orta denge balans topu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943632570-908fj-IMG_4965.webp",
           "unitPrice": 155,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795884976019",
+          "slug": "aynali-denge-balans-topu-orta",
+          "sku": "ENS-OAMI",
+          "name": "aynalı denge balans topu orta",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884934947-f6jim-IMG_4960.webp",
+          "unitPrice": 225,
           "stock": 99,
           "quantity": 1
         }
