@@ -26261,8 +26261,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797832792195,
+  "updatedAt": 1797834444472,
   "members": [
+    {
+      "id": "bayi-1797834443967",
+      "companyName": "Sema Hediyelik",
+      "contactName": "Sena Nur Uyanık",
+      "phone": "05052624486",
+      "email": "",
+      "city": "Ankara",
+      "password": "4486.Asel",
+      "createdAt": "21.12.2026"
+    },
     {
       "id": "bayi-1797832791740",
       "companyName": "Goldenlight mert",
