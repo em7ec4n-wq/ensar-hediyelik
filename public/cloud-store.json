@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797843440018,
+  "updatedAt": 1797843482940,
   "members": [
     {
       "id": "bayi-1797840621878",
@@ -26322,6 +26322,16 @@
           "unitPrice": 275,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795683207663",
+          "slug": "isikli-sokak-lambali-biblo-6",
+          "sku": "ENS-LH0C",
+          "name": "ışıklı sokak lambalı biblo 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683198063-swcsw-IMG_0774.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
