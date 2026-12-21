@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797839174147,
+  "updatedAt": 1797839181088,
   "members": [
     {
       "id": "bayi-1797835306928",
@@ -27599,56 +27599,6 @@
           "unitPrice": 840,
           "stock": 999,
           "quantity": 1
-        },
-        {
-          "productId": "custom-1796400339727",
-          "slug": "kalp-balerin-m-kuti",
-          "sku": "ENS-1NJH",
-          "name": "kalp balerin m kutı",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400320366-p3p0e-53d7a787-a50b-40dc-88d3-5ae530a99442.jpeg",
-          "unitPrice": 350,
-          "stock": 99,
-          "quantity": 4
-        },
-        {
-          "productId": "custom-1795530744812",
-          "slug": "isikli-buyuk-boy-atli-karinca",
-          "sku": "004",
-          "name": "Işıklı büyük boy atlı karınca",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530723580-b96hg-IMG_9355.jpeg",
-          "unitPrice": 180,
-          "stock": 99,
-          "quantity": 6
-        },
-        {
-          "productId": "custom-1796047653370",
-          "slug": "yb-anahtralik-paket-12-li",
-          "sku": "ENS-1R0T",
-          "name": "yb anahtralık  paket 12 li",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047631544-d5e02-IMG_9919.jpeg",
-          "unitPrice": 324,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1796047618588",
-          "slug": "yb-anahtarlik-paket-12-li",
-          "sku": "ENS-8EHY",
-          "name": "yb anahtarlık  paket 12 li",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047591715-id9rv-IMG_9920.jpeg",
-          "unitPrice": 324,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795795770115",
-          "slug": "silikpn-hello-kity-lamba",
-          "sku": "ENS-BDOS",
-          "name": "silikpn hello kitty lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795751703-rlezm-d75315b5-4e4b-4476-a96c-b8205e6bbde1.jpeg",
-          "unitPrice": 500,
-          "stock": 99,
-          "quantity": 2
         },
         {
           "productId": "custom-1795795743592",
