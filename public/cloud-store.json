@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797839170634,
+  "updatedAt": 1797839173111,
   "members": [
     {
       "id": "bayi-1797835306928",
@@ -27599,16 +27599,6 @@
           "unitPrice": 840,
           "stock": 999,
           "quantity": 1
-        },
-        {
-          "productId": "yilbasi-6961-13",
-          "slug": "yilbasi-teneke-mum-k-6961-13",
-          "sku": "6961-13",
-          "name": "Yılbaşı Teneke Mum K.",
-          "image": "/ensar-yilbasi/gorseller/mumlar/6961-13-01.webp",
-          "unitPrice": 65,
-          "stock": 999,
-          "quantity": 24
         },
         {
           "productId": "custom-1796400303586",
