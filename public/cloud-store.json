@@ -26261,7 +26261,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797838638209,
+  "updatedAt": 1797839009426,
   "members": [
     {
       "id": "bayi-1797835306928",
@@ -27789,6 +27789,16 @@
           "unitPrice": 45,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1797283647924",
+          "slug": "sevimli-slikon-lamba",
+          "sku": "ENS-55NY",
+          "name": "sevimli slikon lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283623130-jnv4y-IMG_0872.webp",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
