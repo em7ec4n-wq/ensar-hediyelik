@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797958673855,
+  "updatedAt": 1797958692791,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -31393,7 +31393,118 @@
       "city": "Mardin / Nusaybin",
       "password": "5424182827",
       "createdAt": "27.11.2026",
-      "cart": []
+      "cart": [
+        {
+          "productId": "custom-1795460077765",
+          "slug": "istiridye-inci-kolye",
+          "sku": "001",
+          "name": "İstiridye inci kolye",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
+          "unitPrice": 85,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1796390762515",
+          "slug": "mini-kar-kure-paket-12-li",
+          "sku": "ENS-RS2I",
+          "name": "mini kar küre paket 12 li",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796390732683-0up86-image.jpg",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795530829804",
+          "slug": "atli-karinca",
+          "sku": "007",
+          "name": "Atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530813403-de2xa-IMG_9363.jpeg",
+          "unitPrice": 145,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795791987911",
+          "slug": "cicekli-cam-bardak",
+          "sku": "ENS-49MV",
+          "name": "çiçekli cam bardak",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791975104-yy2xr-IMG_9792.jpeg",
+          "unitPrice": 90,
+          "stock": 99,
+          "quantity": 15
+        },
+        {
+          "productId": "yilbasi-mf-30",
+          "slug": "kardan-adam-silikon-isik-12cm-mf-30",
+          "sku": "MF-30",
+          "name": "Kardan Adam Silikon Işık 12Cm",
+          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/mf-30-01.webp",
+          "unitPrice": 82,
+          "stock": 999,
+          "quantity": 6
+        },
+        {
+          "productId": "yilbasi-mf-50",
+          "slug": "kardan-adam-silikon-isik-18-cm-mf-50",
+          "sku": "MF-50",
+          "name": "Kardan Adam Silikon Işık 18 Cm",
+          "image": "/ensar-yilbasi/gorseller/isiklar-ve-lambalar/mf-50-01.webp",
+          "unitPrice": 125,
+          "stock": 999,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1796398036677",
+          "slug": "led-isikli-yildiz-perde",
+          "sku": "ENS-AZ9R",
+          "name": "led ışıklı yıldız perde",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398019378-3l50c-4049b61e-0160-4f2c-b7ec-10a7da1b0231.jpeg",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796398077491",
+          "slug": "2-metre-sarkit-led",
+          "sku": "ENS-89O5",
+          "name": "2 metre sarkıt led dış mekan",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398071099-xxo1q-8f1d6577-55bf-432c-8323-3827cf8950d5.jpeg",
+          "unitPrice": 750,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1796227005964",
+          "slug": "erkek-set",
+          "sku": "ENS-AYIX",
+          "name": "erkek set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796226996561-gnm04-9C369A5E-9491-4141-A659-FDC70192E7EF.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795945274822",
+          "slug": "denge-balansi-pilli-10",
+          "sku": "ENS-OFV2",
+          "name": "denge balansı pilli 10",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945256958-9fdhm-IMG_4987.webp",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795944454804",
+          "slug": "denge-balansi-pilli-4",
+          "sku": "ENS-2H36",
+          "name": "denge balansı pilli 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944432729-wz48l-IMG_4973.webp",
+          "unitPrice": 185,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "bayi-1795798260433",
