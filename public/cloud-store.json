@@ -26899,7 +26899,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797944977181,
+  "updatedAt": 1797944989801,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -32333,6 +32333,16 @@
           "name": "Yuvarlak sihirli ayna",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531642181-y8lpf-IMG_9379.jpeg",
           "unitPrice": 160,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1795531433863",
+          "slug": "isikli-kare-yuzuk-kutusu",
+          "sku": "004",
+          "name": "Işıklı kare yüzük kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531416578-9hr27-IMG_9378.jpeg",
+          "unitPrice": 100,
           "stock": 99,
           "quantity": 5
         }
