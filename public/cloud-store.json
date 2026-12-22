@@ -26899,8 +26899,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797860463146,
+  "updatedAt": 1797923480937,
   "members": [
+    {
+      "id": "bayi-1797923480303",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05462994889",
+      "city": "",
+      "password": "",
+      "createdAt": "22.12.2026"
+    },
     {
       "id": "bayi-1797860462192",
       "companyName": "Ebruli",
