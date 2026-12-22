@@ -26899,7 +26899,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797944896902,
+  "updatedAt": 1797944931705,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -32305,7 +32305,18 @@
       "city": "",
       "password": "4040",
       "createdAt": "25.11.2026",
-      "cart": []
+      "cart": [
+        {
+          "productId": "custom-1795945519029",
+          "slug": "denge-balansi-top-byk",
+          "sku": "ENS-815N",
+          "name": "denge balansı top byk",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945458663-pvusa-IMG_4992.webp",
+          "unitPrice": 265,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "bayi-1795630334960",
