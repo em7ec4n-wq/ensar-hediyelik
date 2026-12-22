@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797945097121,
+  "updatedAt": 1797945124926,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -27010,6 +27010,16 @@
           "unitPrice": 275,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1795600056444",
+          "slug": "orta-boy-karakter-kar-kuresi",
+          "sku": "ENS-6GYV",
+          "name": "orta boy karakter kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628666695-c232x.jpg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
