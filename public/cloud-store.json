@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797945678278,
+  "updatedAt": 1797945765386,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -27141,6 +27141,16 @@
           "unitPrice": 275,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1795466865827",
+          "slug": "metal-kumbara",
+          "sku": "022",
+          "name": "Metal kumbara",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795466842600-tlv2r-IMG_9315.png",
+          "unitPrice": 155,
+          "stock": 99,
+          "quantity": 10
         }
       ]
     },
