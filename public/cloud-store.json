@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797945372646,
+  "updatedAt": 1797945414904,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -27081,6 +27081,16 @@
           "stock": 22,
           "quantity": 4,
           "selectedOption": "15 Dakika"
+        },
+        {
+          "productId": "custom-1795444762404",
+          "slug": "kahverengi-fermuarli-penguen-26-cm-ens-62403",
+          "sku": "ENS-62403",
+          "name": "Kahverengi fermuarlı penguen 26 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795444730493-u6sin-IMG_4513.jpeg",
+          "unitPrice": 305,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
