@@ -26899,7 +26899,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797944936861,
+  "updatedAt": 1797944971210,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -26938,6 +26938,16 @@
           "name": "ışıklı çiçek buketi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615423077-0cjcv-6d5ee5c5-979c-4e36-a0c7-3ffd4af87cbe.jpeg",
           "unitPrice": 250,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795460077765",
+          "slug": "istiridye-inci-kolye",
+          "sku": "001",
+          "name": "İstiridye inci kolye",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
+          "unitPrice": 85,
           "stock": 99,
           "quantity": 4
         }
