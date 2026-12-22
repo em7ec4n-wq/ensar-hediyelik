@@ -23545,6 +23545,46 @@
   ],
   "orders": [
     {
+      "id": "ENS-034336",
+      "createdAt": "2026-12-22T13:10:34.336Z",
+      "customerName": "Ensar ka",
+      "customerEmail": "",
+      "customerPhone": "5538468485",
+      "address": "Ağrı merkez",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "custom-1795945519029",
+          "sku": "ENS-815N",
+          "slug": "denge-balansi-top-byk",
+          "name": "denge balansı top byk",
+          "quantity": 9,
+          "unitPrice": 265
+        },
+        {
+          "productId": "custom-1795531666079",
+          "sku": "003",
+          "slug": "yuvarlak-sihirli-ayna",
+          "name": "Yuvarlak sihirli ayna",
+          "quantity": 5,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795531433863",
+          "sku": "004",
+          "slug": "isikli-kare-yuzuk-kutusu",
+          "name": "Işıklı kare yüzük kutusu",
+          "quantity": 28,
+          "unitPrice": 100
+        }
+      ],
+      "subtotal": 5985,
+      "shippingFee": 0,
+      "total": 5985,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-239046",
       "createdAt": "2026-12-21T10:00:39.046Z",
       "customerName": "Faruk erk",
@@ -26899,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797945013042,
+  "updatedAt": 1797945034696,
   "members": [
     {
       "id": "bayi-1797944553272",
