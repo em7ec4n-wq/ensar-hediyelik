@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797945124926,
+  "updatedAt": 1797945214725,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -27018,6 +27018,26 @@
           "name": "orta boy karakter kar küresi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628666695-c232x.jpg",
           "unitPrice": 190,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795530744812",
+          "slug": "isikli-buyuk-boy-atli-karinca",
+          "sku": "004",
+          "name": "Işıklı büyük boy atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530723580-b96hg-IMG_9355.jpeg",
+          "unitPrice": 180,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795460599490",
+          "slug": "muzik-kut-gitar-2",
+          "sku": "32",
+          "name": "Müzik kut.gitar",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460560953-3b0pa-IMG_9299.png",
+          "unitPrice": 245,
           "stock": 99,
           "quantity": 4
         }
