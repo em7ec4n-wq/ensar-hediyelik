@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797955960708,
+  "updatedAt": 1797955962750,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -32125,16 +32125,6 @@
           "unitPrice": 185,
           "stock": 999,
           "quantity": 4
-        },
-        {
-          "productId": "custom-1795945198450",
-          "slug": "denge-balansi-pilli-9",
-          "sku": "ENS-N9JV",
-          "name": "Denge balansı pilli 9",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945176079-07io8-IMG_4973.webp",
-          "unitPrice": 225,
-          "stock": 99,
-          "quantity": 2
         }
       ]
     },
