@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797958696256,
+  "updatedAt": 1797965296893,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -27360,7 +27360,7 @@
           "sku": "ENS-YAU0",
           "name": "metal denge balansı",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945566088-kize1-IMG_4995.webp",
-          "unitPrice": 85,
+          "unitPrice": 125,
           "stock": 99,
           "quantity": 2
         },
