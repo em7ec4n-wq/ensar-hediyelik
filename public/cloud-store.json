@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797955962750,
+  "updatedAt": 1797955966108,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -32103,16 +32103,6 @@
           "name": "Yılbaşı Ağaç Süsü 12Li",
           "image": "/ensar-yilbasi/gorseller/agac-susleri/krnv-200-01.webp",
           "unitPrice": 195,
-          "stock": 999,
-          "quantity": 4
-        },
-        {
-          "productId": "yilbasi-krnv-700",
-          "slug": "yilbasi-agac-susu-20li-krnv-700",
-          "sku": "KRNV-700",
-          "name": "Yılbaşı Ağaç Süsü 20Li",
-          "image": "/ensar-yilbasi/gorseller/agac-susleri/krnv-700-01.webp",
-          "unitPrice": 265,
           "stock": 999,
           "quantity": 4
         },
