@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797945281883,
+  "updatedAt": 1797945315245,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -27060,6 +27060,16 @@
           "unitPrice": 165,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1795679682041",
+          "slug": "sulu-kum-saati-6",
+          "sku": "ENS-H4C7",
+          "name": "sulu kum saati 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679659127-wvk1e-IMG_4802.webp",
+          "unitPrice": 170,
+          "stock": 99,
+          "quantity": 6
         }
       ]
     },
