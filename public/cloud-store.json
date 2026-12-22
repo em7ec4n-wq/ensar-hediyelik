@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797945242105,
+  "updatedAt": 1797945281883,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -27050,6 +27050,16 @@
           "unitPrice": 550,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795774326817",
+          "slug": "isikli-sulu-gitar-biblo",
+          "sku": "ENS-JOX7",
+          "name": "ışıklı sulu gitar biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795774286369-hwc7e-IMG_4869.webp",
+          "unitPrice": 165,
+          "stock": 99,
+          "quantity": 5
         }
       ]
     },
