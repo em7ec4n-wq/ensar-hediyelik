@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797945315245,
+  "updatedAt": 1797945372646,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -27070,6 +27070,17 @@
           "unitPrice": 170,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "prod-460",
+          "slug": "15-dakikalik-metal-kum-saati",
+          "sku": "ENS-KS-460",
+          "name": "15 Dakikalık Metal Gövdeli Dekoratif Kum Saati",
+          "image": "/ensar-web/gorseller/kategori-kum-saati.webp",
+          "unitPrice": 389,
+          "stock": 22,
+          "quantity": 4,
+          "selectedOption": "15 Dakika"
         }
       ]
     },
