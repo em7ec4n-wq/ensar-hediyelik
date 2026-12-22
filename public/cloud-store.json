@@ -26899,7 +26899,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797944553913,
+  "updatedAt": 1797944681047,
   "members": [
     {
       "id": "bayi-1797944553272",
@@ -26909,7 +26909,19 @@
       "email": "",
       "city": "Gaziantep/Şehitkamil",
       "password": "273502",
-      "createdAt": "22.12.2026"
+      "createdAt": "22.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1796313365296",
+          "slug": "erkek-saatli-set-4",
+          "sku": "ENS-SE30",
+          "name": "erkek saatli set 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313351406-v43jl-E769F795-90AB-43E5-95C8-7FD7EA4683D1.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 3
+        }
+      ]
     },
     {
       "id": "bayi-1797923480303",
