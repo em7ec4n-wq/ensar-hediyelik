@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1797958652800,
+  "updatedAt": 1797958655891,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -31394,16 +31394,6 @@
       "password": "5424182827",
       "createdAt": "27.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795796090617",
-          "slug": "isikli-cerceve",
-          "sku": "ENS-1YZC",
-          "name": "ışıklı çerçeve",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796056506-4jtvs-IMG_4925.webp",
-          "unitPrice": 270,
-          "stock": 99,
-          "quantity": 2
-        },
         {
           "productId": "custom-1795796045061",
           "slug": "ahsap-isikli-cerceve-3",
