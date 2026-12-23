@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798041470716,
+  "updatedAt": 1798041611728,
   "members": [
     {
       "id": "bayi-1798041027600",
@@ -27239,6 +27239,16 @@
           "unitPrice": 125,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795790848989",
+          "slug": "el-zili",
+          "sku": "ENS-ZPDX",
+          "name": "el zili",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795790834579-scy08-IMG_9783.jpeg",
+          "unitPrice": 75,
+          "stock": 99,
+          "quantity": 5
         }
       ]
     },
