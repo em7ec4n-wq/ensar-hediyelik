@@ -27083,7 +27083,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798026244404,
+  "updatedAt": 1798026257763,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -29640,6 +29640,16 @@
           "stock": 99,
           "quantity": 6,
           "note": "Karışık"
+        },
+        {
+          "productId": "custom-1795600176003",
+          "slug": "orta-boy-koca-ayi-kar-kuresi",
+          "sku": "ENS-NB7N",
+          "name": "orta boy koca ayı kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600155820-cpexu-1771ee28-4911-442e-ae4b-b2781ee263a6.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
