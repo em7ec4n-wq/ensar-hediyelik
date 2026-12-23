@@ -4857,7 +4857,7 @@
         "isikli-hediyeler"
       ],
       "description": "",
-      "price": 55,
+      "price": 65,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793955851-2gprh-IMG_4917.webp",
@@ -27217,7 +27217,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798028353592,
+  "updatedAt": 1798028357671,
   "members": [
     {
       "id": "bayi-1798027579325",
