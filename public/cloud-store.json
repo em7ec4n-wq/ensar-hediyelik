@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798016397904,
+  "updatedAt": 1798016405000,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -31631,16 +31631,6 @@
           "unitPrice": 900,
           "stock": 99,
           "quantity": 2
-        },
-        {
-          "productId": "custom-1795530703240",
-          "slug": "istiridye-balerin-m-kutu",
-          "sku": "004",
-          "name": "İstiridye balerin m kutu",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530685764-dbghq-IMG_9353.jpeg",
-          "unitPrice": 290,
-          "stock": 99,
-          "quantity": 4
         },
         {
           "productId": "custom-1795945593874",
