@@ -27216,7 +27216,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798028019073,
+  "updatedAt": 1798028057477,
   "members": [
     {
       "id": "bayi-1798027579325",
@@ -30899,6 +30899,16 @@
           "stock": 99,
           "quantity": 6,
           "note": "3 mavi 3 pembe olsun"
+        },
+        {
+          "productId": "custom-1795794046883",
+          "slug": "isikli-donen-cam-kure",
+          "sku": "ENS-YGQV",
+          "name": "ışıklı  dönen cam küre",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794026455-cflls-IMG_9811.jpeg",
+          "unitPrice": 240,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
