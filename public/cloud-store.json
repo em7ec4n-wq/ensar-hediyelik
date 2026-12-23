@@ -27219,8 +27219,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798046564727,
+  "updatedAt": 1798047850351,
   "members": [
+    {
+      "id": "bayi-1798047849950",
+      "companyName": "Nurensa kozmetik",
+      "contactName": "Nihal kaçaman",
+      "phone": "5452731301",
+      "email": "",
+      "city": "Malatya",
+      "password": "246810",
+      "createdAt": "23.12.2026"
+    },
     {
       "id": "bayi-1798046387708",
       "companyName": "Açera global trade kırtasiye temizlik elektronik gıda inşaat ithalat ihracat  global",
