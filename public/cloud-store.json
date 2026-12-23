@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798016360015,
+  "updatedAt": 1798016361368,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -31491,16 +31491,6 @@
           "unitPrice": 375,
           "stock": 99,
           "quantity": 4
-        },
-        {
-          "productId": "custom-1795682942087",
-          "slug": "sokak-lambali-biblo",
-          "sku": "ENS-AZNZ",
-          "name": "sokak lambalı biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682876331-lm9yz-IMG_0769.webp",
-          "unitPrice": 260,
-          "stock": 99,
-          "quantity": 2
         },
         {
           "productId": "custom-1795614984765",
