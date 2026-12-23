@@ -23545,6 +23545,139 @@
   ],
   "orders": [
     {
+      "id": "ENS-593694",
+      "createdAt": "2026-12-23T11:49:53.694Z",
+      "customerName": "Zümra takı",
+      "customerEmail": "",
+      "customerPhone": "05422525249",
+      "address": "Zümra takı istasyon caddesi bostan manavı altı Muş meekez",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "custom-1797283024703",
+          "sku": "ENS-7Y9Y",
+          "slug": "muzikli-atlikarinca",
+          "name": "müzikli atlıkarınca",
+          "quantity": 10,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1796401077416",
+          "sku": "ENS-SXWY",
+          "slug": "telefon-vamtuzu",
+          "name": "telefon vamtuzu",
+          "note": "Renkler çoğunlukla siyah olsun neon renkler istemiyorum",
+          "quantity": 100,
+          "unitPrice": 10
+        },
+        {
+          "productId": "custom-1795464181758",
+          "sku": "103",
+          "slug": "kalp-el-isitici",
+          "name": "Kalp el ısıtıcı",
+          "quantity": 30,
+          "unitPrice": 45
+        },
+        {
+          "productId": "custom-1795460077765",
+          "sku": "001",
+          "slug": "istiridye-inci-kolye",
+          "name": "İstiridye inci kolye",
+          "quantity": 10,
+          "unitPrice": 85
+        },
+        {
+          "productId": "custom-1797282485910",
+          "sku": "ENS-8M7I",
+          "slug": "paket-12-adetlidir",
+          "name": "paket 12 adetlidir",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1797282750121",
+          "sku": "ENS-U6J9",
+          "slug": "mini-boy-kar-kuresi-paketler-12-adetten-olusmaktadir",
+          "name": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1796390762515",
+          "sku": "ENS-RS2I",
+          "slug": "mini-kar-kure-paket-12-li",
+          "name": "mini kar küre paket 12 li",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1795708961244",
+          "sku": "ENS-ST91",
+          "slug": "325-tl",
+          "name": "kar küresi büyük boy",
+          "note": "Pembe",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795629112209",
+          "sku": "ENS-CM7G",
+          "slug": "buyuk-boy-kar-kuresi-5",
+          "name": "büyük boy kar küresi 5",
+          "note": "Karışık",
+          "quantity": 6,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795600261205",
+          "sku": "ENS-NGUJ",
+          "slug": "orta-boy-sevgili-kar-kuresi",
+          "name": "orta boy sevgili kar küresi",
+          "note": "Karışık",
+          "quantity": 6,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795600176003",
+          "sku": "ENS-NB7N",
+          "slug": "orta-boy-koca-ayi-kar-kuresi",
+          "name": "orta boy koca ayı kar küresi",
+          "quantity": 4,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795530829804",
+          "sku": "007",
+          "slug": "atli-karinca",
+          "name": "Atlı karınca",
+          "note": "Pembe",
+          "quantity": 6,
+          "unitPrice": 145
+        },
+        {
+          "productId": "custom-1795793340654",
+          "sku": "ENS-FGWA",
+          "slug": "yazili-kupa-bardak-koli-60-adetli",
+          "name": "yazılı kupa bardak koli 60 adetli",
+          "quantity": 1,
+          "unitPrice": 3900
+        },
+        {
+          "productId": "custom-1795793294688",
+          "sku": "ENS-L5KF",
+          "slug": "el-dekorlu-kupa-koli-60-adetli",
+          "name": "el dekorlu kupa koli 60 adetli",
+          "quantity": 1,
+          "unitPrice": 4500
+        }
+      ],
+      "subtotal": 21170,
+      "shippingFee": 0,
+      "total": 21170,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-636759",
       "createdAt": "2026-12-23T09:03:56.759Z",
       "customerName": "Murat yurt",
@@ -27083,7 +27216,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798026486041,
+  "updatedAt": 1798026594335,
   "members": [
     {
       "id": "bayi-1797952601450",
