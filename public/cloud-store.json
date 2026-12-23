@@ -27216,8 +27216,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798026594335,
+  "updatedAt": 1798027579787,
   "members": [
+    {
+      "id": "bayi-1798027579325",
+      "companyName": "Hayal hediyelik",
+      "contactName": "Hamdi altınmakas",
+      "phone": "5427499635",
+      "email": "",
+      "city": "Çorum",
+      "password": "152535",
+      "createdAt": "23.12.2026"
+    },
     {
       "id": "bayi-1797952601450",
       "companyName": "YAKUP YİGİT",
