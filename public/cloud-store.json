@@ -27216,7 +27216,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798027756232,
+  "updatedAt": 1798027835083,
   "members": [
     {
       "id": "bayi-1798027579325",
@@ -30855,6 +30855,16 @@
           "sku": "ENS-I19V",
           "name": "şarjlı çakmak mercedes",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614963304-805hl-a8aa298b-4c78-4d2d-9f72-6187ebadf4d6.jpeg",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795614905453",
+          "slug": "satjli-cakmak-audi-1",
+          "sku": "ENS-D164",
+          "name": "şatjlı çakmak audi 1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614887789-cb3oh-ffbfeb0c-01d6-40eb-a24c-84e63ad7caad.jpeg",
           "unitPrice": 340,
           "stock": 99,
           "quantity": 3
