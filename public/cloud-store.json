@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798016351360,
+  "updatedAt": 1798016360015,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -31491,16 +31491,6 @@
           "unitPrice": 375,
           "stock": 99,
           "quantity": 4
-        },
-        {
-          "productId": "custom-1795683190972",
-          "slug": "isikli-sokak-lambali-biblo-5",
-          "sku": "ENS-36HT",
-          "name": "ışıklı sokak lambalı biblo 5",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683179317-som4n-IMG_0773.webp",
-          "unitPrice": 260,
-          "stock": 99,
-          "quantity": 2
         },
         {
           "productId": "custom-1795682942087",
