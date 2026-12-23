@@ -27219,8 +27219,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798034435672,
+  "updatedAt": 1798034848383,
   "members": [
+    {
+      "id": "bayi-1798034847056",
+      "companyName": "Seymen Hediyelik",
+      "contactName": "Salih Seymen",
+      "phone": "05413152174",
+      "email": "",
+      "city": "Amasra Bartın",
+      "password": "3152174",
+      "createdAt": "23.12.2026"
+    },
     {
       "id": "bayi-1798034436234",
       "companyName": "mar lazer kesim",
