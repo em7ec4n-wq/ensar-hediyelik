@@ -27083,7 +27083,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798026121702,
+  "updatedAt": 1798026143064,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -29577,6 +29577,16 @@
           "unitPrice": 85,
           "stock": 99,
           "quantity": 10
+        },
+        {
+          "productId": "custom-1797282485910",
+          "slug": "paket-12-adetlidir",
+          "sku": "ENS-8M7I",
+          "name": "paket 12 adetlidir",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282454899-kv7hs-36E4B213-C98A-45B8-BCE9-9AC3B26A2AD2.png",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
