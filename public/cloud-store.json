@@ -23545,6 +23545,150 @@
   ],
   "orders": [
     {
+      "id": "ENS-636759",
+      "createdAt": "2026-12-23T09:03:56.759Z",
+      "customerName": "Murat yurt",
+      "customerEmail": "",
+      "customerPhone": "5437257878",
+      "address": "Bayır mahallesi kıbrıs şehitleri caddesi kares avm kat:1 no:B206 karabük /merkez",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "custom-1795796418120",
+          "sku": "ENS-KNZ8",
+          "slug": "uyku-arladasi",
+          "name": "uyku arladaşı",
+          "quantity": 4,
+          "unitPrice": 375
+        },
+        {
+          "productId": "custom-1795614984765",
+          "sku": "ENS-I19V",
+          "slug": "sarjli-cakmak-mercedes",
+          "name": "şarjlı çakmak mercedes",
+          "quantity": 2,
+          "unitPrice": 340
+        },
+        {
+          "productId": "custom-1795614956235",
+          "sku": "ENS-PYXA",
+          "slug": "sarjli-cakmak-volkawagen",
+          "name": "sarjlı çakmak volkawagen",
+          "quantity": 2,
+          "unitPrice": 340
+        },
+        {
+          "productId": "custom-1795531666079",
+          "sku": "003",
+          "slug": "yuvarlak-sihirli-ayna",
+          "name": "Yuvarlak sihirli ayna",
+          "quantity": 10,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795531582307",
+          "sku": "1111",
+          "slug": "kalp-sihirli-ayna",
+          "name": "Kalp sihirli ayna",
+          "quantity": 10,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795458156456",
+          "sku": "01",
+          "slug": "isikli-star-master",
+          "name": "Işıklı Star master",
+          "quantity": 4,
+          "unitPrice": 185
+        },
+        {
+          "productId": "custom-1795708961244",
+          "sku": "ENS-ST91",
+          "slug": "325-tl",
+          "name": "kar küresi büyük boy",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795629155568",
+          "sku": "ENS-4I8U",
+          "slug": "buyuk-boy-kar-kuresi-6",
+          "name": "büyük boy kar küresi 6",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795629112209",
+          "sku": "ENS-CM7G",
+          "slug": "buyuk-boy-kar-kuresi-5",
+          "name": "büyük boy kar küresi 5",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795629085108",
+          "sku": "ENS-J1QY",
+          "slug": "buyuk-boy-kar-kuresi-4",
+          "name": "büyük boy kar küresi 4",
+          "quantity": 2,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795599882997",
+          "sku": "ENS-JT6B",
+          "slug": "orta-boy-kar-kuresi",
+          "name": "orta boy kar küresi",
+          "quantity": 4,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795600056444",
+          "sku": "ENS-6GYV",
+          "slug": "orta-boy-karakter-kar-kuresi",
+          "name": "orta boy karakter kar küresi",
+          "quantity": 2,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795600261205",
+          "sku": "ENS-NGUJ",
+          "slug": "orta-boy-sevgili-kar-kuresi",
+          "name": "orta boy sevgili kar küresi",
+          "quantity": 2,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795620126924",
+          "sku": "ENS-PRX2",
+          "slug": "orta-boy-kar-kure",
+          "name": "orta  boy kar küre",
+          "quantity": 2,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1796390762515",
+          "sku": "ENS-RS2I",
+          "slug": "mini-kar-kure-paket-12-li",
+          "name": "mini kar küre paket 12 li",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1795945593874",
+          "sku": "ENS-YAU0",
+          "slug": "metal-denge-balansi",
+          "name": "metal denge balansı",
+          "quantity": 4,
+          "unitPrice": 125
+        }
+      ],
+      "subtotal": 12300,
+      "shippingFee": 0,
+      "total": 12300,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-034336",
       "createdAt": "2026-12-22T13:10:34.336Z",
       "customerName": "Ensar ka",
@@ -26939,7 +27083,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798016438667,
+  "updatedAt": 1798016640551,
   "members": [
     {
       "id": "bayi-1797952601450",
