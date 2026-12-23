@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798040572707,
+  "updatedAt": 1798040665146,
   "members": [
     {
       "id": "bayi-1798040373966",
@@ -30549,6 +30549,16 @@
           "name": "yılışık inek aksesuar peluş 45 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795546914366-ntjss-IMG_4598.jpeg",
           "unitPrice": 160,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795427899362",
+          "slug": "asorti-love-sarilan-miskin-pelus-ens-99361",
+          "sku": "ENS-99361",
+          "name": "Asorti love sarılan miskin peluş",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795427873623-68d0n-IMG_4499.jpeg",
+          "unitPrice": 310,
           "stock": 99,
           "quantity": 3
         }
