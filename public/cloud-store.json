@@ -27083,7 +27083,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798016640551,
+  "updatedAt": 1798026121702,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -29535,7 +29535,50 @@
       "phone": "05422525249",
       "city": "",
       "password": "5422525249v",
-      "createdAt": "4.12.2026"
+      "createdAt": "4.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1797283024703",
+          "slug": "muzikli-atlikarinca",
+          "sku": "ENS-7Y9Y",
+          "name": "müzikli atlıkarınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283010237-fkadz-IMG_0868.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1796401077416",
+          "slug": "telefon-vamtuzu",
+          "sku": "ENS-SXWY",
+          "name": "telefon vamtuzu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
+          "unitPrice": 10,
+          "stock": 99,
+          "quantity": 100,
+          "note": "Renkler çoğunlukla siyah olsun neon renkler istemiyorum"
+        },
+        {
+          "productId": "custom-1795464181758",
+          "slug": "kalp-el-isitici",
+          "sku": "103",
+          "name": "Kalp el ısıtıcı",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795464162281-z4ui5-IMG_9077.jpeg",
+          "unitPrice": 45,
+          "stock": 99,
+          "quantity": 30
+        },
+        {
+          "productId": "custom-1795460077765",
+          "slug": "istiridye-inci-kolye",
+          "sku": "001",
+          "name": "İstiridye inci kolye",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
+          "unitPrice": 85,
+          "stock": 99,
+          "quantity": 10
+        }
+      ]
     },
     {
       "id": "bayi-1796374716080",
