@@ -27216,7 +27216,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798027632563,
+  "updatedAt": 1798027649549,
   "members": [
     {
       "id": "bayi-1798027579325",
@@ -30835,6 +30835,16 @@
           "sku": "ENS-Z86U",
           "name": "şelale 3",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795789613389-xhe0r-IMG_9780.jpeg",
+          "unitPrice": 490,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795789599423",
+          "slug": "selale-2",
+          "sku": "ENS-AJNO",
+          "name": "şelale 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795789584484-k82t4-IMG_9781.jpeg",
           "unitPrice": 490,
           "stock": 99,
           "quantity": 1
