@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798040534780,
+  "updatedAt": 1798040545789,
   "members": [
     {
       "id": "bayi-1798040373966",
@@ -30518,6 +30518,16 @@
           "sku": "ENS-KUV2",
           "name": "yılışık zürafa aksesuar peluş 45 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547240664-h4v9r-IMG_4605.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795547220320",
+          "slug": "yilisik-disi-ordek-aksesuar-pelus-45-cm",
+          "sku": "ENS-FBK1",
+          "name": "yılışık dişi ördek aksesuar peluş 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547181541-h0h70-IMG_4604.jpeg",
           "unitPrice": 160,
           "stock": 99,
           "quantity": 3
