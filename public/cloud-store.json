@@ -25382,7 +25382,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798058554148,
+  "updatedAt": 1798058770995,
   "members": [
     {
       "id": "bayi-1798058554341",
@@ -25391,7 +25391,19 @@
       "phone": "05536086824",
       "city": "",
       "password": "dilek12345",
-      "createdAt": "23.12.2026"
+      "createdAt": "23.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1796398003213",
+          "slug": "led-isik-perde",
+          "sku": "ENS-LZYY",
+          "name": "led ışık perde",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397884138-2vinv-4049b61e-0160-4f2c-b7ec-10a7da1b0231.jpeg",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1798051148669",
