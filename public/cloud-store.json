@@ -27216,7 +27216,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798027835083,
+  "updatedAt": 1798027865700,
   "members": [
     {
       "id": "bayi-1798027579325",
@@ -30868,6 +30868,16 @@
           "unitPrice": 340,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795614956235",
+          "slug": "sarjli-cakmak-volkawagen",
+          "sku": "ENS-PYXA",
+          "name": "sarjlı çakmak volkawagen",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614912825-kkmm4-95ea5192-177b-4c02-bb78-67c1115c78ca.jpeg",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
