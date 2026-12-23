@@ -27216,7 +27216,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798028077031,
+  "updatedAt": 1798028091313,
   "members": [
     {
       "id": "bayi-1798027579325",
@@ -30916,6 +30916,16 @@
           "sku": "ENS-KKF5",
           "name": "ışıklı dönen küre",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794100705-nxnc9-IMG_9809.jpeg",
+          "unitPrice": 240,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795794088837",
+          "slug": "isikli-donen-cam-kure-2",
+          "sku": "ENS-YGTU",
+          "name": "ışıklı dönen cam küre",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794057222-apuwg-IMG_9810.webp",
           "unitPrice": 240,
           "stock": 99,
           "quantity": 1
