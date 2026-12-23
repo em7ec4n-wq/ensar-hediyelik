@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798040375305,
+  "updatedAt": 1798040534780,
   "members": [
     {
       "id": "bayi-1798040373966",
@@ -30510,7 +30510,19 @@
       "phone": "5453486138",
       "city": "",
       "password": "201317",
-      "createdAt": "02.12.2026"
+      "createdAt": "02.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795547270384",
+          "slug": "yilisik-zurafa-aksesuar-pelus-45-cm",
+          "sku": "ENS-KUV2",
+          "name": "yılışık zürafa aksesuar peluş 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547240664-h4v9r-IMG_4605.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 3
+        }
+      ]
     },
     {
       "id": "bayi-1796166971079",
