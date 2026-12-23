@@ -27216,7 +27216,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798027649549,
+  "updatedAt": 1798027756232,
   "members": [
     {
       "id": "bayi-1798027579325",
@@ -30848,6 +30848,16 @@
           "unitPrice": 490,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795614984765",
+          "slug": "sarjli-cakmak-mercedes",
+          "sku": "ENS-I19V",
+          "name": "şarjlı çakmak mercedes",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614963304-805hl-a8aa298b-4c78-4d2d-9f72-6187ebadf4d6.jpeg",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
