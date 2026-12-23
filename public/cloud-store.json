@@ -27083,7 +27083,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798026166478,
+  "updatedAt": 1798026193240,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -29607,6 +29607,17 @@
           "unitPrice": 900,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795708961244",
+          "slug": "325-tl",
+          "sku": "ENS-ST91",
+          "name": "kar küresi büyük boy",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708958270-wrx8z-D2057F3D-7A82-48E0-8F57-C1519E4AD188.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2,
+          "note": "Pembe"
         }
       ]
     },
