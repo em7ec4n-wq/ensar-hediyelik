@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798041028076,
+  "updatedAt": 1798041470716,
   "members": [
     {
       "id": "bayi-1798041027600",
@@ -27228,7 +27228,19 @@
       "phone": "5428130765",
       "city": "",
       "password": "",
-      "createdAt": "23.12.2026"
+      "createdAt": "23.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1797284231405",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-2",
+          "sku": "ENS-T29Q",
+          "name": "küçük boy rgb fişli küre renk değişir 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284209007-s5bf3-BBB5C1C2-8C5F-4CCC-A697-97A23A81C0BC.png",
+          "unitPrice": 125,
+          "stock": 99,
+          "quantity": 3
+        }
+      ]
     },
     {
       "id": "bayi-1798040680292",
