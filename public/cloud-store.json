@@ -4913,7 +4913,7 @@
         "isikli-hediyeler"
       ],
       "description": "",
-      "price": 0,
+      "price": 65,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794014759-fsmmd-IMG_4919.webp",
@@ -27217,7 +27217,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798028361274,
+  "updatedAt": 1798028365703,
   "members": [
     {
       "id": "bayi-1798027579325",
