@@ -27083,7 +27083,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798026257763,
+  "updatedAt": 1798026307317,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -29650,6 +29650,17 @@
           "unitPrice": 190,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1795530829804",
+          "slug": "atli-karinca",
+          "sku": "007",
+          "name": "Atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530813403-de2xa-IMG_9363.jpeg",
+          "unitPrice": 145,
+          "stock": 99,
+          "quantity": 6,
+          "note": "Pembe"
         }
       ]
     },
