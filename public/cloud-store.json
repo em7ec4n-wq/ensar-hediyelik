@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798040545789,
+  "updatedAt": 1798040556894,
   "members": [
     {
       "id": "bayi-1798040373966",
@@ -30528,6 +30528,16 @@
           "sku": "ENS-FBK1",
           "name": "yılışık dişi ördek aksesuar peluş 45 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547181541-h0h70-IMG_4604.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795547162681",
+          "slug": "yilisik-sari-sapkali-ordek-aksesuar-45-cm",
+          "sku": "ENS-100A",
+          "name": "yılışık sarı şapkalı ördek aksesuar 45 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547132559-c0wem-IMG_4603.jpeg",
           "unitPrice": 160,
           "stock": 99,
           "quantity": 3
