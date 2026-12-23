@@ -27219,8 +27219,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798042054934,
+  "updatedAt": 1798042940848,
   "members": [
+    {
+      "id": "bayi-1798042940295",
+      "companyName": "Yalçın kırtasiye",
+      "contactName": "Muhammed Baki Yalçin",
+      "phone": "5318874824",
+      "email": "",
+      "city": "Muş",
+      "password": "Menzil.4949",
+      "createdAt": "23.12.2026"
+    },
     {
       "id": "bayi-1798042055187",
       "companyName": "Toptan Bayi",
