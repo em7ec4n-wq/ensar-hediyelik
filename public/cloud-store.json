@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798016395953,
+  "updatedAt": 1798016397904,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -31641,16 +31641,6 @@
           "unitPrice": 290,
           "stock": 99,
           "quantity": 4
-        },
-        {
-          "productId": "custom-1795548764183",
-          "slug": "rengarenk-tirtil-pelus-95-cm",
-          "sku": "ENS-OMIL",
-          "name": "rengarenk tırtıl peluş 95 cm",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795548721650-o3nom-IMG_4617.jpeg",
-          "unitPrice": 340,
-          "stock": 99,
-          "quantity": 3
         },
         {
           "productId": "custom-1795945593874",
