@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798038984115,
+  "updatedAt": 1798038998671,
   "members": [
     {
       "id": "bayi-1798037414133",
@@ -31338,6 +31338,16 @@
           "sku": "ENS-9ID0",
           "name": "ışıklı sokak lambalı biblo 10",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683336314-6f73n-IMG_0777.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795683320245",
+          "slug": "isikli-sokak-lambali-biblo9",
+          "sku": "ENS-0PSF",
+          "name": "ışıklı sokak lambalı biblo9",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683306558-uaow0-IMG_0778.webp",
           "unitPrice": 260,
           "stock": 99,
           "quantity": 1
