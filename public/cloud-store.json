@@ -27083,7 +27083,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798026473976,
+  "updatedAt": 1798026486041,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -29669,6 +29669,16 @@
           "name": "yazılı kupa bardak koli 60 adetli",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793310713-c33pa-281c81fa-9394-49a1-a762-1a9634882223.jpeg",
           "unitPrice": 3900,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793294688",
+          "slug": "el-dekorlu-kupa-koli-60-adetli",
+          "sku": "ENS-L5KF",
+          "name": "el dekorlu kupa koli 60 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793266837-g7e8u-3832d9c8-8f3a-4d16-958a-2a521597d93a.jpeg",
+          "unitPrice": 4500,
           "stock": 99,
           "quantity": 1
         }
