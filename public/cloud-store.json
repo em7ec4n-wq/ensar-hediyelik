@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798016343602,
+  "updatedAt": 1798016351360,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -31482,16 +31482,6 @@
       "password": "1907mye1907",
       "createdAt": "27.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795793614872",
-          "slug": "dekoratif-poly-biblo",
-          "sku": "ENS-4590",
-          "name": "dekoratif poly biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793587742-ksu41-IMG_4909.webp",
-          "unitPrice": 185,
-          "stock": 99,
-          "quantity": 4
-        },
         {
           "productId": "custom-1795796418120",
           "slug": "uyku-arladasi",
