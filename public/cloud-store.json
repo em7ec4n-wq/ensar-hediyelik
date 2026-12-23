@@ -27217,7 +27217,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798028372937,
+  "updatedAt": 1798028389965,
   "members": [
     {
       "id": "bayi-1798027579325",
@@ -30928,6 +30928,16 @@
           "name": "ışıklı dönen cam küre",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794057222-apuwg-IMG_9810.webp",
           "unitPrice": 240,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1797426739261",
+          "slug": "saatli-isikli-cakmak",
+          "sku": "ENS-S2A5",
+          "name": "saatli ışıklı çakmak",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426725260-6idmp-B298B27F-BAE6-4549-A361-897B3CB0895A.png",
+          "unitPrice": 425,
           "stock": 99,
           "quantity": 1
         }
