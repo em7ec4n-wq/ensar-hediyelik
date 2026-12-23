@@ -26939,7 +26939,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798016415398,
+  "updatedAt": 1798016438667,
   "members": [
     {
       "id": "bayi-1797952601450",
@@ -31540,7 +31540,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
           "unitPrice": 185,
           "stock": 99,
-          "quantity": 6
+          "quantity": 4
         },
         {
           "productId": "custom-1795708961244",
