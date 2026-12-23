@@ -27216,7 +27216,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798027865700,
+  "updatedAt": 1798027903614,
   "members": [
     {
       "id": "bayi-1798027579325",
@@ -30876,6 +30876,16 @@
           "name": "sarjlı çakmak volkawagen",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614912825-kkmm4-95ea5192-177b-4c02-bb78-67c1115c78ca.jpeg",
           "unitPrice": 340,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795619488831",
+          "slug": "astronot-gece-lambasi",
+          "sku": "ENS-V381",
+          "name": "astronot gece lambası",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619473673-oky78-IMG_9544.jpeg",
+          "unitPrice": 550,
           "stock": 99,
           "quantity": 2
         }
