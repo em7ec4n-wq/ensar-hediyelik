@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798041611728,
+  "updatedAt": 1798041664841,
   "members": [
     {
       "id": "bayi-1798041027600",
@@ -27247,6 +27247,16 @@
           "name": "el zili",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795790834579-scy08-IMG_9783.jpeg",
           "unitPrice": 75,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1795790821736",
+          "slug": "resepsiyom-zili",
+          "sku": "ENS-9AI4",
+          "name": "resepsiyom zili",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795790807335-vopr2-IMG_9784.jpeg",
+          "unitPrice": 60,
           "stock": 99,
           "quantity": 5
         }
