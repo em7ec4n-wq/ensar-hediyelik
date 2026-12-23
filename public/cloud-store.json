@@ -25382,8 +25382,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798049486015,
+  "updatedAt": 1798051148586,
   "members": [
+    {
+      "id": "bayi-1798051148669",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5431004582",
+      "city": "",
+      "password": "Oy5199.",
+      "createdAt": "23.12.2026"
+    },
     {
       "id": "bayi-1797263980699",
       "companyName": "Toptan Bayi",
