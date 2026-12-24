@@ -453,12 +453,12 @@
       "id": "custom-1797426800733",
       "sku": "ENS-9KVF",
       "slug": "isikli-turkiye-cakmak",
-      "name": "ışıklı TÜRKİYE  çakmak",
-      "shortName": "ışıklı TÜRKİYE  çakmak",
+      "name": "ışıklı TÜRKİYE  çakmak paket 5 adetlidir",
+      "shortName": "ışıklı TÜRKİYE  çakmak paket 5 adetlidir",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 425,
+      "price": 2125,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426756413-71x07-323FB7C7-4791-4C8B-A549-94B956986857.png",
@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798110330695,
+  "updatedAt": 1798110345807,
   "members": [
     {
       "id": "bayi-1798051148669",
