@@ -27245,8 +27245,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798110345807,
+  "updatedAt": 1798138027099,
   "members": [
+    {
+      "id": "bayi-1798138025482",
+      "companyName": "Ozguntay",
+      "contactName": "Özlem guntay",
+      "phone": "5536790838",
+      "email": "",
+      "city": "Kayseri",
+      "password": "81842328",
+      "createdAt": "24.12.2026"
+    },
     {
       "id": "bayi-1798051148669",
       "companyName": "Toptan Bayi",
