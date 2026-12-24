@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102485061,
+  "updatedAt": 1798102525897,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27536,6 +27536,16 @@
           "unitPrice": 210,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795794005326",
+          "slug": "pla-isikli-lamba-5",
+          "sku": "ENS-CU73",
+          "name": "pla ışıklı lamba 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793990403-pow90-IMG_4918.webp",
+          "unitPrice": 65,
+          "stock": 99,
+          "quantity": 5
         }
       ]
     },
