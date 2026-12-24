@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102232475,
+  "updatedAt": 1798102246132,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27462,6 +27462,16 @@
           "sku": "ENS-WWEW",
           "name": "kristal ay lamba",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619155085-bwu55-IMG_9389.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795619406664",
+          "slug": "kristal-oval-lamba",
+          "sku": "ENS-G9PI",
+          "name": "kristal oval lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619394615-snbra-IMG_9387.png",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 3
