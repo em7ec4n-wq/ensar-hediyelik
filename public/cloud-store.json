@@ -27245,8 +27245,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798138027099,
+  "updatedAt": 1798138831100,
   "members": [
+    {
+      "id": "bayi-1798138829761",
+      "companyName": "Özgün Sanat Evi",
+      "contactName": "Ercan Özgün",
+      "phone": "05413936310",
+      "email": "",
+      "city": "Manisa Kula",
+      "password": "Fatsa.73.",
+      "createdAt": "24.12.2026"
+    },
     {
       "id": "bayi-1798138025482",
       "companyName": "Ozguntay",
