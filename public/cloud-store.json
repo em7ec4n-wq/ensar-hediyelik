@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102013244,
+  "updatedAt": 1798102083152,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27363,7 +27363,70 @@
       "email": "",
       "city": "Şanlıurfa",
       "password": "Alic.3463.",
-      "createdAt": "23.12.2026"
+      "createdAt": "23.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795600261205",
+          "slug": "orta-boy-sevgili-kar-kuresi",
+          "sku": "ENS-NGUJ",
+          "name": "orta boy sevgili kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795943658820",
+          "slug": "orta-denge-balans-topu",
+          "sku": "ENS-GMM9",
+          "name": "orta denge balans topu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943632570-908fj-IMG_4965.webp",
+          "unitPrice": 155,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1795794016684",
+          "slug": "isikl-donen-kure",
+          "sku": "ENS-LV25",
+          "name": "ışıkl dönen küre",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793979270-rb4bq-IMG_9812.jpeg",
+          "unitPrice": 240,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795794088837",
+          "slug": "isikli-donen-cam-kure-2",
+          "sku": "ENS-YGTU",
+          "name": "ışıklı dönen cam küre",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794057222-apuwg-IMG_9810.webp",
+          "unitPrice": 240,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "prod-460",
+          "slug": "15-dakikalik-metal-kum-saati",
+          "sku": "ENS-KS-460",
+          "name": "15 Dakikalık Metal Gövdeli Dekoratif Kum Saati",
+          "image": "/ensar-web/gorseller/kategori-kum-saati.webp",
+          "unitPrice": 389,
+          "stock": 22,
+          "quantity": 3,
+          "selectedOption": "30 Dakika"
+        },
+        {
+          "productId": "custom-1795790848989",
+          "slug": "el-zili",
+          "sku": "ENS-ZPDX",
+          "name": "el zili",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795790834579-scy08-IMG_9783.jpeg",
+          "unitPrice": 75,
+          "stock": 99,
+          "quantity": 10
+        }
+      ]
     },
     {
       "id": "bayi-1798042940295",
