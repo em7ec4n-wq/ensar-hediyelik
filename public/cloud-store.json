@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102190387,
+  "updatedAt": 1798102232475,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27455,6 +27455,16 @@
           "unitPrice": 275,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795619168949",
+          "slug": "kristal-ay-lamba",
+          "sku": "ENS-WWEW",
+          "name": "kristal ay lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619155085-bwu55-IMG_9389.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
