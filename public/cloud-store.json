@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102124634,
+  "updatedAt": 1798102177487,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27433,6 +27433,16 @@
           "name": "kristal dünya orta",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795782783945-vdabf-7DEA5FE8-8350-46A6-94CD-849E6F5C7AA5.png",
           "unitPrice": 175,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795693032142",
+          "slug": "kucuk-boy-motorlu-stantli-motor-biblo",
+          "sku": "ENS-DUNE",
+          "name": "Küçük boy motorlu stantlı motor biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795693009290-vcwd1-0000ce23-5d94-4a41-9cb0-586dd04d6e58.jpeg",
+          "unitPrice": 275,
           "stock": 99,
           "quantity": 3
         }
