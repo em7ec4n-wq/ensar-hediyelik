@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102246132,
+  "updatedAt": 1798102264263,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27473,6 +27473,16 @@
           "name": "kristal oval lamba",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795619394615-snbra-IMG_9387.png",
           "unitPrice": 275,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1797284231405",
+          "slug": "kucuk-boy-rgb-fisli-kure-renk-degisir-2",
+          "sku": "ENS-T29Q",
+          "name": "küçük boy rgb fişli küre renk değişir 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284209007-s5bf3-BBB5C1C2-8C5F-4CCC-A697-97A23A81C0BC.png",
+          "unitPrice": 125,
           "stock": 99,
           "quantity": 3
         }
