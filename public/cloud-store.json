@@ -25382,7 +25382,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798096909892,
+  "updatedAt": 1798101902942,
   "members": [
     {
       "id": "bayi-1798058554341",
@@ -29352,7 +29352,38 @@
       "city": "",
       "password": "4040",
       "createdAt": "25.11.2026",
-      "cart": []
+      "cart": [
+        {
+          "productId": "custom-1795945519029",
+          "slug": "denge-balansi-top-byk",
+          "sku": "ENS-815N",
+          "name": "denge balansı top byk",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945458663-pvusa-IMG_4992.webp",
+          "unitPrice": 265,
+          "stock": 99,
+          "quantity": 9
+        },
+        {
+          "productId": "custom-1795531666079",
+          "slug": "yuvarlak-sihirli-ayna",
+          "sku": "003",
+          "name": "Yuvarlak sihirli ayna",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531642181-y8lpf-IMG_9379.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1795531433863",
+          "slug": "isikli-kare-yuzuk-kutusu",
+          "sku": "004",
+          "name": "Işıklı kare yüzük kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531416578-9hr27-IMG_9378.jpeg",
+          "unitPrice": 165,
+          "stock": 99,
+          "quantity": 28
+        }
+      ]
     },
     {
       "id": "bayi-1795630334960",
