@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102371850,
+  "updatedAt": 1798102485061,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27526,6 +27526,16 @@
           "stock": 99,
           "quantity": 3,
           "note": "3 farklı renk olsun"
+        },
+        {
+          "productId": "custom-1795793571158",
+          "slug": "metal-dunya-biblo",
+          "sku": "ENS-1VXO",
+          "name": "metal dünya biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796607684-oq5sj.webp",
+          "unitPrice": 210,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
