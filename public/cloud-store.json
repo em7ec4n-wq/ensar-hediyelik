@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102299656,
+  "updatedAt": 1798102371850,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27515,6 +27515,17 @@
           "unitPrice": 125,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1796464578645",
+          "slug": "metal-nostaji-araba",
+          "sku": "ENS-Z3ZS",
+          "name": "metal nostaji araba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796464555643-6phqg-0E70F92F-65F8-44C3-BE15-E05F958A827A.png",
+          "unitPrice": 425,
+          "stock": 99,
+          "quantity": 3,
+          "note": "3 farklı renk olsun"
         }
       ]
     },
