@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102564605,
+  "updatedAt": 1798102589157,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27556,6 +27556,16 @@
           "unitPrice": 65,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1795794957245",
+          "slug": "isikli-silikon-biblo-6",
+          "sku": "ENS-JFDR",
+          "name": "ışıklı silikon biblo 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794936979-dxgen-IMG_4932.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
