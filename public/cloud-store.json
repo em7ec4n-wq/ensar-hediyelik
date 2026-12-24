@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102264263,
+  "updatedAt": 1798102276327,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27483,6 +27483,16 @@
           "name": "küçük boy rgb fişli küre renk değişir 2",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797284209007-s5bf3-BBB5C1C2-8C5F-4CCC-A697-97A23A81C0BC.png",
           "unitPrice": 125,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1797283691729",
+          "slug": "sevimli-renk-degisen-slikon-lamba",
+          "sku": "ENS-9S5A",
+          "name": "sevimli renk değişen slikon lamba3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283664641-2i69y-IMG_0873.jpeg",
+          "unitPrice": 300,
           "stock": 99,
           "quantity": 3
         }
