@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1797426800733",
+      "sku": "ENS-9KVF",
+      "slug": "isikli-turkiye-cakmak",
+      "name": "ışıklı TÜRKİYE  çakmak",
+      "shortName": "ışıklı TÜRKİYE  çakmak",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426756413-71x07-323FB7C7-4791-4C8B-A549-94B956986857.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426756413-71x07-323FB7C7-4791-4C8B-A549-94B956986857.png"
+      ],
+      "imageAlt": "ışıklı TÜRKİYE  çakmak (ENS-9KVF)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797282485910",
       "sku": "ENS-8M7I",
       "slug": "paket-12-adetlidir",
@@ -27219,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102619603,
+  "updatedAt": 1798110330695,
   "members": [
     {
       "id": "bayi-1798051148669",
