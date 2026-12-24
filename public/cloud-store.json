@@ -27219,7 +27219,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798102589157,
+  "updatedAt": 1798102619603,
   "members": [
     {
       "id": "bayi-1798051148669",
@@ -27566,6 +27566,16 @@
           "unitPrice": 135,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795793145736",
+          "slug": "10-lu-kare-kuru",
+          "sku": "ENS-DC1R",
+          "name": "10 lu kare kuru",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793129147-d8jqz-IMG_9801.webp",
+          "unitPrice": 850,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
