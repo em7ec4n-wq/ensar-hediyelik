@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798181481539,
+  "updatedAt": 1798181491073,
   "members": [
     {
       "id": "bayi-1798143870449",
@@ -31448,7 +31448,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629161900-tytge-c5d06909-7210-4bcc-bd7d-1a3a0dabda59.jpeg",
           "unitPrice": 275,
           "stock": 99,
-          "quantity": 1
+          "quantity": 2
         },
         {
           "productId": "custom-1795629155568",
