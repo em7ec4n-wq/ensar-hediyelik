@@ -10204,7 +10204,7 @@
         "anahtarliklar"
       ],
       "description": "12 li paket",
-      "price": 550,
+      "price": 510,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795624409252-leyhu-2dcef050-22fc-4004-9b28-0a027d91cb8c.jpeg",
@@ -10232,7 +10232,7 @@
         "anahtarliklar"
       ],
       "description": "",
-      "price": 510,
+      "price": 550,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795624337690-ah1qa-a9425883-b223-4112-86cd-6bae63090d2e.jpeg",
@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214102912,
+  "updatedAt": 1798214106616,
   "members": [
     {
       "id": "bayi-1798202327909",
