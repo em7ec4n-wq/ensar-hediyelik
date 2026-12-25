@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798231052091,
+  "updatedAt": 1798231104905,
   "members": [
     {
       "id": "bayi-1798229473440",
@@ -27384,6 +27384,16 @@
           "stock": 99,
           "quantity": 8,
           "note": "2 mavi 2kırmızı  2 beyaz 2 siyah"
+        },
+        {
+          "productId": "custom-1796319069038",
+          "slug": "bayan-set-01",
+          "sku": "ENS-Z5ID",
+          "name": "bayan set 01",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319022322-tgcrq-0C5FC766-27C7-4248-84A4-D4C670C63CC3.png",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
