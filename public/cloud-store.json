@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798230364082,
+  "updatedAt": 1798230973826,
   "members": [
     {
       "id": "bayi-1798229473440",
@@ -27361,6 +27361,16 @@
           "name": "ışıklı oturan sevgili love yazılı biblo",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597845607-hpaj5-bbdfd08a-bf8c-4f3c-b1ad-e75cab5b6b4d.jpeg",
           "unitPrice": 275,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1796225119191",
+          "slug": "lux-kolye-set",
+          "sku": "ENS-3DSB",
+          "name": "lüx kolye set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225049987-tsnjf-EA6C35FB-3162-4D26-8AB8-5FC3CD6B936F.png",
+          "unitPrice": 450,
           "stock": 99,
           "quantity": 10
         }
