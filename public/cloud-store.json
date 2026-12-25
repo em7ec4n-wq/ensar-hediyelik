@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798183598751,
+  "updatedAt": 1798183935615,
   "members": [
     {
       "id": "bayi-1798143870449",
@@ -32881,7 +32881,299 @@
       "email": "",
       "city": "Malatya Merkez",
       "password": "SELAM12345",
-      "createdAt": "27.11.2026"
+      "createdAt": "27.11.2026",
+      "cart": [
+        {
+          "productId": "custom-1795598331903",
+          "slug": "isikli-ask-gemisi-sevgili-temali-biblo",
+          "sku": "ENS-TBU8",
+          "name": "ışıklı aşk gemisi sevgili temalı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795598286966-6h15j-4900411e-1d33-4889-a603-2ae317fe2ea7.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795772425815",
+          "slug": "dekoratif-kartal-biblosu",
+          "sku": "ENS-08BO",
+          "name": "dekoratif kartal biblosu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795772399131-ufnjv-IMG_4859.webp",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795694287919",
+          "slug": "sulu-valiz-biblo",
+          "sku": "ENS-IKIB",
+          "name": "sulu valiz biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795694275145-rqd1n-IMG_4842.webp",
+          "unitPrice": 195,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795683348525",
+          "slug": "isikli-sokak-lambali-biblo-10",
+          "sku": "ENS-9ID0",
+          "name": "ışıklı sokak lambalı biblo 10",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683336314-6f73n-IMG_0777.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795683320245",
+          "slug": "isikli-sokak-lambali-biblo9",
+          "sku": "ENS-0PSF",
+          "name": "ışıklı sokak lambalı biblo9",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683306558-uaow0-IMG_0778.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795679752543",
+          "slug": "sulu-kum-saati-8",
+          "sku": "ENS-AY5O",
+          "name": "sulu kum saati 8",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679740931-g2h9f-IMG_4804.webp",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795683207663",
+          "slug": "isikli-sokak-lambali-biblo-6",
+          "sku": "ENS-LH0C",
+          "name": "ışıklı sokak lambalı biblo 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683198063-swcsw-IMG_0774.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795683190972",
+          "slug": "isikli-sokak-lambali-biblo-5",
+          "sku": "ENS-36HT",
+          "name": "ışıklı sokak lambalı biblo 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683179317-som4n-IMG_0773.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 8
+        },
+        {
+          "productId": "custom-1795683170808",
+          "slug": "isikli-sokak-lambali-biblo",
+          "sku": "ENS-B7MS",
+          "name": "ışıklı sokak lambalı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683092616-tz5l5-IMG_0772.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795683059161",
+          "slug": "sokak-lamba-biblo-2",
+          "sku": "ENS-ZY5V",
+          "name": "sokak lamba biblo 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683038997-28kp3-IMG_0771.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795683031863",
+          "slug": "sokak-lambali-biblo-1",
+          "sku": "ENS-6G6C",
+          "name": "sokak lambalı biblo 1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682973651-cudpz-IMG_0770.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795682942087",
+          "slug": "sokak-lambali-biblo",
+          "sku": "ENS-AZNZ",
+          "name": "sokak lambalı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682876331-lm9yz-IMG_0769.webp",
+          "unitPrice": 260,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795597832765",
+          "slug": "isikli-nene-dede-biblosu",
+          "sku": "ENS-9ROF",
+          "name": "ışıklı nene-dede biblosu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628669297-or0vm.jpg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795697982915",
+          "slug": "sulu-biblo-dekoratif-2",
+          "sku": "ENS-NOGK",
+          "name": "sulu biblo dekoratif 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795697953576-necjg-IMG_4847.webp",
+          "unitPrice": 55,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795694027782",
+          "slug": "sulu-gitar-biblo",
+          "sku": "ENS-LBXZ",
+          "name": "sulu gitar biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795693999979-1z4b3-IMG_4838.webp",
+          "unitPrice": 180,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795693115040",
+          "slug": "kucuk-boy-motorlu-stantli-mavi-motor-biblo",
+          "sku": "ENS-KAYQ",
+          "name": "Küçük boy motorlu stantlı mavi motor biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795693101907-6wt20-8049915a-28c5-4460-ac38-4eec8273753b.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795597970290",
+          "slug": "cilgin-motorcu-isikli-nene-dede-biblosu",
+          "sku": "ENS-H434",
+          "name": "çılgın motorcu ışıklı nene-dede biblosu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597927522-t80kd-5c69a2c3-5a39-496c-8eb6-fa8916cfb3e7.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 8
+        },
+        {
+          "productId": "custom-1795597914571",
+          "slug": "oturan-nene-dede-biblo",
+          "sku": "ENS-IM8S",
+          "name": "oturan nene dede biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597899143-p8azr-32e7ee9e-3f2b-4ffa-a7a5-fd5a8dbbd474.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795789652346",
+          "slug": "selale-4",
+          "sku": "ENS-DK1M",
+          "name": "şelale 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795789644702-0v5w1-IMG_9779.jpeg",
+          "unitPrice": 490,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795774166993",
+          "slug": "poly-dekoratif-at-biblo",
+          "sku": "ENS-BXYB",
+          "name": "poly dekoratif at biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795774141727-wn8jl-IMG_4867.webp",
+          "unitPrice": 870,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795772476629",
+          "slug": "kartal-biblosu",
+          "sku": "ENS-3ZDD",
+          "name": "kartal biblosu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795772454668-uqrkn-IMG_4861.webp",
+          "unitPrice": 340,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1797426623979",
+          "slug": "kucuk-boy-dijital-saat",
+          "sku": "ENS-7720",
+          "name": "küçük boy dijital saat",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426612515-w28fn-11C7328A-6BA9-474D-8413-4B14D72F83B2.png",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1796464578645",
+          "slug": "metal-nostaji-araba",
+          "sku": "ENS-Z3ZS",
+          "name": "metal nostaji araba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796464555643-6phqg-0E70F92F-65F8-44C3-BE15-E05F958A827A.png",
+          "unitPrice": 425,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796401077416",
+          "slug": "telefon-vamtuzu",
+          "sku": "ENS-SXWY",
+          "name": "telefon vamtuzu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
+          "unitPrice": 12,
+          "stock": 99,
+          "quantity": 40
+        },
+        {
+          "productId": "custom-1795945652915",
+          "slug": "denge-balans-topu-new",
+          "sku": "ENS-ZU10",
+          "name": "denge balans topu new",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945616901-0l87q-IMG_4996.webp",
+          "unitPrice": 355,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795792295081",
+          "slug": "sulu-kalpli-tipali-sise-biblo",
+          "sku": "ENS-LNRM",
+          "name": "sulu kalpli tıpalı şişe biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792209784-crcwe-IMG_4902.webp",
+          "unitPrice": 175,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796400303586",
+          "slug": "balerin-muzik-kutu-1",
+          "sku": "ENS-PJYX",
+          "name": "balerin müzik kutu 1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411616978-rvnr3.jpg",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795530703240",
+          "slug": "istiridye-balerin-m-kutu",
+          "sku": "004",
+          "name": "İstiridye balerin m kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530685764-dbghq-IMG_9353.jpeg",
+          "unitPrice": 290,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795458568168",
+          "slug": "nostalji-gorunumlu-tel-muzik-kutusu-2",
+          "sku": "ENS-MTN5",
+          "name": "Nostalji görünümlü tel müzik kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458530251-eshv2-IMG_5635.jpeg",
+          "unitPrice": 550,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "bayi-1795763914997",
