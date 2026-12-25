@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798233761878,
+  "updatedAt": 1798234033581,
   "members": [
     {
       "id": "bayi-1798229473440",
@@ -27403,6 +27403,16 @@
           "unitPrice": 300,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1796314127652",
+          "slug": "erkek-cuzdanli-set",
+          "sku": "ENS-NVQB",
+          "name": "erkek cüzdanlı set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314114448-ng7cf-463B1DD1-1809-4791-A211-4C1E21D1FD35.png",
+          "unitPrice": 390,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
