@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798230059486,
+  "updatedAt": 1798230066579,
   "members": [
     {
       "id": "bayi-1798229473440",
@@ -27309,6 +27309,16 @@
           "sku": "1111",
           "name": "Kalp sihirli ayna",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531553753-ljphp-IMG_3394.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 5
+        },
+        {
+          "productId": "custom-1795531666079",
+          "slug": "yuvarlak-sihirli-ayna",
+          "sku": "003",
+          "name": "Yuvarlak sihirli ayna",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531642181-y8lpf-IMG_9379.jpeg",
           "unitPrice": 160,
           "stock": 99,
           "quantity": 5
