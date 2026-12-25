@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798222938376,
+  "updatedAt": 1798223525316,
   "members": [
     {
       "id": "bayi-1798219532502",
@@ -32957,6 +32957,16 @@
           "unitPrice": 900,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795531320735",
+          "slug": "parfum-sisesi",
+          "sku": "005",
+          "name": "Parfüm şişesi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531297603-cklp9-IMG_9376.jpeg",
+          "unitPrice": 25,
+          "stock": 99,
+          "quantity": 10
         }
       ]
     },
