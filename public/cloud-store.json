@@ -13379,7 +13379,7 @@
       "categorySlug": "muzik-kutulari",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 145,
+      "price": 175,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530813403-de2xa-IMG_9363.jpeg",
@@ -13405,7 +13405,7 @@
       "categorySlug": "muzik-kutulari",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 200,
+      "price": 180,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530723580-b96hg-IMG_9355.jpeg",
@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214802934,
+  "updatedAt": 1798214823905,
   "members": [
     {
       "id": "bayi-1798202327909",
