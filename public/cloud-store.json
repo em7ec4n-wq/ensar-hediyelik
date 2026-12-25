@@ -5552,7 +5552,9 @@
       "name": "dilek şişesi",
       "shortName": "dilek şişesi",
       "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [],
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
       "description": "",
       "price": 20,
       "stock": 99,
@@ -5569,8 +5571,7 @@
       ],
       "giftTypes": [
         "Hediyelik Ürünler"
-      ],
-      "outOfStock": true
+      ]
     },
     {
       "id": "custom-1795794479645",
@@ -5743,11 +5744,9 @@
       "name": "3 lü kalp kutu",
       "shortName": "3 lü kalp kutu",
       "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
+      "extraCategorySlugs": [],
       "description": "",
-      "price": 190,
+      "price": 228,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793532880-rjj89-IMG_9806.webp",
@@ -27271,7 +27270,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214389385,
+  "updatedAt": 1798214399317,
   "members": [
     {
       "id": "bayi-1798202327909",
