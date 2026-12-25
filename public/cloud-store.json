@@ -27245,18 +27245,8 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798211701039,
+  "updatedAt": 1798211818973,
   "members": [
-    {
-      "id": "bayi-1798211697861",
-      "companyName": "Mesut Yapıcı",
-      "contactName": "Yapıcı",
-      "phone": "05309642429",
-      "email": "",
-      "city": "tekkeköy",
-      "password": "art123456",
-      "createdAt": "25.12.2026"
-    },
     {
       "id": "bayi-1798202327909",
       "companyName": "Anka çiçekçilik",
@@ -28233,7 +28223,7 @@
           "sku": "ENS-N37K",
           "name": "denge balansıı toplu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945532117-2av3o-IMG_4993.webp",
-          "unitPrice": 85,
+          "unitPrice": 125,
           "stock": 99,
           "quantity": 1,
           "note": "1 er adet"
@@ -28264,7 +28254,7 @@
           "sku": "ENS-SXWY",
           "name": "telefon vamtuzu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
-          "unitPrice": 10,
+          "unitPrice": 12,
           "stock": 99,
           "quantity": 100,
           "note": "100 ad"
@@ -28275,7 +28265,7 @@
           "sku": "ENS-37XE",
           "name": "peri led",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398240561-mo1xp-1df5394f-5ece-4ed9-863c-c1ad66b48b06.jpeg",
-          "unitPrice": 160,
+          "unitPrice": 200,
           "stock": 99,
           "quantity": 12
         },
