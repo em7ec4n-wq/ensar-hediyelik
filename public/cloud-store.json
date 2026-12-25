@@ -5744,11 +5744,9 @@
       "name": "3 lü kalp kutu",
       "shortName": "3 lü kalp kutu",
       "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
+      "extraCategorySlugs": [],
       "description": "",
-      "price": 190,
+      "price": 225,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793532880-rjj89-IMG_9806.webp",
@@ -5923,8 +5921,7 @@
       ],
       "giftTypes": [
         "Hediyelik Ürünler"
-      ],
-      "outOfStock": true
+      ]
     },
     {
       "id": "custom-1795792842975",
@@ -27273,7 +27270,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214413044,
+  "updatedAt": 1798214420670,
   "members": [
     {
       "id": "bayi-1798202327909",
