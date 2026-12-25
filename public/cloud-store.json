@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798181573747,
+  "updatedAt": 1798181583505,
   "members": [
     {
       "id": "bayi-1798143870449",
@@ -31516,6 +31516,16 @@
           "sku": "ENS-PRX2",
           "name": "orta  boy kar küre",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795620110767-ewz9y-1E9783D2-D179-4CBB-96A0-9D77CDAC2F0B.png",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795620159239",
+          "slug": "orta-boy-kar-kure-2",
+          "sku": "ENS-JUZ5",
+          "name": "orta boy kar küre 22",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795620146552-73y23-634FBD72-2CEF-450B-A4CD-8EBC3F67B63B.png",
           "unitPrice": 190,
           "stock": 99,
           "quantity": 1
