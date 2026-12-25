@@ -1932,8 +1932,7 @@
       ],
       "giftTypes": [
         "Hediyelik Ürünler"
-      ],
-      "outOfStock": true
+      ]
     },
     {
       "id": "custom-1796402660020",
@@ -5553,9 +5552,7 @@
       "name": "dilek şişesi",
       "shortName": "dilek şişesi",
       "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
+      "extraCategorySlugs": [],
       "description": "",
       "price": 20,
       "stock": 99,
@@ -5572,7 +5569,8 @@
       ],
       "giftTypes": [
         "Hediyelik Ürünler"
-      ]
+      ],
+      "outOfStock": true
     },
     {
       "id": "custom-1795794479645",
@@ -27273,7 +27271,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214317594,
+  "updatedAt": 1798214389385,
   "members": [
     {
       "id": "bayi-1798202327909",
