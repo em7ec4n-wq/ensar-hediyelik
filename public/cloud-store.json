@@ -27272,8 +27272,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798234033581,
+  "updatedAt": 1798234844493,
   "members": [
+    {
+      "id": "bayi-1798234844182",
+      "companyName": "Berfin elektrik",
+      "contactName": "Mesut kobatan",
+      "phone": "5347954565",
+      "email": "",
+      "city": "Manisa salihli",
+      "password": "124512",
+      "createdAt": "26.12.2026"
+    },
     {
       "id": "bayi-1798229473440",
       "companyName": "Toptan Bayi",
