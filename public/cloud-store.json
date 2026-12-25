@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798181450431,
+  "updatedAt": 1798181461064,
   "members": [
     {
       "id": "bayi-1798143870449",
@@ -31436,6 +31436,16 @@
           "sku": "ENS-E50Q",
           "name": "büyük boy kar küre 2",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708949300-2z4jg-36D87638-872E-4388-9D9C-B735757FAC4C.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795629175993",
+          "slug": "buyuk-boy-kar-kuresi-7",
+          "sku": "ENS-DQVS",
+          "name": "büyük boy kar küresi 7",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629161900-tytge-c5d06909-7210-4bcc-bd7d-1a3a0dabda59.jpeg",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 1
