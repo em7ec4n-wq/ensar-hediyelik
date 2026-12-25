@@ -13249,7 +13249,7 @@
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 160,
+      "price": 185,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531553753-ljphp-IMG_3394.jpeg",
@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214563218,
+  "updatedAt": 1798214563984,
   "members": [
     {
       "id": "bayi-1798202327909",
@@ -33588,7 +33588,7 @@
           "sku": "003",
           "name": "Yuvarlak sihirli ayna",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531642181-y8lpf-IMG_9379.jpeg",
-          "unitPrice": 185,
+          "unitPrice": 160,
           "stock": 99,
           "quantity": 5
         },
@@ -33598,7 +33598,7 @@
           "sku": "004",
           "name": "Işıklı kare yüzük kutusu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531416578-9hr27-IMG_9378.jpeg",
-          "unitPrice": 165,
+          "unitPrice": 100,
           "stock": 99,
           "quantity": 28
         }
