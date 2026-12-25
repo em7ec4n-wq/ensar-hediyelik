@@ -27272,8 +27272,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798216285576,
+  "updatedAt": 1798217246350,
   "members": [
+    {
+      "id": "bayi-1798217246204",
+      "companyName": "ykm avm",
+      "contactName": "ömer kaya",
+      "phone": "05423250313",
+      "email": "",
+      "city": "yozgat/yerköy",
+      "password": "Oaea667373",
+      "createdAt": "25.12.2026"
+    },
     {
       "id": "bayi-1798215328643",
       "companyName": "Toptan Bayi",
