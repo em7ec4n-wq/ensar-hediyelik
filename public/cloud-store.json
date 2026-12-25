@@ -27272,8 +27272,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214823905,
+  "updatedAt": 1798215328974,
   "members": [
+    {
+      "id": "bayi-1798215328643",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5319905599",
+      "city": "",
+      "password": "rüz08mel",
+      "createdAt": "25.12.2026"
+    },
     {
       "id": "bayi-1798202327909",
       "companyName": "Anka çiçekçilik",
