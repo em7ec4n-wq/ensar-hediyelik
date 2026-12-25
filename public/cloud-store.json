@@ -450,6 +450,33 @@
   ],
   "products": [
     {
+      "id": "custom-1798213541548",
+      "sku": "ENS-M2AD",
+      "slug": "isikli-atli-karinca",
+      "name": "ışıklı atlı karınca",
+      "shortName": "ışıklı atlı karınca",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 200,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798213522619-dblad-IMG_1369.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798213522619-dblad-IMG_1369.jpeg",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798213524313-jq6yb-IMG_1368.jpeg"
+      ],
+      "imageAlt": "ışıklı atlı karınca (ENS-M2AD)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1797426800733",
       "sku": "ENS-9KVF",
       "slug": "isikli-turkiye-cakmak",
@@ -27245,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798213435542,
+  "updatedAt": 1798213546528,
   "members": [
     {
       "id": "bayi-1798202327909",
