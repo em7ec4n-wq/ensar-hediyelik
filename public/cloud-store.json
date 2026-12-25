@@ -27272,8 +27272,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798223693916,
+  "updatedAt": 1798224844421,
   "members": [
+    {
+      "id": "bayi-1798224844028",
+      "companyName": "Serkan MADEN Serkan Kotra",
+      "contactName": "Serkan MADEN Serkan Kotra",
+      "phone": "5357772649",
+      "email": "",
+      "city": "Sinop",
+      "password": "sermad3457",
+      "createdAt": "25.12.2026"
+    },
     {
       "id": "bayi-1798219532502",
       "companyName": "Toptan Bayi",
