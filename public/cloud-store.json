@@ -14846,7 +14846,7 @@
       "categorySlug": "peluslar",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 475,
+      "price": 405,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445955594-cdj45-IMG_4530.jpeg",
@@ -14874,7 +14874,7 @@
       "categorySlug": "peluslar",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 405,
+      "price": 475,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795445653778-qg8gk-IMG_4529.jpeg",
@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798213351141,
+  "updatedAt": 1798213354966,
   "members": [
     {
       "id": "bayi-1798202327909",
