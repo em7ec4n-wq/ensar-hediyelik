@@ -5744,9 +5744,11 @@
       "name": "3 lü kalp kutu",
       "shortName": "3 lü kalp kutu",
       "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [],
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
       "description": "",
-      "price": 225,
+      "price": 190,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793532880-rjj89-IMG_9806.webp",
@@ -6062,7 +6064,7 @@
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 60,
+      "price": 75,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795790807335-vopr2-IMG_9784.jpeg",
@@ -27270,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214420670,
+  "updatedAt": 1798214427612,
   "members": [
     {
       "id": "bayi-1798202327909",
