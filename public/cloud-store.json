@@ -11530,10 +11530,10 @@
       "slug": "isikli-kalp",
       "name": "ışıklı kalp",
       "shortName": "ışıklı kalp",
-      "categorySlug": "hediyelik-urunler",
+      "categorySlug": "sevgililer-gunu",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 45,
+      "price": 30,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795598424157-zyexr-7104eb43-5577-4d68-b5ed-83ca91f86d1d.jpeg",
@@ -13197,7 +13197,7 @@
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 225,
+      "price": 275,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531889367-dabd3-IMG_9390.png",
@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214537404,
+  "updatedAt": 1798214555104,
   "members": [
     {
       "id": "bayi-1798202327909",
