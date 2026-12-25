@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798181601376,
+  "updatedAt": 1798181663362,
   "members": [
     {
       "id": "bayi-1798143870449",
@@ -31536,6 +31536,16 @@
           "sku": "ENS-NGUJ",
           "name": "orta boy sevgili kar küresi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795599882997",
+          "slug": "orta-boy-kar-kuresi",
+          "sku": "ENS-JT6B",
+          "name": "orta boy kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795599843626-h4u9m-5493a9bb-e7ff-4cdb-9688-e56f6d15c2a0.jpeg",
           "unitPrice": 190,
           "stock": 99,
           "quantity": 1
