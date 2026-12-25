@@ -14109,7 +14109,7 @@
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 145,
+      "price": 135,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795463970003-gd1ya-IMG_7468.webp",
@@ -14392,10 +14392,10 @@
       "slug": "istiridye-inci-kolye",
       "name": "İstiridye inci kolye",
       "shortName": "İstiridye inci kolye",
-      "categorySlug": "sevgililer-gunu",
+      "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "Zarif inci\nKolye",
-      "price": 85,
+      "price": 100,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214578955,
+  "updatedAt": 1798214588037,
   "members": [
     {
       "id": "bayi-1798202327909",
