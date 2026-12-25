@@ -7468,8 +7468,7 @@
       ],
       "giftTypes": [
         "Hediyelik Ürünler"
-      ],
-      "outOfStock": true
+      ]
     },
     {
       "id": "custom-1795692917016",
@@ -11531,10 +11530,10 @@
       "slug": "isikli-kalp",
       "name": "ışıklı kalp",
       "shortName": "ışıklı kalp",
-      "categorySlug": "sevgililer-gunu",
+      "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 30,
+      "price": 45,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795598424157-zyexr-7104eb43-5577-4d68-b5ed-83ca91f86d1d.jpeg",
@@ -27273,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214489689,
+  "updatedAt": 1798214537404,
   "members": [
     {
       "id": "bayi-1798202327909",
