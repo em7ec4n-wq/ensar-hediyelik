@@ -10012,7 +10012,7 @@
         "anahtarliklar"
       ],
       "description": "",
-      "price": 550,
+      "price": 510,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795625059494-2fdjg-a036d409-7a8b-4938-81ae-3e0d323ad587.jpeg",
@@ -10040,7 +10040,7 @@
         "anahtarliklar"
       ],
       "description": "",
-      "price": 510,
+      "price": 550,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795625001231-y25jt-b6978eb1-9660-43fb-9d1c-3aaddd46af53.jpeg",
@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798214079452,
+  "updatedAt": 1798214082970,
   "members": [
     {
       "id": "bayi-1798202327909",
