@@ -27272,8 +27272,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798217246350,
+  "updatedAt": 1798219533465,
   "members": [
+    {
+      "id": "bayi-1798219532502",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05363407080",
+      "city": "",
+      "password": "Ankara.1993",
+      "createdAt": "25.12.2026"
+    },
     {
       "id": "bayi-1798217246204",
       "companyName": "ykm avm",
