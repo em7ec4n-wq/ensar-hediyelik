@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798223642616,
+  "updatedAt": 1798223693916,
   "members": [
     {
       "id": "bayi-1798219532502",
@@ -33004,6 +33004,16 @@
           "sku": "ENS-6DW5",
           "name": "bayan set5",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319112699-tlb1n-97E8FB75-BDD8-4F09-9351-B55BC4C41FD8.png",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1796319069038",
+          "slug": "bayan-set-01",
+          "sku": "ENS-Z5ID",
+          "name": "bayan set 01",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319022322-tgcrq-0C5FC766-27C7-4248-84A4-D4C670C63CC3.png",
           "unitPrice": 300,
           "stock": 99,
           "quantity": 1
