@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798183935615,
+  "updatedAt": 1798184001347,
   "members": [
     {
       "id": "bayi-1798143870449",
@@ -33172,6 +33172,16 @@
           "unitPrice": 550,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1796398309544",
+          "slug": "peri-led-4",
+          "sku": "ENS-6H53",
+          "name": "peri led 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411614877-t22it.jpg",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
