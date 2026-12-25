@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798221216373,
+  "updatedAt": 1798222908949,
   "members": [
     {
       "id": "bayi-1798219532502",
@@ -32916,7 +32916,39 @@
       "email": "",
       "city": "Balıkesir/Karesi",
       "password": "159753.Ac",
-      "createdAt": "27.11.2026"
+      "createdAt": "27.11.2026",
+      "cart": [
+        {
+          "productId": "custom-1797282485910",
+          "slug": "paket-12-adetlidir",
+          "sku": "ENS-8M7I",
+          "name": "paket 12 adetlidir",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282454899-kv7hs-36E4B213-C98A-45B8-BCE9-9AC3B26A2AD2.png",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1796390762515",
+          "slug": "mini-kar-kure-paket-12-li",
+          "sku": "ENS-RS2I",
+          "name": "mini kar küre paket 12 li",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796390732683-0up86-image.jpg",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1797282530720",
+          "slug": "mini-kar-kure-paket-karisik-12-adetli",
+          "sku": "ENS-MS5E",
+          "name": "mini kar küre paket karışık 12 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282497704-vh7mn-027C4628-B255-4E6F-9D2A-0406F067EC51.png",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1795786679048",
