@@ -27245,7 +27245,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798181397718,
+  "updatedAt": 1798181437364,
   "members": [
     {
       "id": "bayi-1798143870449",
@@ -31417,6 +31417,16 @@
           "name": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282734365-ao7sf-2DE8BCDB-C3F4-4C40-86E6-0C96DE2F38BF.png",
           "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795708961244",
+          "slug": "325-tl",
+          "sku": "ENS-ST91",
+          "name": "kar küresi büyük boy",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708958270-wrx8z-D2057F3D-7A82-48E0-8F57-C1519E4AD188.png",
+          "unitPrice": 275,
           "stock": 99,
           "quantity": 1
         }
