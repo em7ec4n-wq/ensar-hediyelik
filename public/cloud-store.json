@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798286689960,
+  "updatedAt": 1798286697714,
   "members": [
     {
       "id": "bayi-1798280286187",
@@ -27500,7 +27500,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
           "unitPrice": 100,
           "stock": 99,
-          "quantity": 5
+          "quantity": 4
         },
         {
           "productId": "custom-1796225119191",
@@ -27510,7 +27510,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225049987-tsnjf-EA6C35FB-3162-4D26-8AB8-5FC3CD6B936F.png",
           "unitPrice": 450,
           "stock": 99,
-          "quantity": 8
+          "quantity": 7
         },
         {
           "productId": "custom-1796401748738",
