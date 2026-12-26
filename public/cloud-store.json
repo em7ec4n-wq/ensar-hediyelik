@@ -27420,8 +27420,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798322321325,
+  "updatedAt": 1798323947300,
   "members": [
+    {
+      "id": "bayi-1798323948150",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5377755158",
+      "city": "",
+      "password": "",
+      "createdAt": "27.12.2026"
+    },
     {
       "id": "bayi-1798322321055",
       "companyName": "Sefa",
