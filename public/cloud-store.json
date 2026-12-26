@@ -27420,8 +27420,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798312030119,
+  "updatedAt": 1798322321325,
   "members": [
+    {
+      "id": "bayi-1798322321055",
+      "companyName": "Sefa",
+      "contactName": "Sefa akdağ",
+      "phone": "05439438988",
+      "email": "",
+      "city": "Afyon",
+      "password": "S1e9F9a4.",
+      "createdAt": "27.12.2026"
+    },
     {
       "id": "bayi-1798312029793",
       "companyName": "Hediyelik",
