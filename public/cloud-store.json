@@ -450,22 +450,22 @@
   ],
   "products": [
     {
-      "id": "custom-1798294351114",
-      "sku": "ENS-6V88",
-      "slug": "ahsap-dekorlu-kum-saati",
-      "name": "ahşap dekorlu kum saati",
-      "shortName": "ahşap dekorlu kum saati",
+      "id": "custom-1798294311280",
+      "sku": "ENS-2N4I",
+      "slug": "kum-saatli-ahsap-dekor",
+      "name": "kum saatli ahşap dekor",
+      "shortName": "kum saatli ahşap dekor",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
       "price": 275,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294335720-237vu-IMG_1413.jpeg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294295025-yyd2w-IMG_1414.jpeg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294335720-237vu-IMG_1413.jpeg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294295025-yyd2w-IMG_1414.jpeg"
       ],
-      "imageAlt": "ahşap dekorlu kum saati (ENS-6V88)",
+      "imageAlt": "kum saatli ahşap dekor (ENS-2N4I)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798294791686,
+  "updatedAt": 1798294793207,
   "members": [
     {
       "id": "bayi-1798292816907",
