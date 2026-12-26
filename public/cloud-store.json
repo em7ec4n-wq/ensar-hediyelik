@@ -27394,8 +27394,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798287156390,
+  "updatedAt": 1798292817011,
   "members": [
+    {
+      "id": "bayi-1798292816907",
+      "companyName": "KERNEK OYUNCAK",
+      "contactName": "Buğra taşkaya",
+      "phone": "05077848405",
+      "email": "",
+      "city": "Malatya",
+      "password": "Malatya.44",
+      "createdAt": "26.12.2026"
+    },
     {
       "id": "bayi-1798287155324",
       "companyName": "Nirvana ceramics",
