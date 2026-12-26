@@ -450,22 +450,22 @@
   ],
   "products": [
     {
-      "id": "custom-1798294672091",
-      "sku": "ENS-OTHR",
-      "slug": "ital-lux-kasikli-kupa",
-      "name": "ital lüx kaşıklı kupa",
-      "shortName": "ital lüx kaşıklı kupa",
+      "id": "custom-1798294629161",
+      "sku": "ENS-ODCM",
+      "slug": "ital-kasikli-kupa-bardak",
+      "name": "ital kaşıklı kupa bardak",
+      "shortName": "ital kaşıklı kupa bardak",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
       "price": 275,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294653666-kavnh-IMG_1415.jpeg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294610138-952rc-IMG_1417.jpeg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294653666-kavnh-IMG_1415.jpeg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294610138-952rc-IMG_1417.jpeg"
       ],
-      "imageAlt": "ital lüx kaşıklı kupa (ENS-OTHR)",
+      "imageAlt": "ital kaşıklı kupa bardak (ENS-ODCM)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798294780596,
+  "updatedAt": 1798294782141,
   "members": [
     {
       "id": "bayi-1798292816907",
