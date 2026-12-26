@@ -23601,6 +23601,128 @@
   ],
   "orders": [
     {
+      "id": "ENS-845247",
+      "createdAt": "2026-12-26T12:07:25.247Z",
+      "customerName": "Ahmet Hasan haşimi",
+      "customerEmail": "",
+      "customerPhone": "5536652808",
+      "address": "Adres;GULBEYAZ KİNA CİZRE\n\nDag kapi Mah\nDagkapi mahalle muhtarligi karsisi \nCizre",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "notes": "Ürünü gördüğü zaman IBANnı atacağım",
+      "items": [
+        {
+          "productId": "custom-1797285586455",
+          "sku": "ENS-ZFWG",
+          "slug": "sokak-lamba-5",
+          "name": "sokak lamba 5",
+          "quantity": 5,
+          "unitPrice": 250
+        },
+        {
+          "productId": "custom-1795531582307",
+          "sku": "1111",
+          "slug": "kalp-sihirli-ayna",
+          "name": "Kalp sihirli ayna",
+          "quantity": 4,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795531666079",
+          "sku": "003",
+          "slug": "yuvarlak-sihirli-ayna",
+          "name": "Yuvarlak sihirli ayna",
+          "quantity": 4,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795460077765",
+          "sku": "001",
+          "slug": "istiridye-inci-kolye",
+          "name": "İstiridye inci kolye",
+          "quantity": 4,
+          "unitPrice": 100
+        },
+        {
+          "productId": "custom-1796225119191",
+          "sku": "ENS-3DSB",
+          "slug": "lux-kolye-set",
+          "name": "lüx kolye set",
+          "quantity": 6,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1796401748738",
+          "sku": "ENS-LV0B",
+          "slug": "lux-cantali-kolye-yuzuk-kutu",
+          "name": "lüx çantalı kolye yüzük kutu",
+          "note": "2 mavi 2kırmızı  2 beyaz 2 siyah",
+          "quantity": 8,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1796319069038",
+          "sku": "ENS-Z5ID",
+          "slug": "bayan-set-01",
+          "name": "bayan set 01",
+          "quantity": 4,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796225153727",
+          "sku": "ENS-ZRME",
+          "slug": "lux-saatli-set",
+          "name": "lüx saatli set",
+          "quantity": 4,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1795598439788",
+          "sku": "ENS-54E9",
+          "slug": "isikli-kalp",
+          "name": "ışıklı kalp",
+          "quantity": 30,
+          "unitPrice": 30
+        },
+        {
+          "productId": "custom-1796319009904",
+          "sku": "ENS-CK0Q",
+          "slug": "bayan-set",
+          "name": "bayan set",
+          "quantity": 4,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796319171072",
+          "sku": "ENS-5FJM",
+          "slug": "bayan-set21",
+          "name": "bayan set21",
+          "quantity": 4,
+          "unitPrice": 300
+        },
+        {
+          "productId": "custom-1796314127652",
+          "sku": "ENS-NVQB",
+          "slug": "erkek-cuzdanli-set",
+          "name": "erkek cüzdanlı set",
+          "quantity": 3,
+          "unitPrice": 390
+        },
+        {
+          "productId": "custom-1795597872103",
+          "sku": "ENS-X4UV",
+          "slug": "isikli-oturan-sevgili-love-yazili-biblo",
+          "name": "ışıklı oturan sevgili love yazılı biblo",
+          "quantity": 3,
+          "unitPrice": 275
+        }
+      ],
+      "subtotal": 15445,
+      "shippingFee": 0,
+      "total": 15445,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-593694",
       "createdAt": "2026-12-23T11:49:53.694Z",
       "customerName": "Zümra takı",
@@ -27272,7 +27394,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798286719867,
+  "updatedAt": 1798286845869,
   "members": [
     {
       "id": "bayi-1798280286187",
@@ -27470,7 +27592,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285569765-4md2d-527B4396-F94D-45CF-AE9D-ACE894D0706B.png",
           "unitPrice": 250,
           "stock": 99,
-          "quantity": 5
+          "quantity": 10
         },
         {
           "productId": "custom-1795531582307",
@@ -27480,7 +27602,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531553753-ljphp-IMG_3394.jpeg",
           "unitPrice": 160,
           "stock": 99,
-          "quantity": 4
+          "quantity": 5
         },
         {
           "productId": "custom-1795531666079",
@@ -27490,7 +27612,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531642181-y8lpf-IMG_9379.jpeg",
           "unitPrice": 160,
           "stock": 99,
-          "quantity": 4
+          "quantity": 5
         },
         {
           "productId": "custom-1795460077765",
@@ -27500,7 +27622,17 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
           "unitPrice": 100,
           "stock": 99,
-          "quantity": 4
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1795597872103",
+          "slug": "isikli-oturan-sevgili-love-yazili-biblo",
+          "sku": "ENS-X4UV",
+          "name": "ışıklı oturan sevgili love yazılı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597845607-hpaj5-bbdfd08a-bf8c-4f3c-b1ad-e75cab5b6b4d.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 10
         },
         {
           "productId": "custom-1796225119191",
@@ -27510,7 +27642,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225049987-tsnjf-EA6C35FB-3162-4D26-8AB8-5FC3CD6B936F.png",
           "unitPrice": 450,
           "stock": 99,
-          "quantity": 6
+          "quantity": 8
         },
         {
           "productId": "custom-1796401748738",
@@ -27541,7 +27673,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225136097-n5fh0-A5B8F086-F306-4654-8C36-89E3320753C4.png",
           "unitPrice": 450,
           "stock": 99,
-          "quantity": 4
+          "quantity": 5
         },
         {
           "productId": "custom-1795598439788",
@@ -27582,16 +27714,6 @@
           "unitPrice": 390,
           "stock": 99,
           "quantity": 3
-        },
-        {
-          "productId": "custom-1795597872103",
-          "slug": "isikli-oturan-sevgili-love-yazili-biblo",
-          "sku": "ENS-X4UV",
-          "name": "ışıklı oturan sevgili love yazılı biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597845607-hpaj5-bbdfd08a-bf8c-4f3c-b1ad-e75cab5b6b4d.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 5
         }
       ]
     },
