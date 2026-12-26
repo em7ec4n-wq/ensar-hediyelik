@@ -27272,8 +27272,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798274308949,
+  "updatedAt": 1798276014989,
   "members": [
+    {
+      "id": "bayi-1798276014526",
+      "companyName": "Kendim",
+      "contactName": "Kevser bulat",
+      "phone": "05421637638",
+      "email": "",
+      "city": "Niğde kiledere kasabası",
+      "password": "kevoş_51",
+      "createdAt": "26.12.2026"
+    },
     {
       "id": "bayi-1798273687760",
       "companyName": "Toptan Bayi",
