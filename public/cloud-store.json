@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1798294757781",
+      "sku": "ENS-1ML7",
+      "slug": "retro-orta-boy-deri-defter",
+      "name": "retro orta boy deri defter",
+      "shortName": "retro orta boy deri defter",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 175,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294738108-86jbi-IMG_1418.webp",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294738108-86jbi-IMG_1418.webp"
+      ],
+      "imageAlt": "retro orta boy deri defter (ENS-1ML7)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798213541548",
       "sku": "ENS-M2AD",
       "slug": "isikli-atli-karinca",
@@ -27394,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798292817011,
+  "updatedAt": 1798294778594,
   "members": [
     {
       "id": "bayi-1798292816907",
