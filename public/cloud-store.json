@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798281246513,
+  "updatedAt": 1798286682067,
   "members": [
     {
       "id": "bayi-1798280286187",
@@ -27470,7 +27470,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285569765-4md2d-527B4396-F94D-45CF-AE9D-ACE894D0706B.png",
           "unitPrice": 250,
           "stock": 99,
-          "quantity": 10
+          "quantity": 5
         },
         {
           "productId": "custom-1795531582307",
@@ -27480,7 +27480,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531553753-ljphp-IMG_3394.jpeg",
           "unitPrice": 160,
           "stock": 99,
-          "quantity": 5
+          "quantity": 4
         },
         {
           "productId": "custom-1795531666079",
@@ -27500,17 +27500,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
           "unitPrice": 100,
           "stock": 99,
-          "quantity": 10
-        },
-        {
-          "productId": "custom-1795597872103",
-          "slug": "isikli-oturan-sevgili-love-yazili-biblo",
-          "sku": "ENS-X4UV",
-          "name": "ışıklı oturan sevgili love yazılı biblo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597845607-hpaj5-bbdfd08a-bf8c-4f3c-b1ad-e75cab5b6b4d.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 10
+          "quantity": 8
         },
         {
           "productId": "custom-1796225119191",
@@ -27551,7 +27541,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225136097-n5fh0-A5B8F086-F306-4654-8C36-89E3320753C4.png",
           "unitPrice": 450,
           "stock": 99,
-          "quantity": 5
+          "quantity": 4
         },
         {
           "productId": "custom-1795598439788",
@@ -27592,6 +27582,16 @@
           "unitPrice": 390,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795597872103",
+          "slug": "isikli-oturan-sevgili-love-yazili-biblo",
+          "sku": "ENS-X4UV",
+          "name": "ışıklı oturan sevgili love yazılı biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795597845607-hpaj5-bbdfd08a-bf8c-4f3c-b1ad-e75cab5b6b4d.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 10
         }
       ]
     },
