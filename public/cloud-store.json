@@ -450,22 +450,22 @@
   ],
   "products": [
     {
-      "id": "custom-1798294428470",
-      "sku": "ENS-ZXDO",
-      "slug": "ahsap-dekorlu-kum-saati-4",
-      "name": "ahşap dekorlu kum saati 4",
-      "shortName": "ahşap dekorlu kum saati 4",
+      "id": "custom-1798294384959",
+      "sku": "ENS-LPSP",
+      "slug": "ahsap-dekorlu-kum-saati3",
+      "name": "ahşap dekorlu kum saati3",
+      "shortName": "ahşap dekorlu kum saati3",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
       "price": 275,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294412677-bro5n-IMG_1411.webp",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294368690-jsop1-IMG_1412.jpeg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294412677-bro5n-IMG_1411.webp"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294368690-jsop1-IMG_1412.jpeg"
       ],
-      "imageAlt": "ahşap dekorlu kum saati 4 (ENS-ZXDO)",
+      "imageAlt": "ahşap dekorlu kum saati3 (ENS-LPSP)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798294787157,
+  "updatedAt": 1798294788440,
   "members": [
     {
       "id": "bayi-1798292816907",
