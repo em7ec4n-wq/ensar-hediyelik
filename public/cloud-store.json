@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798273843249,
+  "updatedAt": 1798273851901,
   "members": [
     {
       "id": "bayi-1798273687760",
@@ -27310,6 +27310,16 @@
           "sku": "ENS-32875",
           "name": "Şapkalı civciv peluş pembe 27 cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795428593949-ty4pe-IMG_4502.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 25
+        },
+        {
+          "productId": "custom-1795428731782",
+          "slug": "sapkali-civciv-pelus-mavi-27-cm-ens-31782",
+          "sku": "ENS-31782",
+          "name": "Şapkalı civciv peluş mavi 27 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795428698524-r3uxj-IMG_4503.jpeg",
           "unitPrice": 335,
           "stock": 99,
           "quantity": 25
