@@ -450,22 +450,22 @@
   ],
   "products": [
     {
-      "id": "custom-1798294524662",
-      "sku": "ENS-9UON",
-      "slug": "lux-saatli-balans-denge-top",
-      "name": "lüx saatli balans denge top",
-      "shortName": "lüx saatli balans denge top",
+      "id": "custom-1798294464764",
+      "sku": "ENS-933O",
+      "slug": "ahsap-dekorlu-kum-saati-7",
+      "name": "ahşap dekorlu kum saati 7",
+      "shortName": "ahşap dekorlu kum saati 7",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 650,
+      "price": 275,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294503591-eyosx-IMG_1408.jpeg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294448093-pec06-IMG_1410.webp",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294503591-eyosx-IMG_1408.jpeg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294448093-pec06-IMG_1410.webp"
       ],
-      "imageAlt": "lüx saatli balans denge top (ENS-9UON)",
+      "imageAlt": "ahşap dekorlu kum saati 7 (ENS-933O)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798294783807,
+  "updatedAt": 1798294785240,
   "members": [
     {
       "id": "bayi-1798292816907",
