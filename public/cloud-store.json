@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798274104168,
+  "updatedAt": 1798274154885,
   "members": [
     {
       "id": "bayi-1798273687760",
@@ -27366,6 +27366,17 @@
           "unitPrice": 220,
           "stock": 99,
           "quantity": 100
+        },
+        {
+          "productId": "custom-1795801141149",
+          "slug": "sevgili-isikli-biplo",
+          "sku": "ENS-HB9M",
+          "name": "sevgili ışıklı biplo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795801131979-b7nyh-AEE67740-E6D7-4D58-96C5-B5EF5DF8219B.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 50,
+          "note": "karışık"
         }
       ]
     },
