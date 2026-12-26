@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798273851901,
+  "updatedAt": 1798273902969,
   "members": [
     {
       "id": "bayi-1798273687760",
@@ -27323,6 +27323,17 @@
           "unitPrice": 335,
           "stock": 99,
           "quantity": 25
+        },
+        {
+          "productId": "custom-1795531071454",
+          "slug": "mini-atli-karinca",
+          "sku": "ENS-B461",
+          "name": "Mini atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531065006-dtwy6-98FD5071-F715-4BC4-AFFF-0BDADA5836A7.png",
+          "unitPrice": 150,
+          "stock": 99,
+          "quantity": 100,
+          "note": "pembe"
         }
       ]
     },
