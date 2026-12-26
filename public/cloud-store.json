@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798286682804,
+  "updatedAt": 1798286689121,
   "members": [
     {
       "id": "bayi-1798280286187",
@@ -27500,7 +27500,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
           "unitPrice": 100,
           "stock": 99,
-          "quantity": 8
+          "quantity": 6
         },
         {
           "productId": "custom-1796225119191",
