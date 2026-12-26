@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798273689182,
+  "updatedAt": 1798273810023,
   "members": [
     {
       "id": "bayi-1798273687760",
@@ -27281,7 +27281,30 @@
       "phone": "5367839664",
       "city": "",
       "password": "Leylam0504.",
-      "createdAt": "26.12.2026"
+      "createdAt": "26.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795531903216",
+          "slug": "mantar-lamba",
+          "sku": "006",
+          "name": "Mantar lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531889367-dabd3-IMG_9390.png",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 100,
+          "note": "gold"
+        },
+        {
+          "productId": "custom-1795793793232",
+          "slug": "isikli-minik-civciv",
+          "sku": "ENS-YT9M",
+          "name": "ışıklı minik civciv",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793759612-psg1t-IMG_4912.webp",
+          "unitPrice": 55,
+          "stock": 99,
+          "quantity": 100
+        }
+      ]
     },
     {
       "id": "bayi-1798234844182",
