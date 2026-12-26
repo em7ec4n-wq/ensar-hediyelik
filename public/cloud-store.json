@@ -27272,16 +27272,15 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798277338008,
+  "updatedAt": 1798277476081,
   "members": [
     {
-      "id": "bayi-1798277337773",
-      "companyName": "PERİKIZI BİJUTERİ",
-      "contactName": "İRFAN YÜCEL",
-      "phone": "05324842211",
-      "email": "",
-      "city": "Malatya",
-      "password": "1470irfan",
+      "id": "bayi-1798277475328",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05544087795",
+      "city": "",
+      "password": "Ebru1234",
       "createdAt": "26.12.2026"
     },
     {
