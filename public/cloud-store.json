@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798276014989,
+  "updatedAt": 1798276646526,
   "members": [
     {
       "id": "bayi-1798276014526",
@@ -28119,7 +28119,79 @@
       "phone": "05416966165",
       "city": "",
       "password": "takılove61",
-      "createdAt": "23.12.2026"
+      "createdAt": "23.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795792842975",
+          "slug": "365-gun-ask-sozleri",
+          "sku": "ENS-3SQI",
+          "name": "365 gün aşk sözleri",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792827991-byemg-IMG_9798.jpeg",
+          "unitPrice": 45,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795945547767",
+          "slug": "denge-balansii-toplu",
+          "sku": "ENS-N37K",
+          "name": "denge balansıı toplu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945532117-2av3o-IMG_4993.webp",
+          "unitPrice": 125,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795945395298",
+          "slug": "gold-denge-balansi-2",
+          "sku": "ENS-S1YH",
+          "name": "gold denge balansı 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945382449-2ceod-IMG_4991.webp",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795885024029",
+          "slug": "aynali-denge-balans-topu-kck",
+          "sku": "ENS-NMD5",
+          "name": "aynalı denge balans topu kçk",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795885001410-9sfew-IMG_4960.webp",
+          "unitPrice": 175,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795884785201",
+          "slug": "isikli-denge-balans-topu-orta",
+          "sku": "ENS-99IH",
+          "name": "ışıklı denge balans topu orta",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884750056-jggob-IMG_4954.webp",
+          "unitPrice": 240,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795615469104",
+          "slug": "isikli-cicek-buketi-2",
+          "sku": "ENS-24L6",
+          "name": "ışıklı çiçek buketi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615444118-0u083-6d5ee5c5-979c-4e36-a0c7-3ffd4af87cbe.jpeg",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795531071454",
+          "slug": "mini-atli-karinca",
+          "sku": "ENS-B461",
+          "name": "Mini atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531065006-dtwy6-98FD5071-F715-4BC4-AFFF-0BDADA5836A7.png",
+          "unitPrice": 150,
+          "stock": 99,
+          "quantity": 10
+        }
+      ]
     },
     {
       "id": "bayi-1798040373966",
