@@ -27272,7 +27272,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798274202687,
+  "updatedAt": 1798274308949,
   "members": [
     {
       "id": "bayi-1798273687760",
@@ -27387,6 +27387,17 @@
           "unitPrice": 65,
           "stock": 99,
           "quantity": 100
+        },
+        {
+          "productId": "custom-1795793546694",
+          "slug": "3-lu-kalp-kutu",
+          "sku": "ENS-FNME",
+          "name": "3 lü kalp kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793532880-rjj89-IMG_9806.webp",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 100,
+          "note": "kırmızı"
         }
       ]
     },
