@@ -450,22 +450,22 @@
   ],
   "products": [
     {
-      "id": "custom-1798294629161",
-      "sku": "ENS-ODCM",
-      "slug": "ital-kasikli-kupa-bardak",
-      "name": "ital kaşıklı kupa bardak",
-      "shortName": "ital kaşıklı kupa bardak",
+      "id": "custom-1798294524662",
+      "sku": "ENS-9UON",
+      "slug": "lux-saatli-balans-denge-top",
+      "name": "lüx saatli balans denge top",
+      "shortName": "lüx saatli balans denge top",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 275,
+      "price": 650,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294610138-952rc-IMG_1417.jpeg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294503591-eyosx-IMG_1408.jpeg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294610138-952rc-IMG_1417.jpeg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294503591-eyosx-IMG_1408.jpeg"
       ],
-      "imageAlt": "ital kaşıklı kupa bardak (ENS-ODCM)",
+      "imageAlt": "lüx saatli balans denge top (ENS-9UON)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798294782141,
+  "updatedAt": 1798294783807,
   "members": [
     {
       "id": "bayi-1798292816907",
