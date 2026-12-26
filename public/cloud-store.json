@@ -27272,8 +27272,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798277476081,
+  "updatedAt": 1798280286307,
   "members": [
+    {
+      "id": "bayi-1798280286187",
+      "companyName": "Deli Tavşan",
+      "contactName": "Sertaç Taşdelen",
+      "phone": "5414046173",
+      "email": "",
+      "city": "Ankara/Çankaya",
+      "password": "3723853232Ad..",
+      "createdAt": "26.12.2026"
+    },
     {
       "id": "bayi-1798277475328",
       "companyName": "Toptan Bayi",
