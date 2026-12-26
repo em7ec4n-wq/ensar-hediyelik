@@ -450,22 +450,22 @@
   ],
   "products": [
     {
-      "id": "custom-1798294757781",
-      "sku": "ENS-1ML7",
-      "slug": "retro-orta-boy-deri-defter",
-      "name": "retro orta boy deri defter",
-      "shortName": "retro orta boy deri defter",
+      "id": "custom-1798294672091",
+      "sku": "ENS-OTHR",
+      "slug": "ital-lux-kasikli-kupa",
+      "name": "ital lüx kaşıklı kupa",
+      "shortName": "ital lüx kaşıklı kupa",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [],
       "description": "",
-      "price": 175,
+      "price": 275,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294738108-86jbi-IMG_1418.webp",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294653666-kavnh-IMG_1415.jpeg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294738108-86jbi-IMG_1418.webp"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798294653666-kavnh-IMG_1415.jpeg"
       ],
-      "imageAlt": "retro orta boy deri defter (ENS-1ML7)",
+      "imageAlt": "ital lüx kaşıklı kupa (ENS-OTHR)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798294778594,
+  "updatedAt": 1798294780596,
   "members": [
     {
       "id": "bayi-1798292816907",
