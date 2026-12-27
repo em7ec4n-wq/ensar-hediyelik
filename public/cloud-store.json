@@ -27420,16 +27420,15 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798366050711,
+  "updatedAt": 1798366119269,
   "members": [
     {
-      "id": "bayi-1798366050460",
-      "companyName": "Nur Çiçek hediyelik",
-      "contactName": "Ayşenur Çaltı",
-      "phone": "5415346615",
-      "email": "",
-      "city": "Sivas Divriği",
-      "password": "586477Senay#*",
+      "id": "bayi-1798366118997",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5077473539",
+      "city": "",
+      "password": "12345",
       "createdAt": "27.12.2026"
     },
     {
