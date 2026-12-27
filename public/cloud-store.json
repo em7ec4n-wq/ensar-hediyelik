@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798411323961,
+  "updatedAt": 1798411342911,
   "members": [
     {
       "id": "bayi-1798391517814",
@@ -27568,16 +27568,6 @@
           "note": "Kırmızı"
         },
         {
-          "productId": "custom-1796225153727",
-          "slug": "lux-saatli-set",
-          "sku": "ENS-ZRME",
-          "name": "lüx saatli set",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225136097-n5fh0-A5B8F086-F306-4654-8C36-89E3320753C4.png",
-          "unitPrice": 450,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
           "productId": "custom-1796401748738",
           "slug": "lux-cantali-kolye-yuzuk-kutu",
           "sku": "ENS-LV0B",
@@ -27616,7 +27606,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793532880-rjj89-IMG_9806.webp",
           "unitPrice": 190,
           "stock": 99,
-          "quantity": 500
+          "quantity": 99
         },
         {
           "productId": "custom-1795531903216",
