@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798411321646,
+  "updatedAt": 1798411323447,
   "members": [
     {
       "id": "bayi-1798391517814",
@@ -27566,16 +27566,6 @@
           "stock": 99,
           "quantity": 99,
           "note": "Kırmızı"
-        },
-        {
-          "productId": "custom-1796225119191",
-          "slug": "lux-kolye-set",
-          "sku": "ENS-3DSB",
-          "name": "lüx kolye set",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796225049987-tsnjf-EA6C35FB-3162-4D26-8AB8-5FC3CD6B936F.png",
-          "unitPrice": 450,
-          "stock": 99,
-          "quantity": 1
         },
         {
           "productId": "custom-1796319069038",
