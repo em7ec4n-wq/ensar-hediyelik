@@ -27420,8 +27420,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798359839467,
+  "updatedAt": 1798366050711,
   "members": [
+    {
+      "id": "bayi-1798366050460",
+      "companyName": "Nur Çiçek hediyelik",
+      "contactName": "Ayşenur Çaltı",
+      "phone": "5415346615",
+      "email": "",
+      "city": "Sivas Divriği",
+      "password": "586477Senay#*",
+      "createdAt": "27.12.2026"
+    },
     {
       "id": "bayi-1798359839170",
       "companyName": "Uzx aksesuar",
