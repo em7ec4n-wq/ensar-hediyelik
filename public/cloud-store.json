@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798500074315,
+  "updatedAt": 1798500089285,
   "members": [
     {
       "id": "bayi-1798483877802",
@@ -27574,6 +27574,16 @@
           "name": "taraftar kupa koli 60 adetli",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793434254-vdtb2-8623e982-c0a8-4f1f-8fb0-bcf6f69b2020.jpeg",
           "unitPrice": 5400,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793340654",
+          "slug": "yazili-kupa-bardak-koli-60-adetli",
+          "sku": "ENS-FGWA",
+          "name": "yazılı kupa bardak koli 60 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793310713-c33pa-281c81fa-9394-49a1-a762-1a9634882223.jpeg",
+          "unitPrice": 3900,
           "stock": 99,
           "quantity": 1
         }
