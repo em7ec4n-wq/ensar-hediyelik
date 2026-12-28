@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798486259667,
+  "updatedAt": 1798486266444,
   "members": [
     {
       "id": "bayi-1798483877802",
@@ -30726,16 +30726,6 @@
           "unitPrice": 560,
           "stock": 99,
           "quantity": 3
-        },
-        {
-          "productId": "custom-1795796418120",
-          "slug": "uyku-arladasi",
-          "sku": "ENS-KNZ8",
-          "name": "uyku arladaşı",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796401793-6geby-C37E745C-83D4-41AD-9AEC-4A7F5BE4D67A.png",
-          "unitPrice": 375,
-          "stock": 99,
-          "quantity": 5
         }
       ]
     },
