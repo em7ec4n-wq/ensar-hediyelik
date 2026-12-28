@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798426262641,
+  "updatedAt": 1798450536469,
   "members": [
     {
       "id": "bayi-1798426261291",
@@ -33713,6 +33713,16 @@
       "password": "SELAM12345",
       "createdAt": "27.11.2026",
       "cart": [
+        {
+          "productId": "custom-1795698112886",
+          "slug": "dekoratif-kartal-saatli-biblo",
+          "sku": "ENS-VI21",
+          "name": "dekoratif kartal saatli biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795698084119-0pw86-IMG_4849.webp",
+          "unitPrice": 615,
+          "stock": 99,
+          "quantity": 4
+        },
         {
           "productId": "custom-1795598331903",
           "slug": "isikli-ask-gemisi-sevgili-temali-biblo",
