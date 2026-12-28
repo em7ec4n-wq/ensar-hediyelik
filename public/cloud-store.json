@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798486606201,
+  "updatedAt": 1798500074315,
   "members": [
     {
       "id": "bayi-1798483877802",
@@ -27525,7 +27525,59 @@
       "phone": "05344632771",
       "city": "",
       "password": "",
-      "createdAt": "27.12.2026"
+      "createdAt": "27.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1796390762515",
+          "slug": "mini-kar-kure-paket-12-li",
+          "sku": "ENS-RS2I",
+          "name": "mini kar küre paket 12 li",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796390732683-0up86-image.jpg",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795614755411",
+          "slug": "yuzuk-kutusu",
+          "sku": "ENS-H56H",
+          "name": "yüzük kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795614702123-rg4f6-b08796e8-ddc2-4855-bd64-a9597d3a30ef.jpeg",
+          "unitPrice": 350,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795793546694",
+          "slug": "3-lu-kalp-kutu",
+          "sku": "ENS-FNME",
+          "name": "3 lü kalp kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793532880-rjj89-IMG_9806.webp",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793178247",
+          "slug": "10-lu-kalp-kutu",
+          "sku": "ENS-0KIY",
+          "name": "10 lu kalp kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793160781-9ojtb-IMG_9800.jpeg",
+          "unitPrice": 850,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793466656",
+          "slug": "taraftar-kupa-koli-60-adetli",
+          "sku": "ENS-XKUX",
+          "name": "taraftar kupa koli 60 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793434254-vdtb2-8623e982-c0a8-4f1f-8fb0-bcf6f69b2020.jpeg",
+          "unitPrice": 5400,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1798323948150",
