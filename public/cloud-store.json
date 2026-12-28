@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798500213300,
+  "updatedAt": 1798500222508,
   "members": [
     {
       "id": "bayi-1798483877802",
@@ -27656,6 +27656,16 @@
           "unitPrice": 290,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1796315029792",
+          "slug": "erkek-saat-set2",
+          "sku": "ENS-YELH",
+          "name": "erkek saat set2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796315017649-61ytd-40DF3D5A-24C0-4E63-AB7B-55EE788AC819.png",
+          "unitPrice": 290,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
