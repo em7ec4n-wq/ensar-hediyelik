@@ -27420,8 +27420,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798477565961,
+  "updatedAt": 1798479606011,
   "members": [
+    {
+      "id": "bayi-1798479605143",
+      "companyName": "KOHUM",
+      "contactName": "EROL AYDIN",
+      "phone": "5367158766",
+      "email": "",
+      "city": "İSTANBUL/ATAŞEHİR",
+      "password": "SİFREM29",
+      "createdAt": "28.12.2026"
+    },
     {
       "id": "bayi-1798477564672",
       "companyName": "Kelebek annesinin peluşları",
