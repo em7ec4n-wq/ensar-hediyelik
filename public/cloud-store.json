@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798500240893,
+  "updatedAt": 1798500250407,
   "members": [
     {
       "id": "bayi-1798483877802",
@@ -27686,6 +27686,16 @@
           "unitPrice": 390,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1796314261955",
+          "slug": "erkek-cuzdanli-set2",
+          "sku": "ENS-HCS2",
+          "name": "erkek cüzdanlı set2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314252188-dvxsz-7741C7B3-7F48-4020-A2CC-436F8C2F6CA6.png",
+          "unitPrice": 390,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
