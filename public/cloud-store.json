@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798486256418,
+  "updatedAt": 1798486259667,
   "members": [
     {
       "id": "bayi-1798483877802",
@@ -30707,56 +30707,6 @@
       "password": "23122011fA",
       "createdAt": "06.12.2026",
       "cart": [
-        {
-          "productId": "yilbasi-6169-01",
-          "slug": "yilbasi-agac-susu-6169-01",
-          "sku": "6169-01",
-          "name": "Yılbaşı Ağaç Süsü",
-          "image": "/ensar-yilbasi/gorseller/agac-susleri/6169-01-01.webp",
-          "unitPrice": 66,
-          "stock": 999,
-          "quantity": 5
-        },
-        {
-          "productId": "yilbasi-6169-03",
-          "slug": "yilbasi-agac-susu-6169-03",
-          "sku": "6169-03",
-          "name": "Yılbaşı Ağaç Süsü",
-          "image": "/ensar-yilbasi/gorseller/agac-susleri/6169-03-01.webp",
-          "unitPrice": 89,
-          "stock": 999,
-          "quantity": 5
-        },
-        {
-          "productId": "yilbasi-6169-05",
-          "slug": "yilbasi-agac-susu-6169-05",
-          "sku": "6169-05",
-          "name": "Yılbaşı Ağaç Süsü",
-          "image": "/ensar-yilbasi/gorseller/agac-susleri/6169-05-01.webp",
-          "unitPrice": 160,
-          "stock": 999,
-          "quantity": 5
-        },
-        {
-          "productId": "yilbasi-6169-09",
-          "slug": "yilbasi-agac-susu-6169-09",
-          "sku": "6169-09",
-          "name": "Yılbaşı Ağaç Süsü",
-          "image": "/ensar-yilbasi/gorseller/agac-susleri/6169-09-01.webp",
-          "unitPrice": 135,
-          "stock": 999,
-          "quantity": 5
-        },
-        {
-          "productId": "yilbasi-6169-14",
-          "slug": "yilbasi-agac-susu-6169-14",
-          "sku": "6169-14",
-          "name": "Yılbaşı Ağaç Süsü",
-          "image": "/ensar-yilbasi/gorseller/agac-susleri/6169-14-01.webp",
-          "unitPrice": 215,
-          "stock": 999,
-          "quantity": 5
-        },
         {
           "productId": "custom-1795467485944",
           "slug": "isikli-sesli-uyku-arkadasim-pelus-ayicik-kahverengi-30-cm",
