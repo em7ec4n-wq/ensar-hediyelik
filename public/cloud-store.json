@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798486345565,
+  "updatedAt": 1798486411845,
   "members": [
     {
       "id": "bayi-1798483877802",
@@ -30746,6 +30746,16 @@
           "unitPrice": 250,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1796398205687",
+          "slug": "perde",
+          "sku": "ENS-37XE",
+          "name": "peri led",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398240561-mo1xp-1df5394f-5ece-4ed9-863c-c1ad66b48b06.jpeg",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 5
         }
       ]
     },
