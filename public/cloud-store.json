@@ -27420,8 +27420,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798450747203,
+  "updatedAt": 1798465871413,
   "members": [
+    {
+      "id": "bayi-1798465870828",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "05512465594",
+      "city": "",
+      "password": "",
+      "createdAt": "28.12.2026"
+    },
     {
       "id": "bayi-1798426261291",
       "companyName": "Mevakids",
