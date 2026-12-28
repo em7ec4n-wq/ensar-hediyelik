@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798486411845,
+  "updatedAt": 1798486596078,
   "members": [
     {
       "id": "bayi-1798483877802",
@@ -30756,6 +30756,16 @@
           "unitPrice": 200,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1795789703116",
+          "slug": "selale-5",
+          "sku": "ENS-KMSA",
+          "name": "şelale 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795789685397-3lcnv-IMG_9778.jpeg",
+          "unitPrice": 490,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
