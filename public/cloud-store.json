@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798567552258,
+  "updatedAt": 1798567609361,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -33776,6 +33776,16 @@
           "name": "kar sokak lamba4",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png",
           "unitPrice": 250,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1796398003213",
+          "slug": "led-isik-perde",
+          "sku": "ENS-LZYY",
+          "name": "led ışık perde",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397884138-2vinv-4049b61e-0160-4f2c-b7ec-10a7da1b0231.jpeg",
+          "unitPrice": 300,
           "stock": 99,
           "quantity": 1
         }
