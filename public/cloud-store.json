@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798564315586,
+  "updatedAt": 1798564399358,
   "members": [
     {
       "id": "bayi-1798550041824",
@@ -29020,6 +29020,16 @@
           "unitPrice": 900,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795467934126",
+          "slug": "asorti-welsoft-kutulu-oturan-pelus-ayicil",
+          "sku": "ENS-QVSX",
+          "name": "Asorti welsoft kutulu oturan peluş ayıcıl",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795467911420-ztptu-IMG_4577.jpeg",
+          "unitPrice": 305,
+          "stock": 99,
+          "quantity": 6
         }
       ]
     },
