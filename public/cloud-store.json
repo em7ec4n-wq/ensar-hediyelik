@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798569896373,
+  "updatedAt": 1798570155113,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -31009,6 +31009,17 @@
           "stock": 99,
           "quantity": 1,
           "note": "Mavi"
+        },
+        {
+          "productId": "custom-1795774326817",
+          "slug": "isikli-sulu-gitar-biblo",
+          "sku": "ENS-JOX7",
+          "name": "ışıklı sulu gitar biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795774286369-hwc7e-IMG_4869.webp",
+          "unitPrice": 165,
+          "stock": 99,
+          "quantity": 2,
+          "note": "Mor yeşil"
         }
       ]
     },
