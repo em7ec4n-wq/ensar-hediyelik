@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798564488179,
+  "updatedAt": 1798564510250,
   "members": [
     {
       "id": "bayi-1798550041824",
@@ -29068,6 +29068,16 @@
           "name": "Büyük boy metal  çalar saat",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692102749-ffyik-ec8a399b-322d-4949-828d-15d3f1ca319c.jpeg",
           "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795692509356",
+          "slug": "kucuk-boy-calar-saat-2",
+          "sku": "ENS-K26E",
+          "name": "Küçük boy çalar saat 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692499828-87b99-e5832175-3af4-4cdb-bff2-709fe574b6c5.jpeg",
+          "unitPrice": 225,
           "stock": 99,
           "quantity": 2
         }
