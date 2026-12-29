@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798567322453,
+  "updatedAt": 1798567367354,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -33758,16 +33758,6 @@
           "unitPrice": 100,
           "stock": 99,
           "quantity": 6
-        },
-        {
-          "productId": "custom-1796047618588",
-          "slug": "yb-anahtarlik-paket-12-li",
-          "sku": "ENS-8EHY",
-          "name": "yb anahtarlık  paket 12 li",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047591715-id9rv-IMG_9920.jpeg",
-          "unitPrice": 324,
-          "stock": 99,
-          "quantity": 1
         },
         {
           "productId": "custom-1795793340654",
