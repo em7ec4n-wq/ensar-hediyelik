@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798565114709,
+  "updatedAt": 1798565119833,
   "members": [
     {
       "id": "bayi-1798550041824",
@@ -29167,6 +29167,16 @@
           "sku": "ENS-AW8V",
           "name": "çocuk mas lamba",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397317990-yw2k1-IMG_0410.jpeg",
+          "unitPrice": 145,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796397275527",
+          "slug": "cocuk-masa-lamba",
+          "sku": "ENS-RBIT",
+          "name": "çocuk masa lamba",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397261985-shozg-IMG_0411.jpeg",
           "unitPrice": 145,
           "stock": 99,
           "quantity": 2
