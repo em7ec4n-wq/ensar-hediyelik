@@ -27518,8 +27518,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798565145585,
+  "updatedAt": 1798565264726,
   "members": [
+    {
+      "id": "bayi-1798565264395",
+      "companyName": "Yusufoğlu ticaret",
+      "contactName": "abdulkadir öcal",
+      "phone": "05063438289",
+      "email": "",
+      "city": "Kayseri",
+      "password": "Tcdd2007.",
+      "createdAt": "29.12.2026"
+    },
     {
       "id": "bayi-1798550041824",
       "companyName": "İnci hediyelik eşya",
@@ -29109,7 +29119,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397290006-5lpnb-IMG_0413.jpeg",
           "unitPrice": 185,
           "stock": 99,
-          "quantity": 2
+          "quantity": 1
         },
         {
           "productId": "custom-1796400339727",
@@ -29148,46 +29158,6 @@
           "name": "Işıklı Star master",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
           "unitPrice": 185,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795884976019",
-          "slug": "aynali-denge-balans-topu-orta",
-          "sku": "ENS-OAMI",
-          "name": "aynalı denge balans topu orta",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884934947-f6jim-IMG_4960.webp",
-          "unitPrice": 225,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1796397331698",
-          "slug": "cocuk-mas-lamba",
-          "sku": "ENS-AW8V",
-          "name": "çocuk mas lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397317990-yw2k1-IMG_0410.jpeg",
-          "unitPrice": 145,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1796397275527",
-          "slug": "cocuk-masa-lamba",
-          "sku": "ENS-RBIT",
-          "name": "çocuk masa lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796397261985-shozg-IMG_0411.jpeg",
-          "unitPrice": 145,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1797426623979",
-          "slug": "kucuk-boy-dijital-saat",
-          "sku": "ENS-7720",
-          "name": "küçük boy dijital saat",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426612515-w28fn-11C7328A-6BA9-474D-8413-4B14D72F83B2.png",
-          "unitPrice": 200,
           "stock": 99,
           "quantity": 3
         }
