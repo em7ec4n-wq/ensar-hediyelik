@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798567787583,
+  "updatedAt": 1798567917640,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -33826,6 +33826,16 @@
           "name": "Denge balansı pilli 9",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795945176079-07io8-IMG_4973.webp",
           "unitPrice": 240,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795792622766",
+          "slug": "kalemlikli-sulu-biblo",
+          "sku": "ENS-M50U",
+          "name": "kalemlikli sulu biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792596532-g7xap-IMG_4905.webp",
+          "unitPrice": 145,
           "stock": 99,
           "quantity": 1
         }
