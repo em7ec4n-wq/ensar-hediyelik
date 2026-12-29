@@ -27518,8 +27518,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798546267992,
+  "updatedAt": 1798550042264,
   "members": [
+    {
+      "id": "bayi-1798550041824",
+      "companyName": "İnci hediyelik eşya",
+      "contactName": "Özge ergün",
+      "phone": "05053671993",
+      "email": "",
+      "city": "Aydın",
+      "password": "Umutcan.09",
+      "createdAt": "29.12.2026"
+    },
     {
       "id": "bayi-1798546267560",
       "companyName": "Kutucamstasarım",
