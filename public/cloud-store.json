@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798570493262,
+  "updatedAt": 1798570519479,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -31080,6 +31080,16 @@
           "unitPrice": 65,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795794793298",
+          "slug": "isikli-silikon-biblo-3",
+          "sku": "ENS-2P7E",
+          "name": "ışıklı silikon biblo 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794775343-vflzi-IMG_4929.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
