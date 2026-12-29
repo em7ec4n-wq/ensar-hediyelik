@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798564802980,
+  "updatedAt": 1798564870697,
   "members": [
     {
       "id": "bayi-1798550041824",
@@ -29120,6 +29120,16 @@
           "unitPrice": 350,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795800757579",
+          "slug": "isikli-fanus-kux",
+          "sku": "ENS-SKLB",
+          "name": "ışıklı fanus küx",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795800746013-5xt24-ADA55220-FE0A-4C7D-987C-A6B0CE1D7137.png",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
