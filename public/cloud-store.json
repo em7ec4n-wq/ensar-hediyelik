@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798565119833,
+  "updatedAt": 1798565145585,
   "members": [
     {
       "id": "bayi-1798550041824",
@@ -29180,6 +29180,16 @@
           "unitPrice": 145,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1797426623979",
+          "slug": "kucuk-boy-dijital-saat",
+          "sku": "ENS-7720",
+          "name": "küçük boy dijital saat",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797426612515-w28fn-11C7328A-6BA9-474D-8413-4B14D72F83B2.png",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 3
         }
       ]
     },
