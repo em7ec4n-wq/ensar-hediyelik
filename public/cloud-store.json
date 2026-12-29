@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798570358402,
+  "updatedAt": 1798570464403,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -31048,6 +31048,16 @@
           "name": "kar sokak lamba4",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png",
           "unitPrice": 250,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795793905671",
+          "slug": "pls-isikli-lamba-2",
+          "sku": "ENS-2U9S",
+          "name": "pls ışıklı lamba 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793885712-d40qc-IMG_4915.webp",
+          "unitPrice": 55,
           "stock": 99,
           "quantity": 1
         }
