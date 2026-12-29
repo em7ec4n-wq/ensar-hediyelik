@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798567977182,
+  "updatedAt": 1798568004049,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -33846,6 +33846,16 @@
           "name": "ışıklı kalpli sulu biblo",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795792348953-x8xrq-IMG_4903.webp",
           "unitPrice": 165,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795793905671",
+          "slug": "pls-isikli-lamba-2",
+          "sku": "ENS-2U9S",
+          "name": "pls ışıklı lamba 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793885712-d40qc-IMG_4915.webp",
+          "unitPrice": 55,
           "stock": 99,
           "quantity": 2
         }
