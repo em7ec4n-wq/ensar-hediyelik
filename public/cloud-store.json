@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798568046382,
+  "updatedAt": 1798569601858,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -30956,7 +30956,19 @@
       "phone": "05432430045",
       "city": "",
       "password": "sametsemih",
-      "createdAt": "08.12.2026"
+      "createdAt": "08.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1796047487923",
+          "slug": "sevimli-panda-gece-lambasi-renk-degisir",
+          "sku": "ENS-Z4Q3",
+          "name": "sevimli panda gece lambası renk değişir",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796047455521-7pnti-IMG_9914.jpeg",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1796745024554",
