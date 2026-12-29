@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798570477077,
+  "updatedAt": 1798570493262,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -31067,6 +31067,16 @@
           "sku": "ENS-W3S6",
           "name": "pls ışıklı panda",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793857734-ln24k-IMG_4914.webp",
+          "unitPrice": 65,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795794005326",
+          "slug": "pla-isikli-lamba-5",
+          "sku": "ENS-CU73",
+          "name": "pla ışıklı lamba 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793990403-pow90-IMG_4918.webp",
           "unitPrice": 65,
           "stock": 99,
           "quantity": 1
