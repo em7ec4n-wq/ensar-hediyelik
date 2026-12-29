@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798570277875,
+  "updatedAt": 1798570358402,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -31038,6 +31038,16 @@
           "name": "sevimli renk değişen slikon lamba3",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283664641-2i69y-IMG_0873.jpeg",
           "unitPrice": 300,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1797285980588",
+          "slug": "kar-sokak-lamba4",
+          "sku": "ENS-TI0L",
+          "name": "kar sokak lamba4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285966664-1tu4r-501D5C85-83CE-4490-A5F2-6C536B090B30.png",
+          "unitPrice": 250,
           "stock": 99,
           "quantity": 1
         }
