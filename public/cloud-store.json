@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798535664004,
+  "updatedAt": 1798538880160,
   "members": [
     {
       "id": "bayi-1798535663693",
@@ -27440,7 +27440,19 @@
       "email": "",
       "city": "Mardin kızıltepe",
       "password": "Yaseminakman47",
-      "createdAt": "29.12.2026"
+      "createdAt": "29.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1795629175993",
+          "slug": "buyuk-boy-kar-kuresi-7",
+          "sku": "ENS-DQVS",
+          "name": "büyük boy kar küresi 7",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629161900-tytge-c5d06909-7210-4bcc-bd7d-1a3a0dabda59.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 4
+        }
+      ]
     },
     {
       "id": "bayi-1798483877802",
