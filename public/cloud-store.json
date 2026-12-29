@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798566807226,
+  "updatedAt": 1798567319318,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -33737,7 +33737,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795464162281-z4ui5-IMG_9077.jpeg",
           "unitPrice": 45,
           "stock": 99,
-          "quantity": 2
+          "quantity": 3
         },
         {
           "productId": "custom-1795458156456",
