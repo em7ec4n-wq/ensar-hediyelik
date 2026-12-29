@@ -27420,7 +27420,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798538926217,
+  "updatedAt": 1798538978394,
   "members": [
     {
       "id": "bayi-1798535663693",
@@ -27460,6 +27460,17 @@
           "name": "büyük boy kar küre 2",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708949300-2z4jg-36D87638-872E-4388-9D9C-B735757FAC4C.png",
           "unitPrice": 275,
+          "stock": 99,
+          "quantity": 4,
+          "note": "Karışık gönderilsin"
+        },
+        {
+          "productId": "custom-1795600261205",
+          "slug": "orta-boy-sevgili-kar-kuresi",
+          "sku": "ENS-NGUJ",
+          "name": "orta boy sevgili kar küresi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
+          "unitPrice": 190,
           "stock": 99,
           "quantity": 4,
           "note": "Karışık gönderilsin"
