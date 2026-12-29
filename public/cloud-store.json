@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798564519444,
+  "updatedAt": 1798564577207,
   "members": [
     {
       "id": "bayi-1798550041824",
@@ -29090,6 +29090,16 @@
           "unitPrice": 225,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795682466899",
+          "slug": "star-master-masa-lambasi",
+          "sku": "ENS-HXL6",
+          "name": "star master masa lambası",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682430742-dbh3r-IMG_0763.webp",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
