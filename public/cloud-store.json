@@ -27518,8 +27518,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798543270257,
+  "updatedAt": 1798546267992,
   "members": [
+    {
+      "id": "bayi-1798546267560",
+      "companyName": "Kutucamstasarım",
+      "contactName": "Zeynep",
+      "phone": "05531558164",
+      "email": "zynpbyr.97@gmail.com",
+      "city": "Konya karatay",
+      "password": "",
+      "createdAt": "29.12.2026"
+    },
     {
       "id": "bayi-1798543268139",
       "companyName": "Ahtapot Hediyelik",
