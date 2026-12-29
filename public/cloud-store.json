@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798567660132,
+  "updatedAt": 1798567700574,
   "members": [
     {
       "id": "bayi-1798565264395",
@@ -33796,6 +33796,16 @@
           "name": "peri led",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398240561-mo1xp-1df5394f-5ece-4ed9-863c-c1ad66b48b06.jpeg",
           "unitPrice": 200,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1796400675621",
+          "slug": "donen-mumluk-4",
+          "sku": "ENS-7F7Q",
+          "name": "dönen mumluk 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400667673-a5a2g-IMG_0314.jpeg",
+          "unitPrice": 165,
           "stock": 99,
           "quantity": 1
         }
