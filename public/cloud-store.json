@@ -23627,6 +23627,104 @@
   ],
   "orders": [
     {
+      "id": "ENS-317170",
+      "createdAt": "2026-12-29T10:31:57.170Z",
+      "customerName": "YAS TASARIM",
+      "customerEmail": "",
+      "customerPhone": "05434999325",
+      "address": "Sanayi mh Halkalı cadesi Seyda Camisi Ara Sokak A-101 yanı Yas tasarım mardin kızıltepe",
+      "city": "",
+      "paymentMethod": "kredi-karti",
+      "notes": "Kredi kartı olacak",
+      "items": [
+        {
+          "productId": "custom-1795629175993",
+          "sku": "ENS-DQVS",
+          "slug": "buyuk-boy-kar-kuresi-7",
+          "name": "büyük boy kar küresi 7",
+          "note": "Karışık gönderilsin",
+          "quantity": 4,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795708510041",
+          "sku": "ENS-E50Q",
+          "slug": "buyuk-boy-kar-kure-2",
+          "name": "büyük boy kar küre 2",
+          "note": "Karışık gönderilsin",
+          "quantity": 4,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795600261205",
+          "sku": "ENS-NGUJ",
+          "slug": "orta-boy-sevgili-kar-kuresi",
+          "name": "orta boy sevgili kar küresi",
+          "note": "Karışık gönderilsin",
+          "quantity": 4,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795620159239",
+          "sku": "ENS-JUZ5",
+          "slug": "orta-boy-kar-kure-2",
+          "name": "orta boy kar küre 22",
+          "note": "Karışık gönderilsin",
+          "quantity": 4,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795628560797",
+          "sku": "ENS-L2WY",
+          "slug": "buyuk-boy-kar-kuresi",
+          "name": "büyük boy kar küresi",
+          "note": "Karışık gönderilsin",
+          "quantity": 4,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795629085108",
+          "sku": "ENS-J1QY",
+          "slug": "buyuk-boy-kar-kuresi-4",
+          "name": "büyük boy kar küresi 4",
+          "note": "Karışık gönferilsin",
+          "quantity": 4,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1795708961244",
+          "sku": "ENS-ST91",
+          "slug": "325-tl",
+          "name": "kar küresi büyük boy",
+          "note": "Karışık gönderilsin",
+          "quantity": 4,
+          "unitPrice": 275
+        },
+        {
+          "productId": "custom-1796401748738",
+          "sku": "ENS-LV0B",
+          "slug": "lux-cantali-kolye-yuzuk-kutu",
+          "name": "lüx çantalı kolye yüzük kutu",
+          "note": "Karışık",
+          "quantity": 5,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795530744812",
+          "sku": "004",
+          "slug": "isikli-buyuk-boy-atli-karinca",
+          "name": "Işıklı büyük boy atlı karınca",
+          "note": "Karışık",
+          "quantity": 5,
+          "unitPrice": 180
+        }
+      ],
+      "subtotal": 8870,
+      "shippingFee": 0,
+      "total": 8870,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-845247",
       "createdAt": "2026-12-26T12:07:25.247Z",
       "customerName": "Ahmet Hasan haşimi",
@@ -27420,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798540029694,
+  "updatedAt": 1798540317765,
   "members": [
     {
       "id": "bayi-1798535663693",
