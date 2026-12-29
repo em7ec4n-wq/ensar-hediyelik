@@ -27518,8 +27518,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798540317765,
+  "updatedAt": 1798543270257,
   "members": [
+    {
+      "id": "bayi-1798543268139",
+      "companyName": "Ahtapot Hediyelik",
+      "contactName": "Emre İnam",
+      "phone": "05466234157",
+      "email": "",
+      "city": "Zonguldak/Çaycuma",
+      "password": "2468Ahtapot",
+      "createdAt": "29.12.2026"
+    },
     {
       "id": "bayi-1798535663693",
       "companyName": "Denizhom",
