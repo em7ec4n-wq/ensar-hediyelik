@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798584799148,
+  "updatedAt": 1798616116554,
   "members": [
     {
       "id": "bayi-1798584798658",
@@ -28085,17 +28085,6 @@
       "password": "Leylam0504.",
       "createdAt": "26.12.2026",
       "cart": [
-        {
-          "productId": "custom-1795801141149",
-          "slug": "sevgili-isikli-biplo",
-          "sku": "ENS-HB9M",
-          "name": "sevgili ışıklı biplo",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795801131979-b7nyh-AEE67740-E6D7-4D58-96C5-B5EF5DF8219B.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 99,
-          "note": "Kırmızı"
-        },
         {
           "productId": "custom-1796401748738",
           "slug": "lux-cantali-kolye-yuzuk-kutu",
