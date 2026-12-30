@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798648025683,
+  "updatedAt": 1798648026900,
   "members": [
     {
       "id": "bayi-1798643518943",
@@ -28114,16 +28114,6 @@
           "stock": 99,
           "quantity": 75,
           "note": "Kırmızı, beyaz, pembe"
-        },
-        {
-          "productId": "custom-1796400303586",
-          "slug": "balerin-muzik-kutu-1",
-          "sku": "ENS-PJYX",
-          "name": "balerin müzik kutu 1",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411616978-rvnr3.jpg",
-          "unitPrice": 375,
-          "stock": 99,
-          "quantity": 50
         },
         {
           "productId": "custom-1795531903216",
