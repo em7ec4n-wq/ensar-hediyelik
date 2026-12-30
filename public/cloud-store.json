@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798643519206,
+  "updatedAt": 1798648025683,
   "members": [
     {
       "id": "bayi-1798643518943",
@@ -28114,16 +28114,6 @@
           "stock": 99,
           "quantity": 75,
           "note": "Kırmızı, beyaz, pembe"
-        },
-        {
-          "productId": "custom-1796400339727",
-          "slug": "kalp-balerin-m-kuti",
-          "sku": "ENS-1NJH",
-          "name": "kalp balerin m kutı",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796400320366-p3p0e-53d7a787-a50b-40dc-88d3-5ae530a99442.jpeg",
-          "unitPrice": 350,
-          "stock": 99,
-          "quantity": 50
         },
         {
           "productId": "custom-1796400303586",
