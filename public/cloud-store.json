@@ -23627,6 +23627,48 @@
   ],
   "orders": [
     {
+      "id": "ENS-359646",
+      "createdAt": "2026-12-30T16:49:19.646Z",
+      "customerName": "Sema Karaduman",
+      "customerEmail": "",
+      "customerPhone": "5367839664",
+      "address": "Bağlarbaşı Mah. 1. İhsaniye Caddesi No:58 Kat:2 Daire:11 Osmangazi/Bursa",
+      "city": "",
+      "paymentMethod": "havale-eft",
+      "notes": "Eft yapılacak. İçerdeki para düşülüp fark ödenecek.",
+      "items": [
+        {
+          "productId": "custom-1796401748738",
+          "sku": "ENS-LV0B",
+          "slug": "lux-cantali-kolye-yuzuk-kutu",
+          "name": "lüx çantalı kolye yüzük kutu",
+          "note": "Kırmızı, beyaz, pembe",
+          "quantity": 75,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1795428632876",
+          "sku": "ENS-32875",
+          "slug": "sapkali-civciv-pelus-pembe-27-cm-ens-32875",
+          "name": "Şapkalı civciv peluş pembe 27 cm",
+          "quantity": 25,
+          "unitPrice": 335
+        },
+        {
+          "productId": "custom-1795428731782",
+          "sku": "ENS-31782",
+          "slug": "sapkali-civciv-pelus-mavi-27-cm-ens-31782",
+          "name": "Şapkalı civciv peluş mavi 27 cm",
+          "quantity": 25,
+          "unitPrice": 335
+        }
+      ],
+      "subtotal": 31000,
+      "shippingFee": 0,
+      "total": 31000,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-317170",
       "createdAt": "2026-12-29T10:31:57.170Z",
       "customerName": "YAS TASARIM",
@@ -27518,18 +27560,8 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798649350906,
+  "updatedAt": 1798649360105,
   "members": [
-    {
-      "id": "bayi-1798649350554",
-      "companyName": "Hediyen olur",
-      "contactName": "Fatih gökmen",
-      "phone": "05070983207",
-      "email": "",
-      "city": "Kocaeli/Çayırova",
-      "password": "@me.bar.22",
-      "createdAt": "30.12.2026"
-    },
     {
       "id": "bayi-1798643518943",
       "companyName": "Toptan Bayi",
