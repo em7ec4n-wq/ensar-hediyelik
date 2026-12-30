@@ -27518,8 +27518,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798648043120,
+  "updatedAt": 1798649350906,
   "members": [
+    {
+      "id": "bayi-1798649350554",
+      "companyName": "Hediyen olur",
+      "contactName": "Fatih gökmen",
+      "phone": "05070983207",
+      "email": "",
+      "city": "Kocaeli/Çayırova",
+      "password": "@me.bar.22",
+      "createdAt": "30.12.2026"
+    },
     {
       "id": "bayi-1798643518943",
       "companyName": "Toptan Bayi",
