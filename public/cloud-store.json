@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798648026900,
+  "updatedAt": 1798648031217,
   "members": [
     {
       "id": "bayi-1798643518943",
@@ -28114,17 +28114,6 @@
           "stock": 99,
           "quantity": 75,
           "note": "Kırmızı, beyaz, pembe"
-        },
-        {
-          "productId": "custom-1795531903216",
-          "slug": "mantar-lamba",
-          "sku": "006",
-          "name": "Mantar lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531889367-dabd3-IMG_9390.png",
-          "unitPrice": 225,
-          "stock": 99,
-          "quantity": 100,
-          "note": "gold"
         },
         {
           "productId": "custom-1795793793232",
