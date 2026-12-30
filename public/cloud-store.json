@@ -27518,8 +27518,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798618136137,
+  "updatedAt": 1798643519206,
   "members": [
+    {
+      "id": "bayi-1798643518943",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5418733100",
+      "city": "",
+      "password": "",
+      "createdAt": "30.12.2026"
+    },
     {
       "id": "bayi-1798618135697",
       "companyName": "Yunus Taha Yılmaz",
