@@ -27518,7 +27518,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798648034267,
+  "updatedAt": 1798648043120,
   "members": [
     {
       "id": "bayi-1798643518943",
@@ -28134,16 +28134,6 @@
           "unitPrice": 335,
           "stock": 99,
           "quantity": 25
-        },
-        {
-          "productId": "custom-1795794078173",
-          "slug": "pls-isikli-lamba",
-          "sku": "ENS-C1N7",
-          "name": "pls ışıklı lamba",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794046154-6dokc-IMG_4920.webp",
-          "unitPrice": 65,
-          "stock": 99,
-          "quantity": 100
         }
       ]
     },
