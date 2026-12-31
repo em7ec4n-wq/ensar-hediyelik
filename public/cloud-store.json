@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798749406254,
+  "updatedAt": 1798760236407,
   "members": [
+    {
+      "id": "bayi-1798760236065",
+      "companyName": "Zerravi",
+      "contactName": "Fırat ak",
+      "phone": "5464214062",
+      "email": "",
+      "city": "İstanbul",
+      "password": "123zxc",
+      "createdAt": "1.01.2027"
+    },
     {
       "id": "bayi-1798749405950",
       "companyName": "Minik hediyem",
