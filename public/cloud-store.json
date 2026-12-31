@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798649360105,
+  "updatedAt": 1798706927753,
   "members": [
+    {
+      "id": "bayi-1798706927444",
+      "companyName": "Muhammet Ökçe",
+      "contactName": "Muhammet Ökçe",
+      "phone": "05549210048",
+      "email": "",
+      "city": "Aydın",
+      "password": "Mm9210048",
+      "createdAt": "31.12.2026"
+    },
     {
       "id": "bayi-1798643518943",
       "companyName": "Toptan Bayi",
