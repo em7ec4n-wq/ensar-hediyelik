@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798713326140,
+  "updatedAt": 1798749406254,
   "members": [
+    {
+      "id": "bayi-1798749405950",
+      "companyName": "Minik hediyem",
+      "contactName": "Hatice türkeri",
+      "phone": "5427109096",
+      "email": "",
+      "city": "İstanbul",
+      "password": "A.hamit57",
+      "createdAt": "31.12.2026"
+    },
     {
       "id": "bayi-1798713325861",
       "companyName": "Royal Tobacco Shop",
