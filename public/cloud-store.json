@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798835208938,
+  "updatedAt": 1798835620574,
   "members": [
     {
       "id": "bayi-1798835208481",
@@ -27570,7 +27570,19 @@
       "email": "",
       "city": "Diyarbakır",
       "password": "Cümeyt.1",
-      "createdAt": "01.01.2027"
+      "createdAt": "01.01.2027",
+      "cart": [
+        {
+          "productId": "custom-1795794088837",
+          "slug": "isikli-donen-cam-kure-2",
+          "sku": "ENS-YGTU",
+          "name": "ışıklı dönen cam küre",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794057222-apuwg-IMG_9810.webp",
+          "unitPrice": 240,
+          "stock": 99,
+          "quantity": 1
+        }
+      ]
     },
     {
       "id": "bayi-1798832101481",
