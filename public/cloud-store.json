@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798832863278,
+  "updatedAt": 1798832865199,
   "members": [
     {
       "id": "bayi-1798832101481",
@@ -35330,36 +35330,6 @@
       "password": "",
       "createdAt": "25.11.2026",
       "cart": [
-        {
-          "productId": "custom-1795458156456",
-          "slug": "isikli-star-master",
-          "sku": "01",
-          "name": "Işıklı Star master",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795458127712-ibpwj-IMG_9358.jpeg",
-          "unitPrice": 185,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795615437320",
-          "slug": "isikli-cicek-buketi",
-          "sku": "ENS-4GEX",
-          "name": "ışıklı çiçek buketi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615423077-0cjcv-6d5ee5c5-979c-4e36-a0c7-3ffd4af87cbe.jpeg",
-          "unitPrice": 250,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795620920506",
-          "slug": "lux-ital-fanus",
-          "sku": "ENS-KXHR",
-          "name": "lüx ital fanus",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795620904446-2drfa-7fe3b644-ae92-4f6c-8b78-d68d943830b9.jpeg",
-          "unitPrice": 250,
-          "stock": 99,
-          "quantity": 2
-        },
         {
           "productId": "custom-1795460077765",
           "slug": "istiridye-inci-kolye",
