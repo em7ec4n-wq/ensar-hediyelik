@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798833044492,
+  "updatedAt": 1798833060195,
   "members": [
     {
       "id": "bayi-1798832101481",
@@ -35339,6 +35339,16 @@
           "unitPrice": 340,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795798027831",
+          "slug": "nostalji-somine-radyo-buyuk-blu",
+          "sku": "ENS-1E4D",
+          "name": "nostalji şömine radyo büyük blu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795798006120-uokcr-IMG_9840.jpeg",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     }
