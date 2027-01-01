@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798832859273,
+  "updatedAt": 1798832857439,
   "members": [
     {
       "id": "bayi-1798832101481",
@@ -35330,6 +35330,26 @@
       "password": "",
       "createdAt": "25.11.2026",
       "cart": [
+        {
+          "productId": "custom-1796402660020",
+          "slug": "dilek-feneri",
+          "sku": "ENS-0EQD",
+          "name": "dilek feneri",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411619023-3h378.jpg",
+          "unitPrice": 45,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1795798027831",
+          "slug": "nostalji-somine-radyo-buyuk-blu",
+          "sku": "ENS-1E4D",
+          "name": "nostalji şömine radyo büyük blu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795798006120-uokcr-IMG_9840.jpeg",
+          "unitPrice": 900,
+          "stock": 99,
+          "quantity": 2
+        },
         {
           "productId": "custom-1795797836006",
           "slug": "kalste-ses-super-super",
