@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798832868855,
+  "updatedAt": 1798833031168,
   "members": [
+    {
+      "id": "bayi-1798833030199",
+      "companyName": "Modern bujiteri",
+      "contactName": "Meryem özdemir",
+      "phone": "05065786749",
+      "email": "",
+      "city": "İzmir / Gaziemir",
+      "password": "4440535mk",
+      "createdAt": "01.01.2027"
+    },
     {
       "id": "bayi-1798832101481",
       "companyName": "Maderi atelier",
