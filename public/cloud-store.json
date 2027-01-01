@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798814375385,
+  "updatedAt": 1798822673467,
   "members": [
+    {
+      "id": "bayi-1798822673717",
+      "companyName": "Söke özsümer",
+      "contactName": "Özsümer",
+      "phone": "05071918565",
+      "email": "",
+      "city": "Söke",
+      "password": "5131248",
+      "createdAt": "01.01.2027"
+    },
     {
       "id": "bayi-1798814375043",
       "companyName": "Toptan Bayi",
