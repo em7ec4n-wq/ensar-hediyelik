@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798835620574,
+  "updatedAt": 1798839374259,
   "members": [
+    {
+      "id": "bayi-1798839373305",
+      "companyName": "Deniz çiçek evi",
+      "contactName": "İrfan aydın",
+      "phone": "+905349109021",
+      "email": "",
+      "city": "İzmir",
+      "password": "Enoako0909",
+      "createdAt": "02.01.2027"
+    },
     {
       "id": "bayi-1798835208481",
       "companyName": "Cüneyt",
