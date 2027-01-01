@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798832871449,
+  "updatedAt": 1798832870139,
   "members": [
     {
       "id": "bayi-1798832101481",
@@ -35330,6 +35330,26 @@
       "password": "",
       "createdAt": "25.11.2026",
       "cart": [
+        {
+          "productId": "custom-1795692509356",
+          "slug": "kucuk-boy-calar-saat-2",
+          "sku": "ENS-K26E",
+          "name": "Küçük boy çalar saat 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692499828-87b99-e5832175-3af4-4cdb-bff2-709fe574b6c5.jpeg",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795692146809",
+          "slug": "buyuk-boy-metal-calar-saat",
+          "sku": "ENS-NIXH",
+          "name": "Büyük boy metal  çalar saat",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692102749-ffyik-ec8a399b-322d-4949-828d-15d3f1ca319c.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
         {
           "productId": "custom-1795682466899",
           "slug": "star-master-masa-lambasi",
