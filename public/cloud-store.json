@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798832872114,
+  "updatedAt": 1798832868855,
   "members": [
     {
       "id": "bayi-1798832101481",
@@ -35330,6 +35330,56 @@
       "password": "",
       "createdAt": "25.11.2026",
       "cart": [
+        {
+          "productId": "custom-1795622010685",
+          "slug": "silikon-anahtarlik-3",
+          "sku": "ENS-S3I8",
+          "name": "büyük boy silikon anahtarlık 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628663092-wl56v.jpg",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795622113999",
+          "slug": "silikon-anahtarlik4",
+          "sku": "ENS-MX7X",
+          "name": "büyük boy silikon anahtarlık4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628661284-g7f1p.jpg",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
+        },
+        {
+          "productId": "custom-1795692509356",
+          "slug": "kucuk-boy-calar-saat-2",
+          "sku": "ENS-K26E",
+          "name": "Küçük boy çalar saat 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692499828-87b99-e5832175-3af4-4cdb-bff2-709fe574b6c5.jpeg",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795692146809",
+          "slug": "buyuk-boy-metal-calar-saat",
+          "sku": "ENS-NIXH",
+          "name": "Büyük boy metal  çalar saat",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795692102749-ffyik-ec8a399b-322d-4949-828d-15d3f1ca319c.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795682466899",
+          "slug": "star-master-masa-lambasi",
+          "sku": "ENS-HXL6",
+          "name": "star master masa lambası",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682430742-dbh3r-IMG_0763.webp",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 2
+        },
         {
           "productId": "custom-1795615244549",
           "slug": "gul-fanus",
