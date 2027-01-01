@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798832651313,
+  "updatedAt": 1798832856200,
   "members": [
     {
       "id": "bayi-1798832101481",
@@ -35330,16 +35330,6 @@
       "password": "",
       "createdAt": "25.11.2026",
       "cart": [
-        {
-          "productId": "custom-1796398344962",
-          "slug": "isikli-fanus-lale",
-          "sku": "ENS-E0ES",
-          "name": "ışıklı fanus lale",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796398330864-lf6q8-4db6e647-1eac-45d3-b5c2-b202ad74fe5e.jpeg",
-          "unitPrice": 220,
-          "stock": 99,
-          "quantity": 2
-        },
         {
           "productId": "custom-1796401077416",
           "slug": "telefon-vamtuzu",
