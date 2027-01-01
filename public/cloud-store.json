@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798832872551,
+  "updatedAt": 1798832872114,
   "members": [
     {
       "id": "bayi-1798832101481",
@@ -35329,7 +35329,18 @@
       "city": "Trabzon/Çaykara",
       "password": "",
       "createdAt": "25.11.2026",
-      "cart": []
+      "cart": [
+        {
+          "productId": "custom-1795615244549",
+          "slug": "gul-fanus",
+          "sku": "ENS-O2YK",
+          "name": "gül fanus",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795615207073-0n2c1-5867f5f2-3607-475e-91a3-87ca2bd3327f.jpeg",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     }
   ]
 }
