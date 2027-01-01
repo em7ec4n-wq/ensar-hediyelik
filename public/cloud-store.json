@@ -27560,7 +27560,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798832857439,
+  "updatedAt": 1798832863278,
   "members": [
     {
       "id": "bayi-1798832101481",
@@ -35330,96 +35330,6 @@
       "password": "",
       "createdAt": "25.11.2026",
       "cart": [
-        {
-          "productId": "custom-1796402660020",
-          "slug": "dilek-feneri",
-          "sku": "ENS-0EQD",
-          "name": "dilek feneri",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411619023-3h378.jpg",
-          "unitPrice": 45,
-          "stock": 99,
-          "quantity": 10
-        },
-        {
-          "productId": "custom-1795798027831",
-          "slug": "nostalji-somine-radyo-buyuk-blu",
-          "sku": "ENS-1E4D",
-          "name": "nostalji şömine radyo büyük blu",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795798006120-uokcr-IMG_9840.jpeg",
-          "unitPrice": 900,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795797836006",
-          "slug": "kalste-ses-super-super",
-          "sku": "ENS-QJUU",
-          "name": "kalite ses süper süper",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795797817505-ut0bw-7a73cb89-c521-4aaf-b0a5-fbf5bfb78772.jpeg",
-          "unitPrice": 340,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795795254816",
-          "slug": "dilek-sisesi",
-          "sku": "ENS-OOKR",
-          "name": "dilek şişesi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795229076-o4fqq-IMG_9823.jpeg",
-          "unitPrice": 20,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795793145736",
-          "slug": "10-lu-kare-kuru",
-          "sku": "ENS-DC1R",
-          "name": "10 lu kare kuru",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793129147-d8jqz-IMG_9801.webp",
-          "unitPrice": 850,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795791076992",
-          "slug": "tel-askisi",
-          "sku": "ENS-OUSU",
-          "name": "tel askısı",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791056973-jtztq-AD9D63EA-4F6D-42A3-B79B-915D62A40FEC.png",
-          "unitPrice": 50,
-          "stock": 99,
-          "quantity": 10
-        },
-        {
-          "productId": "custom-1795531472299",
-          "slug": "kalpli-yuzuk-kutusu",
-          "sku": "003",
-          "name": "Kalpli yüzük kutusu",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531451284-y3kuc-IMG_9377.jpeg",
-          "unitPrice": 165,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795531320735",
-          "slug": "parfum-sisesi",
-          "sku": "005",
-          "name": "Parfüm şişesi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531297603-cklp9-IMG_9376.jpeg",
-          "unitPrice": 25,
-          "stock": 99,
-          "quantity": 12
-        },
-        {
-          "productId": "custom-1795464181758",
-          "slug": "kalp-el-isitici",
-          "sku": "103",
-          "name": "Kalp el ısıtıcı",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795464162281-z4ui5-IMG_9077.jpeg",
-          "unitPrice": 45,
-          "stock": 99,
-          "quantity": 12
-        },
         {
           "productId": "custom-1795458156456",
           "slug": "isikli-star-master",
