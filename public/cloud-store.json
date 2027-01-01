@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798822673467,
+  "updatedAt": 1798828066925,
   "members": [
+    {
+      "id": "bayi-1798828066502",
+      "companyName": "Hediye dünyası keçiören",
+      "contactName": "Hüseyin kurt",
+      "phone": "5068291344",
+      "email": "",
+      "city": "Ankara",
+      "password": "899416",
+      "createdAt": "1.01.2027"
+    },
     {
       "id": "bayi-1798822673717",
       "companyName": "Söke özsümer",
