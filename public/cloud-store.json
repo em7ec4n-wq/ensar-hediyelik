@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798833060195,
+  "updatedAt": 1798835208938,
   "members": [
+    {
+      "id": "bayi-1798835208481",
+      "companyName": "Cüneyt",
+      "contactName": "Ramazan şahin",
+      "phone": "5435019057",
+      "email": "",
+      "city": "Diyarbakır",
+      "password": "Cümeyt.1",
+      "createdAt": "01.01.2027"
+    },
     {
       "id": "bayi-1798832101481",
       "companyName": "Maderi atelier",
