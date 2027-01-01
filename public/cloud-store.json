@@ -27560,8 +27560,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798831630125,
+  "updatedAt": 1798832102199,
   "members": [
+    {
+      "id": "bayi-1798832101481",
+      "companyName": "Maderi atelier",
+      "contactName": "Şeyma güneş",
+      "phone": "5319118226",
+      "email": "",
+      "city": "Çanakkale",
+      "password": "seyma4476",
+      "createdAt": "1.01.2027"
+    },
     {
       "id": "bayi-1798831629853",
       "companyName": "Toptan Bayi",
