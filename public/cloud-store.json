@@ -450,34 +450,6 @@
   ],
   "products": [
     {
-      "id": "custom-1798878040663",
-      "sku": "ENS-ZI0Z",
-      "slug": "tamami-gullu-kirmizi-buket-kurdeleli",
-      "name": "Tamamı Güllü Kırmızı Buket Kurdeleli",
-      "shortName": "Tamamı Güllü Kırmızı Buket Kurdeleli",
-      "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
-      "description": "",
-      "price": 580,
-      "stock": 99,
-      "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878026883-nt34q-IMG_1603.jpeg",
-      "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878026883-nt34q-IMG_1603.jpeg"
-      ],
-      "imageAlt": "Tamamı Güllü Kırmızı Buket Kurdeleli (ENS-ZI0Z)",
-      "isConceptImage": false,
-      "isNewArrival": true,
-      "occasions": [
-        "Hediye"
-      ],
-      "giftTypes": [
-        "Hediyelik Ürünler"
-      ]
-    },
-    {
       "id": "custom-1798878005114",
       "sku": "ENS-OH8K",
       "slug": "tamami-gullu-beyaz-buket",
@@ -1188,9 +1160,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878042048-9aew1.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878007115-yq8oh.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878043336-3jlyp.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878008516-sx3mr.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28313,7 +28285,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878042033,
+  "updatedAt": 1798878045863,
   "members": [
     {
       "id": "bayi-1798839373305",
