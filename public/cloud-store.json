@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890445634,
+  "updatedAt": 1798890561826,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37190,6 +37190,16 @@
           "unitPrice": 190,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1796319144886",
+          "slug": "bayan-set05",
+          "sku": "ENS-1EVA",
+          "name": "bayan set05",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319135589-51wdf-87795B1E-7C7B-4AEF-B25D-49DA024FB048.png",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 6
         }
       ]
     },
