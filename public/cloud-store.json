@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896762577,
+  "updatedAt": 1798896844069,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37490,6 +37490,16 @@
           "unitPrice": 300,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "custom-1795793340654",
+          "slug": "yazili-kupa-bardak-koli-60-adetli",
+          "sku": "ENS-FGWA",
+          "name": "yazılı kupa bardak koli 60 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793310713-c33pa-281c81fa-9394-49a1-a762-1a9634882223.jpeg",
+          "unitPrice": 3900,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
