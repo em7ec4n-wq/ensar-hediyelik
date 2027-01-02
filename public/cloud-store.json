@@ -29297,8 +29297,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798905070431,
+  "updatedAt": 1798905107164,
   "members": [
+    {
+      "id": "bayi-1798905106489",
+      "companyName": "Evden satış",
+      "contactName": "Esma elcüneyid",
+      "phone": "05343600371",
+      "email": "",
+      "city": "Konya",
+      "password": "esma12345",
+      "createdAt": "02.01.2027"
+    },
     {
       "id": "bayi-1798898586504",
       "companyName": "b.k.fincan hediyelik",
@@ -34737,106 +34747,6 @@
           "unitPrice": 12,
           "stock": 99,
           "quantity": 20
-        },
-        {
-          "productId": "custom-1795683455735",
-          "slug": "isikli-lale2",
-          "sku": "ENS-BVGX",
-          "name": "ışıklı lale2",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795683434622-o1z0h-IMG_0779.webp",
-          "unitPrice": 330,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795531582307",
-          "slug": "kalp-sihirli-ayna",
-          "sku": "1111",
-          "name": "Kalp sihirli ayna",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531553753-ljphp-IMG_3394.jpeg",
-          "unitPrice": 160,
-          "stock": 99,
-          "quantity": 10
-        },
-        {
-          "productId": "custom-1795531666079",
-          "slug": "yuvarlak-sihirli-ayna",
-          "sku": "003",
-          "name": "Yuvarlak sihirli ayna",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531642181-y8lpf-IMG_9379.jpeg",
-          "unitPrice": 160,
-          "stock": 99,
-          "quantity": 4
-        },
-        {
-          "productId": "custom-1797282485910",
-          "slug": "paket-12-adetlidir",
-          "sku": "ENS-8M7I",
-          "name": "paket 12 adetlidir",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282454899-kv7hs-36E4B213-C98A-45B8-BCE9-9AC3B26A2AD2.png",
-          "unitPrice": 900,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1797282530720",
-          "slug": "mini-kar-kure-paket-karisik-12-adetli",
-          "sku": "ENS-MS5E",
-          "name": "mini kar küre paket karışık 12 adetli",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282497704-vh7mn-027C4628-B255-4E6F-9D2A-0406F067EC51.png",
-          "unitPrice": 900,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1797282750121",
-          "slug": "mini-boy-kar-kuresi-paketler-12-adetten-olusmaktadir",
-          "sku": "ENS-U6J9",
-          "name": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797282734365-ao7sf-2DE8BCDB-C3F4-4C40-86E6-0C96DE2F38BF.png",
-          "unitPrice": 900,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795679752543",
-          "slug": "sulu-kum-saati-8",
-          "sku": "ENS-AY5O",
-          "name": "sulu kum saati 8",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679740931-g2h9f-IMG_4804.webp",
-          "unitPrice": 250,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795547694295",
-          "slug": "avokado-pelus-55-cm",
-          "sku": "ENS-85RR",
-          "name": "avokado peluş 55 cm",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547666657-6owik-IMG_4613.jpeg",
-          "unitPrice": 265,
-          "stock": 99,
-          "quantity": 4
-        },
-        {
-          "productId": "custom-1795547433309",
-          "slug": "fermuarli-surpriz-pelus-cilek-tabsan-50-cm",
-          "sku": "ENS-JDT6",
-          "name": "fermuarlı sürpriz peluş çilek tabşan 50 cm",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795547387038-dzmd2-IMG_4607.jpeg",
-          "unitPrice": 270,
-          "stock": 99,
-          "quantity": 6
-        },
-        {
-          "productId": "custom-1795428042634",
-          "slug": "penguen-pelus-30-cm-ens-42633",
-          "sku": "ENS-42633",
-          "name": "Penguen peluş 30 cm",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795428000869-tra1u-IMG_4500.jpeg",
-          "unitPrice": 335,
-          "stock": 99,
-          "quantity": 2
         }
       ]
     },
