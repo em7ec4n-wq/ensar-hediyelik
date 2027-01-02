@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890561826,
+  "updatedAt": 1798890586886,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37200,6 +37200,16 @@
           "unitPrice": 300,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "custom-1796319171072",
+          "slug": "bayan-set21",
+          "sku": "ENS-5FJM",
+          "name": "bayan set21",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796319157063-gqs87-8E164FE2-B5C4-4140-B97A-83CE2AFB2968.png",
+          "unitPrice": 300,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
