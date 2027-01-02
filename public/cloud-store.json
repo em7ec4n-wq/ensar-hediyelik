@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897047171,
+  "updatedAt": 1798897061473,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37558,6 +37558,16 @@
           "name": "denge balansı 5",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944477370-dq0cy-IMG_4974.webp",
           "unitPrice": 235,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795943947556",
+          "slug": "denge-balansi-pilli-3",
+          "sku": "ENS-PZD9",
+          "name": "denge balansı pilli 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943929830-sw8ek-IMG_4972.webp",
+          "unitPrice": 240,
           "stock": 99,
           "quantity": 2
         }
