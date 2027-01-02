@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878526137",
+      "sku": "ENS-4QIO",
+      "slug": "7-li-kadife-gullu-buket",
+      "name": "7'li Kadife Güllü Buket",
+      "shortName": "7'li Kadife Güllü Buket",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 190,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878507633-pmikb-IMG_1612.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878507633-pmikb-IMG_1612.jpeg"
+      ],
+      "imageAlt": "7'li Kadife Güllü Buket (ENS-4QIO)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878469752",
       "sku": "ENS-4EE4",
       "slug": "3-gullu-pembe-buket-kasa-onu-hizli-satis",
@@ -1384,9 +1412,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878471098-4vemw.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878527434-u4gjq.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878473347-tgzb6.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878529645-pt7u0.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28509,7 +28537,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878471087,
+  "updatedAt": 1798878527417,
   "members": [
     {
       "id": "bayi-1798839373305",
