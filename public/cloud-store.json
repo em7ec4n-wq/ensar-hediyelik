@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798885370729,
+  "updatedAt": 1798885404285,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33820,6 +33820,17 @@
           "unitPrice": 175,
           "stock": 99,
           "quantity": 15,
+          "note": "Kırmızı olsun"
+        },
+        {
+          "productId": "custom-1797432937697",
+          "slug": "lux-lale-bahce",
+          "sku": "ENS-FTN1",
+          "name": "lüx lale bahçe",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797432916760-3ismi-ED9A8156-77FF-4085-8DCB-DA257BD827DF.png",
+          "unitPrice": 290,
+          "stock": 99,
+          "quantity": 10,
           "note": "Kırmızı olsun"
         }
       ]
