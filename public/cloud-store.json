@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897003442,
+  "updatedAt": 1798897047171,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37550,6 +37550,16 @@
           "unitPrice": 375,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1795944510757",
+          "slug": "denge-balansi-5",
+          "sku": "ENS-0UH5",
+          "name": "denge balansı 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795944477370-dq0cy-IMG_4974.webp",
+          "unitPrice": 235,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
