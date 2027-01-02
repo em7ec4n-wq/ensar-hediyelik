@@ -28957,7 +28957,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880443004,
+  "updatedAt": 1798880505820,
   "members": [
     {
       "id": "bayi-1798880232045",
@@ -29008,6 +29008,16 @@
           "unitPrice": 275,
           "stock": 99,
           "quantity": 3
+        },
+        {
+          "productId": "custom-1795460326827",
+          "slug": "lux-gullu-istiridye-kolye",
+          "sku": "22",
+          "name": "Lüx güllü istiridye kolye",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460275705-j5azw-5C6E219B-B184-4630-81BD-A74EBFC0DE42.png",
+          "unitPrice": 290,
+          "stock": 99,
+          "quantity": 7
         }
       ]
     },
