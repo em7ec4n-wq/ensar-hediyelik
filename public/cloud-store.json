@@ -29269,8 +29269,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798885520287,
+  "updatedAt": 1798886571380,
   "members": [
+    {
+      "id": "bayi-1798886570967",
+      "companyName": "Dinçer oyuncak",
+      "contactName": "Adnan Dincer",
+      "phone": "5347006668",
+      "email": "",
+      "city": "Artvin /merkez",
+      "password": "adnan8533",
+      "createdAt": "2.01.2027"
+    },
     {
       "id": "bayi-1798884258948",
       "companyName": "Zümra takı",
