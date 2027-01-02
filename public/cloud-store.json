@@ -450,6 +450,62 @@
   ],
   "products": [
     {
+      "id": "custom-1798877497008",
+      "sku": "ENS-JTS5",
+      "slug": "1-metre-100cm-pelus-ayicik",
+      "name": "1 Metre (100cm) Peluş Ayıcık",
+      "shortName": "1 Metre (100cm) Peluş Ayıcık",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 650,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877422460-ij7oy-IMG_1596.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877422460-ij7oy-IMG_1596.png"
+      ],
+      "imageAlt": "1 Metre (100cm) Peluş Ayıcık (ENS-JTS5)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798877403520",
+      "sku": "ENS-D1CE",
+      "slug": "1-metre-100cm-pelus-ayicik-pembe",
+      "name": "1 Metre (100cm) Peluş Ayıcık Pembe",
+      "shortName": "1 Metre (100cm) Peluş Ayıcık Pembe",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 650,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877392074-obkcq-IMG_1595.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877392074-obkcq-IMG_1595.png"
+      ],
+      "imageAlt": "1 Metre (100cm) Peluş Ayıcık Pembe (ENS-D1CE)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798877362504",
       "sku": "ENS-KPIZ",
       "slug": "premium-buket-canta-love-ledli",
@@ -854,9 +910,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877364149-p6ncl.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877498423-wbt63.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877366207-dxn6z.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877500680-e7zus.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -27979,7 +28035,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877437569,
+  "updatedAt": 1798877498400,
   "members": [
     {
       "id": "bayi-1798839373305",
