@@ -25135,6 +25135,102 @@
   ],
   "orders": [
     {
+      "id": "ENS-519641",
+      "createdAt": "2027-01-02T10:25:19.641Z",
+      "customerName": "Zümra takı",
+      "customerEmail": "",
+      "customerPhone": "05422525249",
+      "address": "Zümra takı \nİstasyon caddesi bostan manavı altı Muş merkez",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "custom-1798878526137",
+          "sku": "ENS-4QIO",
+          "slug": "7-li-kadife-gullu-buket",
+          "name": "7'li Kadife Güllü Buket",
+          "note": "Çoğunlukla kırmızı bikaç adet de pembe olsun",
+          "quantity": 20,
+          "unitPrice": 190
+        },
+        {
+          "productId": "custom-1798878412945",
+          "sku": "ENS-IBS3",
+          "slug": "ledli-3-ayicik-tek-gullu-buket89",
+          "name": "Ledli 3 Ayıcık Tek Güllü Buket89",
+          "note": "15 kırmızı 5 krem",
+          "quantity": 20,
+          "unitPrice": 225
+        },
+        {
+          "productId": "custom-1798878378106",
+          "sku": "ENS-T410",
+          "slug": "papatyali-2-ayicikli-buyuk-boy-buket7",
+          "name": "Papatyalı 2 Ayıcıklı Büyük Boy Buket7",
+          "quantity": 20,
+          "unitPrice": 375
+        },
+        {
+          "productId": "custom-1798878254359",
+          "sku": "ENS-82JZ",
+          "slug": "lateks-gullu-aynali-buyuk-boy-buket",
+          "name": "Lateks Güllü & Aynalı Büyük Boy Buket",
+          "note": "Kırmızı 10 diğer renkler eşit olsun",
+          "quantity": 20,
+          "unitPrice": 375
+        },
+        {
+          "productId": "custom-1798878005114",
+          "sku": "ENS-OH8K",
+          "slug": "tamami-gullu-beyaz-buket",
+          "name": "Tamamı Güllü beyaz  Buket",
+          "note": "Krem",
+          "quantity": 5,
+          "unitPrice": 580
+        },
+        {
+          "productId": "custom-1798878040663",
+          "sku": "ENS-ZI0Z",
+          "slug": "tamami-gullu-kirmizi-buket-kurdeleli",
+          "name": "Tamamı Güllü Kırmızı Buket2 Kurdeleli",
+          "note": "Kırmızı",
+          "quantity": 5,
+          "unitPrice": 580
+        },
+        {
+          "productId": "custom-1798877777341",
+          "sku": "ENS-MTZF",
+          "slug": "aynali-yazili-buket-fusya1",
+          "name": "Aynalı & Yazılı Buket Fuşya1",
+          "note": "Çoğunlukla kırmızı ve bordo olsun",
+          "quantity": 40,
+          "unitPrice": 450
+        },
+        {
+          "productId": "custom-1798876868366",
+          "sku": "ENS-R2J2",
+          "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-1-aynali-ve-gullu-35-25cm",
+          "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
+          "note": "Kırmızı olsun",
+          "quantity": 15,
+          "unitPrice": 175
+        },
+        {
+          "productId": "custom-1797432937697",
+          "sku": "ENS-FTN1",
+          "slug": "lux-lale-bahce",
+          "name": "lüx lale bahçe",
+          "note": "Kırmızı olsun",
+          "quantity": 10,
+          "unitPrice": 290
+        }
+      ],
+      "subtotal": 52625,
+      "shippingFee": 0,
+      "total": 52625,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-748128",
       "createdAt": "2027-01-02T09:05:48.128Z",
       "customerName": "busem oyuncak",
@@ -29173,7 +29269,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798885404285,
+  "updatedAt": 1798885520287,
   "members": [
     {
       "id": "bayi-1798884258948",
