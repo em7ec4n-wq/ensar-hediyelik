@@ -450,25 +450,24 @@
   ],
   "products": [
     {
-      "id": "custom-1798879297746",
-      "sku": "ENS-TWCX",
-      "slug": "buyuk-kafali-50cm-hello-kityy-100-pelus",
-      "name": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ",
-      "shortName": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ",
+      "id": "custom-1798879491799",
+      "sku": "ENS-XMNX",
+      "slug": "puffy-pelus-tavsanli-kumas-icerisinde-kirmizi-guller",
+      "name": "Puffy Peluş Tavşanlı Kumaş İçerisinde Kırmızı Güller",
+      "shortName": "Puffy Peluş Tavşanlı Kumaş İçerisinde Kırmızı Güller",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
-        "sevgililer-gunu",
-        "peluslar"
+        "sevgililer-gunu"
       ],
       "description": "",
-      "price": 475,
+      "price": 750,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879281315-w4shn-IMG_1628.jpeg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879474283-s8e1a-4A24715C-7F87-4A6D-B8D3-D7C743E27FC8.png",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879281315-w4shn-IMG_1628.jpeg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879474283-s8e1a-4A24715C-7F87-4A6D-B8D3-D7C743E27FC8.png"
       ],
-      "imageAlt": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ (ENS-TWCX)",
+      "imageAlt": "Puffy Peluş Tavşanlı Kumaş İçerisinde Kırmızı Güller (ENS-XMNX)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -28986,7 +28985,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798879501157,
+  "updatedAt": 1798879495333,
   "members": [
     {
       "id": "bayi-1798839373305",
