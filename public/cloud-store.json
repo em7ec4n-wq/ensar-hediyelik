@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798879342853",
+      "sku": "ENS-95VO",
+      "slug": "ince-uzun-silindir-kurk-kumasi-hazir-buketlik-bos-kopuklu",
+      "name": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü",
+      "shortName": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879325838-jct1w-IMG_1629.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879325838-jct1w-IMG_1629.png"
+      ],
+      "imageAlt": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü (ENS-95VO)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798879297746",
       "sku": "ENS-TWCX",
       "slug": "buyuk-kafali-50cm-hello-kityy-100-pelus",
@@ -1861,9 +1889,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879299135-l9220.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879345050-424xh.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879300511-rqzy0.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879346155-vfelv.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28986,7 +29014,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798879299117,
+  "updatedAt": 1798879345036,
   "members": [
     {
       "id": "bayi-1798839373305",
