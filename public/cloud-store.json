@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878904263",
+      "sku": "ENS-MEPM",
+      "slug": "karisik-cicekli-aranjman-canta-29",
+      "name": "Karışık Çiçekli Aranjman Çanta 29",
+      "shortName": "Karışık Çiçekli Aranjman Çanta 29",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878830418-o52de-IMG_1624.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878830418-o52de-IMG_1624.jpeg"
+      ],
+      "imageAlt": "Karışık Çiçekli Aranjman Çanta 29 (ENS-MEPM)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878789427",
       "sku": "ENS-U7FE",
       "slug": "premium-cantada-pelus-cicek-buketi-ledli333",
@@ -1580,9 +1608,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878790836-oyltd.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878905494-ktxoo.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878792929-bplgs.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878907535-ta2jr.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28705,7 +28733,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878790795,
+  "updatedAt": 1798878905477,
   "members": [
     {
       "id": "bayi-1798839373305",
