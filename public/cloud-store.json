@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878632742",
+      "sku": "ENS-FC23",
+      "slug": "premium-cantada-pelus-cicek-buketi-ledli12",
+      "name": "Premium Çantada Peluş Çiçek Buketi & Ledli12",
+      "shortName": "Premium Çantada Peluş Çiçek Buketi & Ledli12",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878614819-b02ox-IMG_1614.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878614819-b02ox-IMG_1614.jpeg"
+      ],
+      "imageAlt": "Premium Çantada Peluş Çiçek Buketi & Ledli12 (ENS-FC23)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878585759",
       "sku": "ENS-3622",
       "slug": "premium-cantada-pelus-cicek-buketi-ledli-4",
@@ -1440,9 +1468,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878587417-sdtqe.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878634177-susbd.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878589599-b9hk5.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878636217-63xcs.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28565,7 +28593,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878587392,
+  "updatedAt": 1798878634164,
   "members": [
     {
       "id": "bayi-1798839373305",
