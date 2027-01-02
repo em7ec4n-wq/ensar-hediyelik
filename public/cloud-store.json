@@ -450,6 +450,62 @@
   ],
   "products": [
     {
+      "id": "custom-1798878692582",
+      "sku": "ENS-I0K4",
+      "slug": "premium-cantada-pelus-cicek-buketi-ledli13",
+      "name": "Premium Çantada Peluş Çiçek Buketi & Ledli13",
+      "shortName": "Premium Çantada Peluş Çiçek Buketi & Ledli13",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878665310-rqpzo-IMG_1617.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878665310-rqpzo-IMG_1617.jpeg"
+      ],
+      "imageAlt": "Premium Çantada Peluş Çiçek Buketi & Ledli13 (ENS-I0K4)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798878632742",
+      "sku": "ENS-FC23",
+      "slug": "premium-cantada-pelus-cicek-buketi-ledli12",
+      "name": "Premium Çantada Peluş Çiçek Buketi & Ledli12",
+      "shortName": "Premium Çantada Peluş Çiçek Buketi & Ledli12",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878614819-b02ox-IMG_1614.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878614819-b02ox-IMG_1614.jpeg"
+      ],
+      "imageAlt": "Premium Çantada Peluş Çiçek Buketi & Ledli12 (ENS-FC23)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878585759",
       "sku": "ENS-3622",
       "slug": "premium-cantada-pelus-cicek-buketi-ledli-4",
@@ -478,6 +534,118 @@
       ]
     },
     {
+      "id": "custom-1798878526137",
+      "sku": "ENS-4QIO",
+      "slug": "7-li-kadife-gullu-buket",
+      "name": "7'li Kadife Güllü Buket",
+      "shortName": "7'li Kadife Güllü Buket",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 190,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878507633-pmikb-IMG_1612.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878507633-pmikb-IMG_1612.jpeg"
+      ],
+      "imageAlt": "7'li Kadife Güllü Buket (ENS-4QIO)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798878469752",
+      "sku": "ENS-4EE4",
+      "slug": "3-gullu-pembe-buket-kasa-onu-hizli-satis",
+      "name": "3 Güllü Pembe Buket ( Kasa Önü Hızlı Satış",
+      "shortName": "3 Güllü Pembe Buket ( Kasa Önü Hızlı Satış",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 100,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878441534-capmi-IMG_1611.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878441534-capmi-IMG_1611.jpeg"
+      ],
+      "imageAlt": "3 Güllü Pembe Buket ( Kasa Önü Hızlı Satış (ENS-4EE4)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798878412945",
+      "sku": "ENS-IBS3",
+      "slug": "ledli-3-ayicik-tek-gullu-buket89",
+      "name": "Ledli 3 Ayıcık Tek Güllü Buket89",
+      "shortName": "Ledli 3 Ayıcık Tek Güllü Buket89",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878392420-p8gpi-IMG_1610.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878392420-p8gpi-IMG_1610.jpeg"
+      ],
+      "imageAlt": "Ledli 3 Ayıcık Tek Güllü Buket89 (ENS-IBS3)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798878378106",
+      "sku": "ENS-T410",
+      "slug": "papatyali-2-ayicikli-buyuk-boy-buket7",
+      "name": "Papatyalı 2 Ayıcıklı Büyük Boy Buket7",
+      "shortName": "Papatyalı 2 Ayıcıklı Büyük Boy Buket7",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 375,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878318039-lfser-IMG_1609.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878318039-lfser-IMG_1609.jpeg"
+      ],
+      "imageAlt": "Papatyalı 2 Ayıcıklı Büyük Boy Buket7 (ENS-T410)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878298329",
       "sku": "ENS-RM47",
       "slug": "papatyali-2-ayicikli-buyuk-boy-buket",
@@ -496,6 +664,118 @@
         "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878287831-f3dc8-IMG_1608.jpeg"
       ],
       "imageAlt": "Papatyalı 2 Ayıcıklı Büyük Boy Buket (ENS-RM47)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798878254359",
+      "sku": "ENS-82JZ",
+      "slug": "lateks-gullu-aynali-buyuk-boy-buket",
+      "name": "Lateks Güllü & Aynalı Büyük Boy Buket",
+      "shortName": "Lateks Güllü & Aynalı Büyük Boy Buket",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 375,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878243459-ptqo4-IMG_1607.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878243459-ptqo4-IMG_1607.jpeg"
+      ],
+      "imageAlt": "Lateks Güllü & Aynalı Büyük Boy Buket (ENS-82JZ)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798878198332",
+      "sku": "ENS-PEV5",
+      "slug": "tamami-gullu-kirmizi-buket-kurdeleli-pembis",
+      "name": "Tamamı Güllü Kırmızı Buket Kurdeleli pembiş",
+      "shortName": "Tamamı Güllü Kırmızı Buket Kurdeleli pembiş",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 580,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878182162-tkqn8-IMG_1606.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878182162-tkqn8-IMG_1606.jpeg"
+      ],
+      "imageAlt": "Tamamı Güllü Kırmızı Buket Kurdeleli pembiş (ENS-PEV5)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798878166871",
+      "sku": "ENS-8GGD",
+      "slug": "tamami-gullu-kirmizi-buket-kurdeleli-6",
+      "name": "Tamamı Güllü Kırmızı Buket Kurdeleli 6",
+      "shortName": "Tamamı Güllü Kırmızı Buket Kurdeleli 6",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 580,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878092183-uwgyd-IMG_1604.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878092183-uwgyd-IMG_1604.jpeg"
+      ],
+      "imageAlt": "Tamamı Güllü Kırmızı Buket Kurdeleli 6 (ENS-8GGD)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798878040663",
+      "sku": "ENS-ZI0Z",
+      "slug": "tamami-gullu-kirmizi-buket-kurdeleli",
+      "name": "Tamamı Güllü Kırmızı Buket2 Kurdeleli",
+      "shortName": "Tamamı Güllü Kırmızı Buket2 Kurdeleli",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 580,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878026883-nt34q-IMG_1603.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878026883-nt34q-IMG_1603.jpeg"
+      ],
+      "imageAlt": "Tamamı Güllü Kırmızı Buket Kurdeleli (ENS-ZI0Z)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -1216,9 +1496,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878007115-yq8oh.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878693875-qb9pi.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878008516-sx3mr.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878696296-ymdkd.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28341,7 +28621,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878641447,
+  "updatedAt": 1798878693860,
   "members": [
     {
       "id": "bayi-1798839373305",
