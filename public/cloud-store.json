@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896214725,
+  "updatedAt": 1798896241154,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37318,6 +37318,16 @@
           "name": "orta boy sevgili kar küresi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
           "unitPrice": 190,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1796400303586",
+          "slug": "balerin-muzik-kutu-1",
+          "sku": "ENS-PJYX",
+          "name": "balerin müzik kutu 1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796411616978-rvnr3.jpg",
+          "unitPrice": 375,
           "stock": 99,
           "quantity": 4
         }
