@@ -450,6 +450,117 @@
   ],
   "products": [
     {
+      "id": "custom-1798881230124",
+      "sku": "ENS-77PR",
+      "slug": "isikli-pipetli-agir-urun",
+      "name": "ışıklı pipetli ağır ürün",
+      "shortName": "ışıklı pipetli ağır ürün",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 150,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798881132482-2w8qg-IMG_1630.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798881132482-2w8qg-IMG_1630.jpeg"
+      ],
+      "imageAlt": "ışıklı pipetli ağır ürün (ENS-77PR)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798879491799",
+      "sku": "ENS-XMNX",
+      "slug": "puffy-pelus-tavsanli-kumas-icerisinde-kirmizi-guller",
+      "name": "Puffy Peluş Tavşanlı Kumaş İçerisinde Kırmızı Güller",
+      "shortName": "Puffy Peluş Tavşanlı Kumaş İçerisinde Kırmızı Güller",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 750,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879474283-s8e1a-4A24715C-7F87-4A6D-B8D3-D7C743E27FC8.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879474283-s8e1a-4A24715C-7F87-4A6D-B8D3-D7C743E27FC8.png"
+      ],
+      "imageAlt": "Puffy Peluş Tavşanlı Kumaş İçerisinde Kırmızı Güller (ENS-XMNX)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798879342853",
+      "sku": "ENS-95VO",
+      "slug": "ince-uzun-silindir-kurk-kumasi-hazir-buketlik-bos-kopuklu",
+      "name": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü",
+      "shortName": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 250,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879325838-jct1w-IMG_1629.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879325838-jct1w-IMG_1629.png"
+      ],
+      "imageAlt": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü (ENS-95VO)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798879297746",
+      "sku": "ENS-TWCX",
+      "slug": "buyuk-kafali-50cm-hello-kityy-100-pelus",
+      "name": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ",
+      "shortName": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu",
+        "peluslar"
+      ],
+      "description": "",
+      "price": 475,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879281315-w4shn-IMG_1628.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879281315-w4shn-IMG_1628.jpeg"
+      ],
+      "imageAlt": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ (ENS-TWCX)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798879250751",
       "sku": "ENS-U0FQ",
       "slug": "25cm-pelus-ayicik-24",
@@ -29062,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880748577,
+  "updatedAt": 1798881231357,
   "members": [
     {
       "id": "bayi-1798880232045",
