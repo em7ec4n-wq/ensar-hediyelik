@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798885072410,
+  "updatedAt": 1798885121294,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33777,6 +33777,17 @@
           "stock": 99,
           "quantity": 20,
           "note": "Kırmızı 10 diğer renkler eşit olsun"
+        },
+        {
+          "productId": "custom-1798878005114",
+          "slug": "tamami-gullu-beyaz-buket",
+          "sku": "ENS-OH8K",
+          "name": "Tamamı Güllü beyaz  Buket",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877984083-io6lc-IMG_1602.jpeg",
+          "unitPrice": 580,
+          "stock": 99,
+          "quantity": 5,
+          "note": "Krem"
         }
       ]
     },
