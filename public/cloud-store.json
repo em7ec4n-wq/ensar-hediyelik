@@ -460,7 +460,7 @@
         "sevgililer-gunu"
       ],
       "description": "",
-      "price": 0,
+      "price": 650,
       "stock": 99,
       "published": true,
       "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877510968-amb2l-IMG_1597.png",
@@ -468,62 +468,6 @@
         "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877510968-amb2l-IMG_1597.png"
       ],
       "imageAlt": "1 Metre (100cm) Peluş Ayıcık Lila (ENS-N398)",
-      "isConceptImage": false,
-      "isNewArrival": true,
-      "occasions": [
-        "Hediye"
-      ],
-      "giftTypes": [
-        "Hediyelik Ürünler"
-      ]
-    },
-    {
-      "id": "custom-1798877497008",
-      "sku": "ENS-JTS5",
-      "slug": "1-metre-100cm-pelus-ayicik",
-      "name": "1 Metre (100cm) Peluş Ayıcık",
-      "shortName": "1 Metre (100cm) Peluş Ayıcık",
-      "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
-      "description": "",
-      "price": 650,
-      "stock": 99,
-      "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877422460-ij7oy-IMG_1596.png",
-      "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877422460-ij7oy-IMG_1596.png"
-      ],
-      "imageAlt": "1 Metre (100cm) Peluş Ayıcık (ENS-JTS5)",
-      "isConceptImage": false,
-      "isNewArrival": true,
-      "occasions": [
-        "Hediye"
-      ],
-      "giftTypes": [
-        "Hediyelik Ürünler"
-      ]
-    },
-    {
-      "id": "custom-1798877403520",
-      "sku": "ENS-D1CE",
-      "slug": "1-metre-100cm-pelus-ayicik-pembe",
-      "name": "1 Metre (100cm) Peluş Ayıcık Pembe",
-      "shortName": "1 Metre (100cm) Peluş Ayıcık Pembe",
-      "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
-      "description": "",
-      "price": 650,
-      "stock": 99,
-      "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877392074-obkcq-IMG_1595.png",
-      "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877392074-obkcq-IMG_1595.png"
-      ],
-      "imageAlt": "1 Metre (100cm) Peluş Ayıcık Pembe (ENS-D1CE)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -938,9 +882,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877520085-if2wd.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877364149-p6ncl.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877521926-36ka1.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877366207-dxn6z.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28063,7 +28007,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877520077,
+  "updatedAt": 1798877529277,
   "members": [
     {
       "id": "bayi-1798839373305",
