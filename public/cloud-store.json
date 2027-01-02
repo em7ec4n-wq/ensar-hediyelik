@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798904869588,
+  "updatedAt": 1798904874708,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -34757,6 +34757,16 @@
           "unitPrice": 160,
           "stock": 99,
           "quantity": 10
+        },
+        {
+          "productId": "custom-1795531666079",
+          "slug": "yuvarlak-sihirli-ayna",
+          "sku": "003",
+          "name": "Yuvarlak sihirli ayna",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795531642181-y8lpf-IMG_9379.jpeg",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
