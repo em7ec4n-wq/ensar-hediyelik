@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884955956,
+  "updatedAt": 1798884958408,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33735,16 +33735,6 @@
       "password": "5422525249v",
       "createdAt": "4.12.2026",
       "cart": [
-        {
-          "productId": "custom-1795464181758",
-          "slug": "kalp-el-isitici",
-          "sku": "103",
-          "name": "Kalp el ısıtıcı",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795464162281-z4ui5-IMG_9077.jpeg",
-          "unitPrice": 45,
-          "stock": 99,
-          "quantity": 30
-        },
         {
           "productId": "custom-1795460077765",
           "slug": "istiridye-inci-kolye",
