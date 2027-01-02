@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890369628,
+  "updatedAt": 1798890383569,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37150,6 +37150,16 @@
           "unitPrice": 650,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1797285450555",
+          "slug": "sokak-lambasi-1",
+          "sku": "ENS-ADJ0",
+          "name": "sokak lambası 1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797285428537-jd6za-EA991BEA-CD7D-4184-905D-6665AD4E326A.png",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
