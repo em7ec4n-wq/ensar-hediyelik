@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890256108,
+  "updatedAt": 1798890263610,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37087,6 +37087,16 @@
           "sku": "ENS-JTS5",
           "name": "1 Metre (100cm) Peluş Ayıcık",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877422460-ij7oy-IMG_1596.png",
+          "unitPrice": 650,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1798877403520",
+          "slug": "1-metre-100cm-pelus-ayicik-pembe",
+          "sku": "ENS-D1CE",
+          "name": "1 Metre (100cm) Peluş Ayıcık Pembe",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877392074-obkcq-IMG_1595.png",
           "unitPrice": 650,
           "stock": 99,
           "quantity": 2
