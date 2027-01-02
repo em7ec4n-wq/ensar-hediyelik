@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798877518783",
+      "sku": "ENS-N398",
+      "slug": "1-metre-100cm-pelus-ayicik-lila",
+      "name": "1 Metre (100cm) Peluş Ayıcık Lila",
+      "shortName": "1 Metre (100cm) Peluş Ayıcık Lila",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877510968-amb2l-IMG_1597.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877510968-amb2l-IMG_1597.png"
+      ],
+      "imageAlt": "1 Metre (100cm) Peluş Ayıcık Lila (ENS-N398)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798877497008",
       "sku": "ENS-JTS5",
       "slug": "1-metre-100cm-pelus-ayicik",
@@ -910,9 +938,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877498423-wbt63.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877520085-if2wd.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877500680-e7zus.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877521926-36ka1.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28035,7 +28063,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877498400,
+  "updatedAt": 1798877520077,
   "members": [
     {
       "id": "bayi-1798839373305",
