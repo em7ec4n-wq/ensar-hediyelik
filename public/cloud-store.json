@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890097857,
+  "updatedAt": 1798890112856,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37040,6 +37040,16 @@
           "unitPrice": 475,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1798879208054",
+          "slug": "25cm-pelus-ayicik",
+          "sku": "ENS-JJSE",
+          "name": "25Cm Peluş Ayıcık",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879185611-c6kuq-IMG_1626.jpeg",
+          "unitPrice": 195,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
