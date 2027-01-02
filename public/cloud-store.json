@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896681333,
+  "updatedAt": 1798896702561,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37428,6 +37428,16 @@
           "name": "erkek cüzdanlı set",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314114448-ng7cf-463B1DD1-1809-4791-A211-4C1E21D1FD35.png",
           "unitPrice": 390,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796313512477",
+          "slug": "erkek-cakmakli-set-saat",
+          "sku": "ENS-YNZZ",
+          "name": "erkek çakmaklı set saat",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313501864-s7as5-2F6DB001-E539-43F3-BDC5-E822C606CCCB.png",
+          "unitPrice": 450,
           "stock": 99,
           "quantity": 2
         }
