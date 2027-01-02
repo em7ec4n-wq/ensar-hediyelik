@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798877217950",
+      "sku": "ENS-1Y2C",
+      "slug": "kalp-prizma-kutuda-tamami-gullu-ve-ledli",
+      "name": "Kalp Prizma Kutuda tamamı Güllü ve Ledli",
+      "shortName": "Kalp Prizma Kutuda tamamı Güllü ve Ledli",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 550,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877154609-5cd25-IMG_1579.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877154609-5cd25-IMG_1579.jpeg"
+      ],
+      "imageAlt": "Kalp Prizma Kutuda tamamı Güllü ve Ledli (ENS-1Y2C)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798877116795",
       "sku": "ENS-B5BT",
       "slug": "pembe-ayicikli-ve-gullu-hosgeldin-bebek-hediyesi",
@@ -770,9 +798,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877142043-8ztna.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877220023-wfyc2.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877143817-zg3nf.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877222097-knj3w.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -27895,7 +27923,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877142036,
+  "updatedAt": 1798877220015,
   "members": [
     {
       "id": "bayi-1798839373305",
