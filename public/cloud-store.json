@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798877826033",
+      "sku": "ENS-1R42",
+      "slug": "kopuk-ayicikli-ve-gullu-premium-buket1",
+      "name": "Köpük Ayıcıklı Ve Güllü Premium Buket1",
+      "shortName": "Köpük Ayıcıklı Ve Güllü Premium Buket1",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 400,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877807295-s49eu-01CDB0CD-BDC4-4087-B7FB-4E0D0A36B96B.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877807295-s49eu-01CDB0CD-BDC4-4087-B7FB-4E0D0A36B96B.jpeg"
+      ],
+      "imageAlt": "Köpük Ayıcıklı Ve Güllü Premium Buket1 (ENS-1R42)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798877777341",
       "sku": "ENS-MTZF",
       "slug": "aynali-yazili-buket-fusya1",
@@ -1022,9 +1050,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877778641-vtilq.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877827394-6bu7z.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877779787-4mdz4.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877829033-3qwse.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28147,7 +28175,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877778633,
+  "updatedAt": 1798877827376,
   "members": [
     {
       "id": "bayi-1798839373305",
