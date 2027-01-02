@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896702561,
+  "updatedAt": 1798896713093,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37438,6 +37438,16 @@
           "name": "erkek çakmaklı set saat",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313501864-s7as5-2F6DB001-E539-43F3-BDC5-E822C606CCCB.png",
           "unitPrice": 450,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796314237151",
+          "slug": "erkek-cuzdanli-set-1",
+          "sku": "ENS-2B1B",
+          "name": "erkek cüzdanlı set 1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314187572-lilym-9F6E781F-92D5-4FB3-B204-3B9BE3ABBBF0.png",
+          "unitPrice": 390,
           "stock": 99,
           "quantity": 2
         }
