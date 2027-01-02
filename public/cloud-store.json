@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890342051,
+  "updatedAt": 1798890369628,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37138,6 +37138,16 @@
           "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876841265-yktgm-IMG_1592.png",
           "unitPrice": 175,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1798876378069",
+          "slug": "yuvarlak-puf-ayicikli-kutu",
+          "sku": "ENS-3D28",
+          "name": "yuvarlak puf ayıcıklı kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876184190-8qiyv-IMG_1576.jpeg",
+          "unitPrice": 650,
           "stock": 99,
           "quantity": 4
         }
