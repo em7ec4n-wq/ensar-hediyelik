@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798876993817",
+      "sku": "ENS-RXTX",
+      "slug": "gullu-ayicikli-ledli-kalpli-prizma-kutu",
+      "name": "Güllü & Ayıcıklı & Ledli Kalpli Prizma Kutu",
+      "shortName": "Güllü & Ayıcıklı & Ledli Kalpli Prizma Kutu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 500,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876966015-m2fx5-IMG_1582.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876966015-m2fx5-IMG_1582.jpeg"
+      ],
+      "imageAlt": "Güllü & Ayıcıklı & Ledli Kalpli Prizma Kutu (ENS-RXTX)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798876913080",
       "sku": "ENS-UOSX",
       "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm-pembe",
@@ -713,9 +741,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876914639-ck38c.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876994940-hqm8m.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876917148-awm73.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876997125-hksy4.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -27838,7 +27866,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798876914623,
+  "updatedAt": 1798876994925,
   "members": [
     {
       "id": "bayi-1798839373305",
