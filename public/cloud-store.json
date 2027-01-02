@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878254359",
+      "sku": "ENS-82JZ",
+      "slug": "lateks-gullu-aynali-buyuk-boy-buket",
+      "name": "Lateks Güllü & Aynalı Büyük Boy Buket",
+      "shortName": "Lateks Güllü & Aynalı Büyük Boy Buket",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 375,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878243459-ptqo4-IMG_1607.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878243459-ptqo4-IMG_1607.jpeg"
+      ],
+      "imageAlt": "Lateks Güllü & Aynalı Büyük Boy Buket (ENS-82JZ)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878198332",
       "sku": "ENS-PEV5",
       "slug": "tamami-gullu-kirmizi-buket-kurdeleli-pembis",
@@ -1244,9 +1272,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878199737-v1821.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878255656-7sgg8.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878200874-xj911.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878256814-k3lmp.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28369,7 +28397,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878199724,
+  "updatedAt": 1798878255640,
   "members": [
     {
       "id": "bayi-1798839373305",
