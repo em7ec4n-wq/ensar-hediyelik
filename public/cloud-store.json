@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897061473,
+  "updatedAt": 1798897083914,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37567,6 +37567,16 @@
           "sku": "ENS-PZD9",
           "name": "denge balansı pilli 3",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795943929830-sw8ek-IMG_4972.webp",
+          "unitPrice": 240,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795884785201",
+          "slug": "isikli-denge-balans-topu-orta",
+          "sku": "ENS-99IH",
+          "name": "ışıklı denge balans topu orta",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795884750056-jggob-IMG_4954.webp",
           "unitPrice": 240,
           "stock": 99,
           "quantity": 2
