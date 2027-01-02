@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878469752",
+      "sku": "ENS-4EE4",
+      "slug": "3-gullu-pembe-buket-kasa-onu-hizli-satis",
+      "name": "3 Güllü Pembe Buket ( Kasa Önü Hızlı Satış",
+      "shortName": "3 Güllü Pembe Buket ( Kasa Önü Hızlı Satış",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 100,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878441534-capmi-IMG_1611.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878441534-capmi-IMG_1611.jpeg"
+      ],
+      "imageAlt": "3 Güllü Pembe Buket ( Kasa Önü Hızlı Satış (ENS-4EE4)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878412945",
       "sku": "ENS-IBS3",
       "slug": "ledli-3-ayicik-tek-gullu-buket89",
@@ -1356,9 +1384,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878414106-b1vl8.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878471098-4vemw.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878416186-zlfc3.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878473347-tgzb6.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28481,7 +28509,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878414101,
+  "updatedAt": 1798878471087,
   "members": [
     {
       "id": "bayi-1798839373305",
