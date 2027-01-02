@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897111812,
+  "updatedAt": 1798897135187,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37590,6 +37590,16 @@
           "unitPrice": 155,
           "stock": 99,
           "quantity": 12
+        },
+        {
+          "productId": "custom-1795793873561",
+          "slug": "pls-isikli-panda",
+          "sku": "ENS-W3S6",
+          "name": "pls ışıklı panda",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793857734-ln24k-IMG_4914.webp",
+          "unitPrice": 65,
+          "stock": 99,
+          "quantity": 6
         }
       ]
     },
