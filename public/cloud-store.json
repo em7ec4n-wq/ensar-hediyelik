@@ -29173,8 +29173,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798883053233,
+  "updatedAt": 1798883753181,
   "members": [
+    {
+      "id": "bayi-1798883752134",
+      "companyName": "Elit Kitap Kırtasiye Oyuncak",
+      "contactName": "Ayyüce Sezer",
+      "phone": "05056507925",
+      "email": "",
+      "city": "Erdemli",
+      "password": "Ayyuce.95",
+      "createdAt": "02.01.2027"
+    },
     {
       "id": "bayi-1798882704169",
       "companyName": "Toptan Bayi",
