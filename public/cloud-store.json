@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890410268,
+  "updatedAt": 1798890422593,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37168,6 +37168,16 @@
           "name": "lüx lale bahçe",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797432916760-3ismi-ED9A8156-77FF-4085-8DCB-DA257BD827DF.png",
           "unitPrice": 290,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1796396916786",
+          "slug": "sevgili-isikli-biploo",
+          "sku": "ENS-OQQF",
+          "name": "sevgili ışıklı biploo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796396881663-q4nr7-IMG_0409.jpeg",
+          "unitPrice": 250,
           "stock": 99,
           "quantity": 6
         }
