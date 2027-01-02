@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884259254,
+  "updatedAt": 1798884893674,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33879,6 +33879,17 @@
           "unitPrice": 4500,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1798878526137",
+          "slug": "7-li-kadife-gullu-buket",
+          "sku": "ENS-4QIO",
+          "name": "7'li Kadife Güllü Buket",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878507633-pmikb-IMG_1612.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 20,
+          "note": "Çoğunlukla kırmızı bikaç adet de pembe olsun"
         }
       ]
     },
