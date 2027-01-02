@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798877362504",
+      "sku": "ENS-KPIZ",
+      "slug": "premium-buket-canta-love-ledli",
+      "name": "PREMİUM BUKET ÇANTA LOVE LEDLİ",
+      "shortName": "PREMİUM BUKET ÇANTA LOVE LEDLİ",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877345003-ghz6x-IMG_1594.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877345003-ghz6x-IMG_1594.jpeg"
+      ],
+      "imageAlt": "PREMİUM BUKET ÇANTA LOVE LEDLİ (ENS-KPIZ)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798877302598",
       "sku": "ENS-NREI",
       "slug": "ilindir-kutu-icerisinde-karisik-aranjman-dalli-sevgililer-gunu-ozel",
@@ -826,9 +854,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877304458-8i3tn.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877364149-p6ncl.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877306474-nm5ag.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877366207-dxn6z.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -27951,7 +27979,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877304446,
+  "updatedAt": 1798877364139,
   "members": [
     {
       "id": "bayi-1798839373305",
