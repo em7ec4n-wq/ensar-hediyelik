@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897496966,
+  "updatedAt": 1798897511780,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37740,6 +37740,16 @@
           "unitPrice": 510,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795622194255",
+          "slug": "silikon-anahtarlik-5",
+          "sku": "ENS-USRF",
+          "name": "büyük boy silikon anahtarlık 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795622177607-ymrka-bd91dda0-58fc-48cf-977d-aa9bef69cbef.jpeg",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
