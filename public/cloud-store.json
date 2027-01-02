@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901567635,
+  "updatedAt": 1798901596725,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -30956,6 +30956,16 @@
           "unitPrice": 45,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1798888309710",
+          "slug": "ayicik-ithal-lux-yuzuk-kolye-kutusu",
+          "sku": "ENS-9YYL",
+          "name": "ayıcık ithal lüx yüzük kolye kutusu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798888285475-p8b0f-IMG_1641.jpeg",
+          "unitPrice": 600,
+          "stock": 99,
+          "quantity": 5
         }
       ]
     },
