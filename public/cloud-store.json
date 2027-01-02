@@ -478,90 +478,6 @@
       ]
     },
     {
-      "id": "custom-1798876913080",
-      "sku": "ENS-UOSX",
-      "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm-pembe",
-      "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm pembe",
-      "shortName": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm pembe",
-      "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
-      "description": "",
-      "price": 175,
-      "stock": 99,
-      "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876891899-yy8g5-IMG_1593.png",
-      "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876891899-yy8g5-IMG_1593.png"
-      ],
-      "imageAlt": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm pembe (ENS-UOSX)",
-      "isConceptImage": false,
-      "isNewArrival": true,
-      "occasions": [
-        "Hediye"
-      ],
-      "giftTypes": [
-        "Hediyelik Ürünler"
-      ]
-    },
-    {
-      "id": "custom-1798876868366",
-      "sku": "ENS-R2J2",
-      "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-1-aynali-ve-gullu-35-25cm",
-      "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
-      "shortName": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
-      "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
-      "description": "",
-      "price": 175,
-      "stock": 99,
-      "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876841265-yktgm-IMG_1592.png",
-      "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876841265-yktgm-IMG_1592.png"
-      ],
-      "imageAlt": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm (ENS-R2J2)",
-      "isConceptImage": false,
-      "isNewArrival": true,
-      "occasions": [
-        "Hediye"
-      ],
-      "giftTypes": [
-        "Hediyelik Ürünler"
-      ]
-    },
-    {
-      "id": "custom-1798876802058",
-      "sku": "ENS-IA3L",
-      "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm",
-      "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm",
-      "shortName": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm",
-      "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
-      "description": "",
-      "price": 175,
-      "stock": 99,
-      "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876746766-o4cjk-IMG_1571.png",
-      "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876746766-o4cjk-IMG_1571.png"
-      ],
-      "imageAlt": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm (ENS-IA3L)",
-      "isConceptImage": false,
-      "isNewArrival": true,
-      "occasions": [
-        "Hediye"
-      ],
-      "giftTypes": [
-        "Hediyelik Ürünler"
-      ]
-    },
-    {
       "id": "custom-1798876724154",
       "sku": "ENS-UP7V",
       "slug": "silindir-kutuda-sari-papatya-ve-ayicik",
@@ -741,9 +657,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876994940-hqm8m.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876725584-4qux0.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876997125-hksy4.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876727871-w2yo0.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -27866,7 +27782,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798876994925,
+  "updatedAt": 1798877000825,
   "members": [
     {
       "id": "bayi-1798839373305",
