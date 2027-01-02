@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884964893,
+  "updatedAt": 1798884971554,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33735,69 +33735,6 @@
       "password": "5422525249v",
       "createdAt": "4.12.2026",
       "cart": [
-        {
-          "productId": "custom-1795629112209",
-          "slug": "buyuk-boy-kar-kuresi-5",
-          "sku": "ENS-CM7G",
-          "name": "büyük boy kar küresi 5",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629096968-hwrpb-e9f63fc3-85e1-48ef-9c42-0cb568bf33c2.jpeg",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 6,
-          "note": "Karışık"
-        },
-        {
-          "productId": "custom-1795600261205",
-          "slug": "orta-boy-sevgili-kar-kuresi",
-          "sku": "ENS-NGUJ",
-          "name": "orta boy sevgili kar küresi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
-          "unitPrice": 190,
-          "stock": 99,
-          "quantity": 6,
-          "note": "Karışık"
-        },
-        {
-          "productId": "custom-1795600176003",
-          "slug": "orta-boy-koca-ayi-kar-kuresi",
-          "sku": "ENS-NB7N",
-          "name": "orta boy koca ayı kar küresi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600155820-cpexu-1771ee28-4911-442e-ae4b-b2781ee263a6.jpeg",
-          "unitPrice": 190,
-          "stock": 99,
-          "quantity": 4
-        },
-        {
-          "productId": "custom-1795530829804",
-          "slug": "atli-karinca",
-          "sku": "007",
-          "name": "Atlı karınca",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530813403-de2xa-IMG_9363.jpeg",
-          "unitPrice": 175,
-          "stock": 99,
-          "quantity": 6,
-          "note": "Pembe"
-        },
-        {
-          "productId": "custom-1795793340654",
-          "slug": "yazili-kupa-bardak-koli-60-adetli",
-          "sku": "ENS-FGWA",
-          "name": "yazılı kupa bardak koli 60 adetli",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793310713-c33pa-281c81fa-9394-49a1-a762-1a9634882223.jpeg",
-          "unitPrice": 3900,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1795793294688",
-          "slug": "el-dekorlu-kupa-koli-60-adetli",
-          "sku": "ENS-L5KF",
-          "name": "el dekorlu kupa koli 60 adetli",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793266837-g7e8u-3832d9c8-8f3a-4d16-958a-2a521597d93a.jpeg",
-          "unitPrice": 4500,
-          "stock": 99,
-          "quantity": 1
-        },
         {
           "productId": "custom-1798878526137",
           "slug": "7-li-kadife-gullu-buket",
