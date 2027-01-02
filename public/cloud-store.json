@@ -28957,7 +28957,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880394535,
+  "updatedAt": 1798880443004,
   "members": [
     {
       "id": "bayi-1798880232045",
@@ -28996,6 +28996,16 @@
           "name": "yuvarlak puf ayıcıklı kutu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876184190-8qiyv-IMG_1576.jpeg",
           "unitPrice": 650,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1795801103021",
+          "slug": "sevgili-lux-isikli-ahsap",
+          "sku": "ENS-SXTL",
+          "name": "sevgili lüx ışıklı ahşap",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795801092902-rut9z-C4CFD05E-5E72-4F41-8B5F-06A4E3EF8504.png",
+          "unitPrice": 275,
           "stock": 99,
           "quantity": 3
         }
