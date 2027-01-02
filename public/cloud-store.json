@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884966130,
+  "updatedAt": 1798884967257,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33735,17 +33735,6 @@
       "password": "5422525249v",
       "createdAt": "4.12.2026",
       "cart": [
-        {
-          "productId": "custom-1795600261205",
-          "slug": "orta-boy-sevgili-kar-kuresi",
-          "sku": "ENS-NGUJ",
-          "name": "orta boy sevgili kar küresi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600226377-4vxut-9c9a0257-4828-41a3-be79-c22fe6a0f7f9.jpeg",
-          "unitPrice": 190,
-          "stock": 99,
-          "quantity": 6,
-          "note": "Karışık"
-        },
         {
           "productId": "custom-1795600176003",
           "slug": "orta-boy-koca-ayi-kar-kuresi",
