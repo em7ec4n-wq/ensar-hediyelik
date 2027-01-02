@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798905028450,
+  "updatedAt": 1798905070431,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -34827,6 +34827,16 @@
           "unitPrice": 270,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "custom-1795428042634",
+          "slug": "penguen-pelus-30-cm-ens-42633",
+          "sku": "ENS-42633",
+          "name": "Penguen peluş 30 cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795428000869-tra1u-IMG_4500.jpeg",
+          "unitPrice": 335,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
