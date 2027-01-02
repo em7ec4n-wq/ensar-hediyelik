@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884969564,
+  "updatedAt": 1798884968429,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33735,6 +33735,17 @@
       "password": "5422525249v",
       "createdAt": "4.12.2026",
       "cart": [
+        {
+          "productId": "custom-1795530829804",
+          "slug": "atli-karinca",
+          "sku": "007",
+          "name": "Atlı karınca",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530813403-de2xa-IMG_9363.jpeg",
+          "unitPrice": 175,
+          "stock": 99,
+          "quantity": 6,
+          "note": "Pembe"
+        },
         {
           "productId": "custom-1795793340654",
           "slug": "yazili-kupa-bardak-koli-60-adetli",
