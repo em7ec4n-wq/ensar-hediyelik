@@ -28957,7 +28957,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880505820,
+  "updatedAt": 1798880529561,
   "members": [
     {
       "id": "bayi-1798880232045",
@@ -29018,6 +29018,16 @@
           "unitPrice": 290,
           "stock": 99,
           "quantity": 7
+        },
+        {
+          "productId": "custom-1795795254816",
+          "slug": "dilek-sisesi",
+          "sku": "ENS-OOKR",
+          "name": "dilek şişesi",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795229076-o4fqq-IMG_9823.jpeg",
+          "unitPrice": 20,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
