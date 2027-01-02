@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884947539,
+  "updatedAt": 1798884954722,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33735,16 +33735,6 @@
       "password": "5422525249v",
       "createdAt": "4.12.2026",
       "cart": [
-        {
-          "productId": "custom-1797283024703",
-          "slug": "muzikli-atlikarinca",
-          "sku": "ENS-7Y9Y",
-          "name": "müzikli atlıkarınca",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1797283010237-fkadz-IMG_0868.jpeg",
-          "unitPrice": 190,
-          "stock": 99,
-          "quantity": 10
-        },
         {
           "productId": "custom-1796401077416",
           "slug": "telefon-vamtuzu",
