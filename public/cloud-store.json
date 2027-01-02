@@ -28957,7 +28957,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880618599,
+  "updatedAt": 1798880654578,
   "members": [
     {
       "id": "bayi-1798880232045",
@@ -29058,6 +29058,16 @@
           "unitPrice": 428,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1798878469752",
+          "slug": "3-gullu-pembe-buket-kasa-onu-hizli-satis",
+          "sku": "ENS-4EE4",
+          "name": "3 Güllü Pembe Buket ( Kasa Önü Hızlı Satış",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878441534-capmi-IMG_1611.jpeg",
+          "unitPrice": 100,
+          "stock": 99,
+          "quantity": 20
         }
       ]
     },
