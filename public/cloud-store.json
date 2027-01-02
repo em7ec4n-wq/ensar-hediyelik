@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897202422,
+  "updatedAt": 1798897211828,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37647,6 +37647,16 @@
           "sku": "ENS-2P7E",
           "name": "ışıklı silikon biblo 3",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794775343-vflzi-IMG_4929.webp",
+          "unitPrice": 135,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1795794907245",
+          "slug": "isikli-silikon-biblo-5",
+          "sku": "ENS-E9HN",
+          "name": "ışıklı silikon biblo 5",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795794856533-2o612-IMG_4931.webp",
           "unitPrice": 135,
           "stock": 99,
           "quantity": 4
