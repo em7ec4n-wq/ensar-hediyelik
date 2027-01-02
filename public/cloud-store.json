@@ -29173,8 +29173,17 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798881231357,
+  "updatedAt": 1798882705194,
   "members": [
+    {
+      "id": "bayi-1798882704169",
+      "companyName": "Toptan Bayi",
+      "contactName": "Bayi Yetkilisi",
+      "phone": "5323843333",
+      "city": "",
+      "password": "Punta2580",
+      "createdAt": "02.01.2027"
+    },
     {
       "id": "bayi-1798880232045",
       "companyName": "busem oyuncak",
