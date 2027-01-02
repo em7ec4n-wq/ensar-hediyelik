@@ -450,6 +450,35 @@
   ],
   "products": [
     {
+      "id": "custom-1798879250751",
+      "sku": "ENS-U0FQ",
+      "slug": "25cm-pelus-ayicik-24",
+      "name": "25Cm Peluş Ayıcık 24",
+      "shortName": "25Cm Peluş Ayıcık 24",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu",
+        "peluslar"
+      ],
+      "description": "",
+      "price": 195,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879232345-irkke-IMG_1627.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879232345-irkke-IMG_1627.jpeg"
+      ],
+      "imageAlt": "25Cm Peluş Ayıcık 24 (ENS-U0FQ)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798879208054",
       "sku": "ENS-JJSE",
       "slug": "25cm-pelus-ayicik",
@@ -1803,9 +1832,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879209397-tdh2p.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879252021-n4kvm.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879210690-6dtxh.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879253158-zhdo5.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28928,7 +28957,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798879209373,
+  "updatedAt": 1798879252012,
   "members": [
     {
       "id": "bayi-1798839373305",
