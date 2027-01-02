@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798877302598",
+      "sku": "ENS-NREI",
+      "slug": "ilindir-kutu-icerisinde-karisik-aranjman-dalli-sevgililer-gunu-ozel",
+      "name": "ilindir Kutu İçerisinde Karışık Aranjman Dallı ( Sevgililer Günü Özel )",
+      "shortName": "ilindir Kutu İçerisinde Karışık Aranjman Dallı ( Sevgililer Günü Özel )",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 650,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877254314-bwezu-IMG_1580.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877254314-bwezu-IMG_1580.jpeg"
+      ],
+      "imageAlt": "ilindir Kutu İçerisinde Karışık Aranjman Dallı ( Sevgililer Günü Özel ) (ENS-NREI)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798877217950",
       "sku": "ENS-1Y2C",
       "slug": "kalp-prizma-kutuda-tamami-gullu-ve-ledli",
@@ -478,6 +506,35 @@
       ]
     },
     {
+      "id": "custom-1798877116795",
+      "sku": "ENS-B5BT",
+      "slug": "pembe-ayicikli-ve-gullu-hosgeldin-bebek-hediyesi",
+      "name": "Pembe Ayıcıklı Ve Güllü Hoşgeldin Bebek Hediyesi",
+      "shortName": "Pembe Ayıcıklı Ve Güllü Hoşgeldin Bebek Hediyesi",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 750,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877138319-aeol6-IMG_1572.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877138319-aeol6-IMG_1572.jpeg",
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877046758-oozwn-IMG_1572.jpeg"
+      ],
+      "imageAlt": "Pembe Ayıcıklı Ve Güllü Hoşgeldin Bebek Hediyesi (ENS-B5BT)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798876993817",
       "sku": "ENS-RXTX",
       "slug": "gullu-ayicikli-ledli-kalpli-prizma-kutu",
@@ -496,6 +553,90 @@
         "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876966015-m2fx5-IMG_1582.jpeg"
       ],
       "imageAlt": "Güllü & Ayıcıklı & Ledli Kalpli Prizma Kutu (ENS-RXTX)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798876913080",
+      "sku": "ENS-UOSX",
+      "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm-pembe",
+      "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm pembe",
+      "shortName": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm pembe",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 175,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876891899-yy8g5-IMG_1593.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876891899-yy8g5-IMG_1593.png"
+      ],
+      "imageAlt": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm pembe (ENS-UOSX)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798876868366",
+      "sku": "ENS-R2J2",
+      "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-1-aynali-ve-gullu-35-25cm",
+      "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
+      "shortName": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 175,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876841265-yktgm-IMG_1592.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876841265-yktgm-IMG_1592.png"
+      ],
+      "imageAlt": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm (ENS-R2J2)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798876802058",
+      "sku": "ENS-IA3L",
+      "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm",
+      "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm",
+      "shortName": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 175,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876746766-o4cjk-IMG_1571.png",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876746766-o4cjk-IMG_1571.png"
+      ],
+      "imageAlt": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm (ENS-IA3L)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -685,9 +826,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876725584-4qux0.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877304458-8i3tn.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876727871-w2yo0.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877306474-nm5ag.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -27810,7 +27951,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877229739,
+  "updatedAt": 1798877304446,
   "members": [
     {
       "id": "bayi-1798839373305",
