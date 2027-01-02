@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901565578,
+  "updatedAt": 1798901564680,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -30956,6 +30956,16 @@
           "unitPrice": 45,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1795885024029",
+          "slug": "aynali-denge-balans-topu-kck",
+          "sku": "ENS-NMD5",
+          "name": "aynalı denge balans topu kçk",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795885001410-9sfew-IMG_4960.webp",
+          "unitPrice": 175,
+          "stock": 99,
+          "quantity": 6
         },
         {
           "productId": "custom-1795884785201",
