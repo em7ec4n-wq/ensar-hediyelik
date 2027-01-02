@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901832690,
+  "updatedAt": 1798901843909,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -31103,6 +31103,16 @@
           "sku": "ENS-8GGD",
           "name": "Tamamı Güllü Kırmızı Buket Kurdeleli 6",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878092183-uwgyd-IMG_1604.jpeg",
+          "unitPrice": 580,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1798878040663",
+          "slug": "tamami-gullu-kirmizi-buket-kurdeleli",
+          "sku": "ENS-ZI0Z",
+          "name": "Tamamı Güllü Kırmızı Buket2 Kurdeleli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878026883-nt34q-IMG_1603.jpeg",
           "unitPrice": 580,
           "stock": 99,
           "quantity": 10
