@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798904699006,
+  "updatedAt": 1798904706491,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -34667,6 +34667,16 @@
           "unitPrice": 550,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1798876993817",
+          "slug": "gullu-ayicikli-ledli-kalpli-prizma-kutu",
+          "sku": "ENS-RXTX",
+          "name": "Güllü & Ayıcıklı & Ledli Kalpli Prizma Kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876966015-m2fx5-IMG_1582.jpeg",
+          "unitPrice": 500,
+          "stock": 99,
+          "quantity": 7
         }
       ]
     },
