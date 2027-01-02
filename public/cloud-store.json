@@ -28957,7 +28957,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880363753,
+  "updatedAt": 1798880377752,
   "members": [
     {
       "id": "bayi-1798880232045",
@@ -28975,6 +28975,16 @@
           "sku": "ENS-KQDR",
           "name": "silindir  Kutu Full Güllü & İncili ( Sevgililer Günü Özel )",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876410425-ciydr-IMG_1578.jpeg",
+          "unitPrice": 550,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1798876543462",
+          "slug": "silindir-kutu-icerisinde-full-gullu-incili-sevgililer-gunu-ozel",
+          "sku": "ENS-QGEN",
+          "name": "Silindir Kutu İçerisinde Full Güllü & İncili ( Sevgililer Günü Özel )",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876509414-jxwqh-IMG_1581.jpeg",
           "unitPrice": 550,
           "stock": 99,
           "quantity": 3
