@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901768100,
+  "updatedAt": 1798901793522,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -31076,6 +31076,16 @@
           "unitPrice": 425,
           "stock": 99,
           "quantity": 20
+        },
+        {
+          "productId": "custom-1798878378106",
+          "slug": "papatyali-2-ayicikli-buyuk-boy-buket7",
+          "sku": "ENS-T410",
+          "name": "Papatyalı 2 Ayıcıklı Büyük Boy Buket7",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878318039-lfser-IMG_1609.jpeg",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 10
         }
       ]
     },
