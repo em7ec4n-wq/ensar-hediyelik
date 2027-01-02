@@ -450,34 +450,6 @@
   ],
   "products": [
     {
-      "id": "custom-1798877403520",
-      "sku": "ENS-D1CE",
-      "slug": "1-metre-100cm-pelus-ayicik-pembe",
-      "name": "1 Metre (100cm) Peluş Ayıcık Pembe",
-      "shortName": "1 Metre (100cm) Peluş Ayıcık Pembe",
-      "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
-      "description": "",
-      "price": 650,
-      "stock": 99,
-      "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877392074-obkcq-IMG_1595.png",
-      "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877392074-obkcq-IMG_1595.png"
-      ],
-      "imageAlt": "1 Metre (100cm) Peluş Ayıcık Pembe (ENS-D1CE)",
-      "isConceptImage": false,
-      "isNewArrival": true,
-      "occasions": [
-        "Hediye"
-      ],
-      "giftTypes": [
-        "Hediyelik Ürünler"
-      ]
-    },
-    {
       "id": "custom-1798877362504",
       "sku": "ENS-KPIZ",
       "slug": "premium-buket-canta-love-ledli",
@@ -28007,7 +27979,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877436106,
+  "updatedAt": 1798877437569,
   "members": [
     {
       "id": "bayi-1798839373305",
