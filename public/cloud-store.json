@@ -29173,8 +29173,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798883872070,
+  "updatedAt": 1798884259254,
   "members": [
+    {
+      "id": "bayi-1798884258948",
+      "companyName": "Zümra takı",
+      "contactName": "Zehra bingöl",
+      "phone": "5411530486",
+      "email": "",
+      "city": "Muş",
+      "password": "zümratakı",
+      "createdAt": "2.01.2027"
+    },
     {
       "id": "bayi-1798882704169",
       "companyName": "Toptan Bayi",
