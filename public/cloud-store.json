@@ -450,6 +450,35 @@
   ],
   "products": [
     {
+      "id": "custom-1798879297746",
+      "sku": "ENS-TWCX",
+      "slug": "buyuk-kafali-50cm-hello-kityy-100-pelus",
+      "name": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ",
+      "shortName": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu",
+        "peluslar"
+      ],
+      "description": "",
+      "price": 475,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879281315-w4shn-IMG_1628.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879281315-w4shn-IMG_1628.jpeg"
+      ],
+      "imageAlt": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ (ENS-TWCX)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798879250751",
       "sku": "ENS-U0FQ",
       "slug": "25cm-pelus-ayicik-24",
@@ -1832,9 +1861,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879252021-n4kvm.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879299135-l9220.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879253158-zhdo5.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879300511-rqzy0.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28957,7 +28986,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798879252012,
+  "updatedAt": 1798879299117,
   "members": [
     {
       "id": "bayi-1798839373305",
