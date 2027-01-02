@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878412945",
+      "sku": "ENS-IBS3",
+      "slug": "ledli-3-ayicik-tek-gullu-buket89",
+      "name": "Ledli 3 Ayıcık Tek Güllü Buket89",
+      "shortName": "Ledli 3 Ayıcık Tek Güllü Buket89",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 225,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878392420-p8gpi-IMG_1610.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878392420-p8gpi-IMG_1610.jpeg"
+      ],
+      "imageAlt": "Ledli 3 Ayıcık Tek Güllü Buket89 (ENS-IBS3)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878378106",
       "sku": "ENS-T410",
       "slug": "papatyali-2-ayicikli-buyuk-boy-buket7",
@@ -1328,9 +1356,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878379697-i67sl.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878414106-b1vl8.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878381887-roj5t.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878416186-zlfc3.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28453,7 +28481,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878379692,
+  "updatedAt": 1798878414101,
   "members": [
     {
       "id": "bayi-1798839373305",
