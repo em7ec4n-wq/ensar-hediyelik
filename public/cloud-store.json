@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798905108654,
+  "updatedAt": 1798905145023,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -34847,6 +34847,16 @@
           "unitPrice": 270,
           "stock": 99,
           "quantity": 10
+        },
+        {
+          "productId": "custom-1795796045061",
+          "slug": "ahsap-isikli-cerceve-3",
+          "sku": "ENS-PEOZ",
+          "name": "ahşap ışıklı çerçeve 3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795796002494-7saue-IMG_4924.webp",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 5
         }
       ]
     },
