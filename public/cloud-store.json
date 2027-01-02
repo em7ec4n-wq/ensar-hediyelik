@@ -29269,7 +29269,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798888064904,
+  "updatedAt": 1798888082529,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -29417,6 +29417,16 @@
           "name": "orta boy koca ayı kar küresi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795600155820-cpexu-1771ee28-4911-442e-ae4b-b2781ee263a6.jpeg",
           "unitPrice": 190,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1795629085108",
+          "slug": "buyuk-boy-kar-kuresi-4",
+          "sku": "ENS-J1QY",
+          "name": "büyük boy kar küresi 4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629024698-10bm4-5addfe64-0994-49f8-80ff-eed973374d68.jpeg",
+          "unitPrice": 275,
           "stock": 99,
           "quantity": 2
         }
