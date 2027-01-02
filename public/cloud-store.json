@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890422593,
+  "updatedAt": 1798890445634,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37180,6 +37180,16 @@
           "unitPrice": 250,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "custom-1796401748738",
+          "slug": "lux-cantali-kolye-yuzuk-kutu",
+          "sku": "ENS-LV0B",
+          "name": "lüx çantalı kolye yüzük kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401715179-koc13-IMG_0437.jpeg",
+          "unitPrice": 190,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
