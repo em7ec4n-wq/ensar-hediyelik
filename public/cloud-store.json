@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798904706491,
+  "updatedAt": 1798904713726,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -34677,6 +34677,16 @@
           "unitPrice": 500,
           "stock": 99,
           "quantity": 7
+        },
+        {
+          "productId": "custom-1798876913080",
+          "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm-pembe",
+          "sku": "ENS-UOSX",
+          "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm pembe",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876891899-yy8g5-IMG_1593.png",
+          "unitPrice": 175,
+          "stock": 99,
+          "quantity": 10
         }
       ]
     },
