@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896655393,
+  "updatedAt": 1798896669816,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37410,6 +37410,16 @@
           "unitPrice": 450,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1796313445285",
+          "slug": "erkek-saat-set",
+          "sku": "ENS-RQ39",
+          "name": "erkek saat set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313439840-v9uyk-1399044B-A4A2-4C6E-A1A9-E0C3BCB6EE18.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
