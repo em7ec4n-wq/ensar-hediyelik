@@ -478,34 +478,6 @@
       ]
     },
     {
-      "id": "custom-1798876475608",
-      "sku": "ENS-KQDR",
-      "slug": "silindir-kutu-full-gullu-incili-sevgililer-gunu-ozel",
-      "name": "silindir  Kutu Full Güllü & İncili ( Sevgililer Günü Özel )",
-      "shortName": "silindir  Kutu Full Güllü & İncili ( Sevgililer Günü Özel )",
-      "categorySlug": "hediyelik-urunler",
-      "extraCategorySlugs": [
-        "sevgililer-gunu"
-      ],
-      "description": "",
-      "price": 550,
-      "stock": 99,
-      "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876410425-ciydr-IMG_1578.jpeg",
-      "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876410425-ciydr-IMG_1578.jpeg"
-      ],
-      "imageAlt": "silindir  Kutu Full Güllü & İncili ( Sevgililer Günü Özel ) (ENS-KQDR)",
-      "isConceptImage": false,
-      "isNewArrival": true,
-      "occasions": [
-        "Hediye"
-      ],
-      "giftTypes": [
-        "Hediyelik Ürünler"
-      ]
-    },
-    {
       "id": "custom-1798876378069",
       "sku": "ENS-3D28",
       "slug": "yuvarlak-puf-ayicikli-kutu",
@@ -545,9 +517,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876545630-420i1.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876379626-zlp9e.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876547565-09eq2.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876381855-ayxpl.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -27670,7 +27642,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798876545615,
+  "updatedAt": 1798876617918,
   "members": [
     {
       "id": "bayi-1798839373305",
