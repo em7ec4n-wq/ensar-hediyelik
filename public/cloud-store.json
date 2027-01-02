@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896844069,
+  "updatedAt": 1798896881050,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37500,6 +37500,16 @@
           "unitPrice": 3900,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795791987911",
+          "slug": "cicekli-cam-bardak",
+          "sku": "ENS-49MV",
+          "name": "çiçekli cam bardak",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795791975104-yy2xr-IMG_9792.jpeg",
+          "unitPrice": 90,
+          "stock": 99,
+          "quantity": 12
         }
       ]
     },
