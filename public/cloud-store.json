@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798904592758,
+  "updatedAt": 1798904640849,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -34621,12 +34621,24 @@
     {
       "id": "bayi-1796320135143",
       "companyName": "Mars",
-      "contactName": "Emre Taştepe",
-      "phone": "05075512852",
+      "contactName": "Emre taştepe",
+      "phone": "5075512852",
       "email": "",
-      "city": "Şereflikoçhisar ankara",
-      "password": "Yet6880315",
-      "createdAt": "3.12.2026"
+      "city": "Ankara şereflikoçhisar",
+      "password": "yet6880315",
+      "createdAt": "3.12.2026",
+      "cart": [
+        {
+          "productId": "custom-1798879491799",
+          "slug": "puffy-pelus-tavsanli-kumas-icerisinde-kirmizi-guller",
+          "sku": "ENS-XMNX",
+          "name": "Puffy Peluş Tavşanlı Kumaş İçerisinde Kırmızı Güller",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879474283-s8e1a-4A24715C-7F87-4A6D-B8D3-D7C743E27FC8.png",
+          "unitPrice": 750,
+          "stock": 99,
+          "quantity": 2
+        }
+      ]
     },
     {
       "id": "bayi-1796309985700",
