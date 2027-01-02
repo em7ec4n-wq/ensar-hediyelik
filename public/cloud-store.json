@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896145709,
+  "updatedAt": 1798896159965,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37270,6 +37270,16 @@
           "unitPrice": 275,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1795628644313",
+          "slug": "buyuk-boy-kar-kuresi-2",
+          "sku": "ENS-242X",
+          "name": "büyük boy kar küresi 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628628333-os8n0-94da3d66-95fe-4d96-991b-18d5b01465fe.jpeg",
+          "unitPrice": 275,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
