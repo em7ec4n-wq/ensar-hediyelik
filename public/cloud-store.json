@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897297884,
+  "updatedAt": 1798897330330,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37690,6 +37690,16 @@
           "unitPrice": 125,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "custom-1795681131365",
+          "slug": "isikli-ayicik",
+          "sku": "ENS-PI9F",
+          "name": "ışıklı ayıcık",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795681072794-nktqh-IMG_0749.webp",
+          "unitPrice": 420,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
