@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897211828,
+  "updatedAt": 1798897265798,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37660,6 +37660,16 @@
           "unitPrice": 135,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1795682173889",
+          "slug": "star-master",
+          "sku": "ENS-9Q6M",
+          "name": "star master",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682054874-6xghh-IMG_0761.webp",
+          "unitPrice": 160,
+          "stock": 99,
+          "quantity": 6
         }
       ]
     },
