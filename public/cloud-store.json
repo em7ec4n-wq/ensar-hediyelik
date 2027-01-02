@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897330330,
+  "updatedAt": 1798897341095,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37700,6 +37700,16 @@
           "unitPrice": 420,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795681061074",
+          "slug": "isikli-guller",
+          "sku": "ENS-KXK4",
+          "name": "ışıklı güller",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795680860472-3zcs4-IMG_0748.webp",
+          "unitPrice": 420,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
