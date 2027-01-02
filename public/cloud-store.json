@@ -29297,8 +29297,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897511780,
+  "updatedAt": 1798898588897,
   "members": [
+    {
+      "id": "bayi-1798898586504",
+      "companyName": "b.k.fincan hediyelik",
+      "contactName": "Burcu kara",
+      "phone": "5456825830",
+      "email": "",
+      "city": "İstanbul",
+      "password": "258077",
+      "createdAt": "02.01.2027"
+    },
     {
       "id": "bayi-1798886570967",
       "companyName": "Dinçer oyuncak",
