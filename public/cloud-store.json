@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901809444,
+  "updatedAt": 1798901832690,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -31094,6 +31094,16 @@
           "name": "Ledli 3 Ayıcık Tek Güllü Buket89",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878392420-p8gpi-IMG_1610.jpeg",
           "unitPrice": 225,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1798878166871",
+          "slug": "tamami-gullu-kirmizi-buket-kurdeleli-6",
+          "sku": "ENS-8GGD",
+          "name": "Tamamı Güllü Kırmızı Buket Kurdeleli 6",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878092183-uwgyd-IMG_1604.jpeg",
+          "unitPrice": 580,
           "stock": 99,
           "quantity": 10
         }
