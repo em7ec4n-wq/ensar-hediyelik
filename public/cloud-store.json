@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896257682,
+  "updatedAt": 1798896281983,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37350,6 +37350,16 @@
           "unitPrice": 290,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "custom-1795460599490",
+          "slug": "muzik-kut-gitar-2",
+          "sku": "32",
+          "name": "Müzik kut.gitar",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460560953-3b0pa-IMG_9299.png",
+          "unitPrice": 245,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
