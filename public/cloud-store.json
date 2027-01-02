@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901866512,
+  "updatedAt": 1798901875672,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -31133,6 +31133,16 @@
           "sku": "ENS-PONC",
           "name": "Köpük Ayıcıklı Ve Güllü Premium Buket4",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877852716-n9bd1-931BAD07-CD8F-435C-A312-16ACD09146FC.jpeg",
+          "unitPrice": 400,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1798877826033",
+          "slug": "kopuk-ayicikli-ve-gullu-premium-buket1",
+          "sku": "ENS-1R42",
+          "name": "Köpük Ayıcıklı Ve Güllü Premium Buket1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877807295-s49eu-01CDB0CD-BDC4-4087-B7FB-4E0D0A36B96B.jpeg",
           "unitPrice": 400,
           "stock": 99,
           "quantity": 10
