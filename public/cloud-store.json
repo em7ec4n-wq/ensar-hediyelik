@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896974178,
+  "updatedAt": 1798896983988,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37530,6 +37530,16 @@
           "unitPrice": 200,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "custom-1795772593787",
+          "slug": "dekoratif-metal-motor-biblo",
+          "sku": "ENS-GIFQ",
+          "name": "dekoratif metal motor biblo",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795772565341-o7jcl-IMG_4863.webp",
+          "unitPrice": 355,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
