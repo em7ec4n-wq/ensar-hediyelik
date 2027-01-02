@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890120427,
+  "updatedAt": 1798890133358,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37058,6 +37058,16 @@
           "name": "25Cm Peluş Ayıcık 24",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879232345-irkke-IMG_1627.jpeg",
           "unitPrice": 195,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1798879162982",
+          "slug": "40cm-buyuk-kafali-pelus-stick",
+          "sku": "ENS-4Z40",
+          "name": "40CM Büyük Kafalı Peluş Stick",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879151631-yh8tc-IMG_1625.jpeg",
+          "unitPrice": 450,
           "stock": 99,
           "quantity": 2
         }
