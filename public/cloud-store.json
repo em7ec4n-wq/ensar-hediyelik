@@ -450,6 +450,60 @@
   ],
   "products": [
     {
+      "id": "custom-1798876378069",
+      "sku": "ENS-3D28",
+      "slug": "yuvarlak-puf-ayicikli-kutu",
+      "name": "yuvarlak puf ayıcıklı kutu",
+      "shortName": "yuvarlak puf ayıcıklı kutu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 650,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876184190-8qiyv-IMG_1576.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876184190-8qiyv-IMG_1576.jpeg"
+      ],
+      "imageAlt": "yuvarlak puf ayıcıklı kutu (ENS-3D28)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
+      "id": "custom-1798368236534",
+      "sku": "ENS-S9FC",
+      "slug": "3-d-kalem",
+      "name": "3 d kalem",
+      "shortName": "3 d kalem",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876379626-zlp9e.jpg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876381855-ayxpl.jpg"
+      ],
+      "imageAlt": "3 d kalem (ENS-S9FC)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798294311280",
       "sku": "ENS-2N4I",
       "slug": "kum-saatli-ahsap-dekor",
@@ -27560,7 +27614,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798839374259,
+  "updatedAt": 1798876379608,
   "members": [
     {
       "id": "bayi-1798839373305",
