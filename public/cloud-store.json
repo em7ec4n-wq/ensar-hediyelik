@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896372070,
+  "updatedAt": 1798896384421,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37390,6 +37390,16 @@
           "unitPrice": 450,
           "stock": 99,
           "quantity": 4
+        },
+        {
+          "productId": "custom-1796313302464",
+          "slug": "erkek-saatli-set-2",
+          "sku": "ENS-J8NZ",
+          "name": "erkek saatli set 2",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796313235337-2cpcl-85E49EC0-A869-4CCF-9944-E895A7102464.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
