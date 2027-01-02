@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798879162982",
+      "sku": "ENS-4Z40",
+      "slug": "40cm-buyuk-kafali-pelus-stick",
+      "name": "40CM Büyük Kafalı Peluş Stick",
+      "shortName": "40CM Büyük Kafalı Peluş Stick",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 450,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879151631-yh8tc-IMG_1625.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879151631-yh8tc-IMG_1625.jpeg"
+      ],
+      "imageAlt": "40CM Büyük Kafalı Peluş Stick (ENS-4Z40)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798879065968",
       "sku": "ENS-1LWU",
       "slug": "karisik-cicekli-aranjman-canta-007",
@@ -1746,9 +1774,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879067070-u2ot4.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879164436-9b63t.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879068134-tdkug.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879165553-dhmof.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28871,7 +28899,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798879067053,
+  "updatedAt": 1798879164423,
   "members": [
     {
       "id": "bayi-1798839373305",
