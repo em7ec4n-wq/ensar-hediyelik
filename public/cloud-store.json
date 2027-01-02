@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896360944,
+  "updatedAt": 1798896372070,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37377,6 +37377,16 @@
           "sku": "ENS-N6HH",
           "name": "erkek set",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796227194055-5iv7m-5914519A-5F24-4AC8-9DF7-4EF1D34EF218.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 4
+        },
+        {
+          "productId": "custom-1796312307319",
+          "slug": "erkek-saatli-set",
+          "sku": "ENS-9225",
+          "name": "erkek saatli set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796312294237-zgxsd-F7792CC3-AEEB-4B24-9AD0-05B461F79983.png",
           "unitPrice": 450,
           "stock": 99,
           "quantity": 4
