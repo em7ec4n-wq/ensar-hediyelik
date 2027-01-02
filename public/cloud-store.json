@@ -28957,7 +28957,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880377752,
+  "updatedAt": 1798880394535,
   "members": [
     {
       "id": "bayi-1798880232045",
@@ -28986,6 +28986,16 @@
           "name": "Silindir Kutu İçerisinde Full Güllü & İncili ( Sevgililer Günü Özel )",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876509414-jxwqh-IMG_1581.jpeg",
           "unitPrice": 550,
+          "stock": 99,
+          "quantity": 3
+        },
+        {
+          "productId": "custom-1798876378069",
+          "slug": "yuvarlak-puf-ayicikli-kutu",
+          "sku": "ENS-3D28",
+          "name": "yuvarlak puf ayıcıklı kutu",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876184190-8qiyv-IMG_1576.jpeg",
+          "unitPrice": 650,
           "stock": 99,
           "quantity": 3
         }
