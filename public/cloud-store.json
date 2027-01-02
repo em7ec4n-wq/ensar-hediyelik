@@ -450,11 +450,11 @@
   ],
   "products": [
     {
-      "id": "custom-1798876802058",
-      "sku": "ENS-IA3L",
-      "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm",
-      "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm",
-      "shortName": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm",
+      "id": "custom-1798876868366",
+      "sku": "ENS-R2J2",
+      "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-1-aynali-ve-gullu-35-25cm",
+      "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
+      "shortName": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
         "sevgililer-gunu"
@@ -463,11 +463,11 @@
       "price": 175,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876746766-o4cjk-IMG_1571.png",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876841265-yktgm-IMG_1592.png",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876746766-o4cjk-IMG_1571.png"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876841265-yktgm-IMG_1592.png"
       ],
-      "imageAlt": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm (ENS-IA3L)",
+      "imageAlt": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm (ENS-R2J2)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -27782,7 +27782,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798876849762,
+  "updatedAt": 1798876873596,
   "members": [
     {
       "id": "bayi-1798839373305",
