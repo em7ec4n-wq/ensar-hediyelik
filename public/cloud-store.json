@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896713093,
+  "updatedAt": 1798896717847,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37447,6 +37447,16 @@
           "sku": "ENS-2B1B",
           "name": "erkek cüzdanlı set 1",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314187572-lilym-9F6E781F-92D5-4FB3-B204-3B9BE3ABBBF0.png",
+          "unitPrice": 390,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1796314164667",
+          "slug": "erkek-cuzdanli-set3",
+          "sku": "ENS-5QP9",
+          "name": "erkek cüzdanlı set3",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796314153906-z9onj-C0B6F7B8-8CCA-4D2D-8034-0BDCA0BFE3A2.png",
           "unitPrice": 390,
           "stock": 99,
           "quantity": 2
