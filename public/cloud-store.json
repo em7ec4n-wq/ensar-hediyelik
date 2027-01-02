@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896905309,
+  "updatedAt": 1798896974178,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37520,6 +37520,16 @@
           "unitPrice": 900,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795772665130",
+          "slug": "metall-motor",
+          "sku": "ENS-6Y67",
+          "name": "metall motor",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795772621836-8zqfs-IMG_4864.webp",
+          "unitPrice": 200,
+          "stock": 99,
+          "quantity": 6
         }
       ]
     },
