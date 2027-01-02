@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798904956405,
+  "updatedAt": 1798904985571,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -34797,6 +34797,16 @@
           "unitPrice": 900,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1795679752543",
+          "slug": "sulu-kum-saati-8",
+          "sku": "ENS-AY5O",
+          "name": "sulu kum saati 8",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795679740931-g2h9f-IMG_4804.webp",
+          "unitPrice": 250,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
