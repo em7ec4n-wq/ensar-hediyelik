@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798885332258,
+  "updatedAt": 1798885370729,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33810,6 +33810,17 @@
           "stock": 99,
           "quantity": 40,
           "note": "Çoğunlukla kırmızı ve bordo olsun"
+        },
+        {
+          "productId": "custom-1798876868366",
+          "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-1-aynali-ve-gullu-35-25cm",
+          "sku": "ENS-R2J2",
+          "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876841265-yktgm-IMG_1592.png",
+          "unitPrice": 175,
+          "stock": 99,
+          "quantity": 15,
+          "note": "Kırmızı olsun"
         }
       ]
     },
