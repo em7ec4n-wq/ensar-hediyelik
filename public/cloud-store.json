@@ -450,24 +450,25 @@
   ],
   "products": [
     {
-      "id": "custom-1798879342853",
-      "sku": "ENS-95VO",
-      "slug": "ince-uzun-silindir-kurk-kumasi-hazir-buketlik-bos-kopuklu",
-      "name": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü",
-      "shortName": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü",
+      "id": "custom-1798879297746",
+      "sku": "ENS-TWCX",
+      "slug": "buyuk-kafali-50cm-hello-kityy-100-pelus",
+      "name": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ",
+      "shortName": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
-        "sevgililer-gunu"
+        "sevgililer-gunu",
+        "peluslar"
       ],
       "description": "",
-      "price": 250,
+      "price": 475,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879325838-jct1w-IMG_1629.png",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879281315-w4shn-IMG_1628.jpeg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879325838-jct1w-IMG_1629.png"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879281315-w4shn-IMG_1628.jpeg"
       ],
-      "imageAlt": "İnce Uzun Silindir Kürk Kumaşı Hazır Buketlik Boş Köpüklü (ENS-95VO)",
+      "imageAlt": "Büyük Kafalı 50cm HELLO KİTYY %100 PELUŞ (ENS-TWCX)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -28985,7 +28986,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798879496954,
+  "updatedAt": 1798879501157,
   "members": [
     {
       "id": "bayi-1798839373305",
