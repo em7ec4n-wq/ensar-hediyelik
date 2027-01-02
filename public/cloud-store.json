@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798885141915,
+  "updatedAt": 1798885332258,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33799,6 +33799,17 @@
           "stock": 99,
           "quantity": 5,
           "note": "Kırmızı"
+        },
+        {
+          "productId": "custom-1798877777341",
+          "slug": "aynali-yazili-buket-fusya1",
+          "sku": "ENS-MTZF",
+          "name": "Aynalı & Yazılı Buket Fuşya1",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877763054-ckd5q-IMG_1599.jpeg",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 40,
+          "note": "Çoğunlukla kırmızı ve bordo olsun"
         }
       ]
     },
