@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798888309710",
+      "sku": "ENS-9YYL",
+      "slug": "ayicik-ithal-lux-yuzuk-kolye-kutusu",
+      "name": "ayıcık ithal lüx yüzük kolye kutusu",
+      "shortName": "ayıcık ithal lüx yüzük kolye kutusu",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 600,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798888285475-p8b0f-IMG_1641.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798888285475-p8b0f-IMG_1641.jpeg"
+      ],
+      "imageAlt": "ayıcık ithal lüx yüzük kolye kutusu (ENS-9YYL)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798881230124",
       "sku": "ENS-77PR",
       "slug": "isikli-pipetli-agir-urun",
@@ -29269,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798888125432,
+  "updatedAt": 1798888310852,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -29436,16 +29464,6 @@
           "sku": "ENS-ST91",
           "name": "kar küresi büyük boy",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795708958270-wrx8z-D2057F3D-7A82-48E0-8F57-C1519E4AD188.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1795629175993",
-          "slug": "buyuk-boy-kar-kuresi-7",
-          "sku": "ENS-DQVS",
-          "name": "büyük boy kar küresi 7",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795629161900-tytge-c5d06909-7210-4bcc-bd7d-1a3a0dabda59.jpeg",
           "unitPrice": 275,
           "stock": 99,
           "quantity": 2
