@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897265798,
+  "updatedAt": 1798897282584,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37668,6 +37668,16 @@
           "name": "star master",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795682054874-6xghh-IMG_0761.webp",
           "unitPrice": 160,
+          "stock": 99,
+          "quantity": 6
+        },
+        {
+          "productId": "custom-1795681619281",
+          "slug": "isikli-melek",
+          "sku": "ENS-P35Q",
+          "name": "ışıklı melek",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795681566605-7jnjr-IMG_0755.webp",
+          "unitPrice": 60,
           "stock": 99,
           "quantity": 6
         }
