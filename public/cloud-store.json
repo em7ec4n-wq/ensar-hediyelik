@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798890263610,
+  "updatedAt": 1798890281312,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37100,6 +37100,16 @@
           "unitPrice": 650,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1798877362504",
+          "slug": "premium-buket-canta-love-ledli",
+          "sku": "ENS-KPIZ",
+          "name": "PREMİUM BUKET ÇANTA LOVE LEDLİ",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877345003-ghz6x-IMG_1594.jpeg",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
