@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901755020,
+  "updatedAt": 1798901768100,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -31075,7 +31075,7 @@
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878665310-rqpzo-IMG_1617.jpeg",
           "unitPrice": 425,
           "stock": 99,
-          "quantity": 10
+          "quantity": 20
         }
       ]
     },
