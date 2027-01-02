@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878585759",
+      "sku": "ENS-3622",
+      "slug": "premium-cantada-pelus-cicek-buketi-ledli-4",
+      "name": "Premium Çantada Peluş Çiçek Buketi & Ledli 4",
+      "shortName": "Premium Çantada Peluş Çiçek Buketi & Ledli 4",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878572587-p5zml-IMG_1613.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878572587-p5zml-IMG_1613.jpeg"
+      ],
+      "imageAlt": "Premium Çantada Peluş Çiçek Buketi & Ledli 4 (ENS-3622)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878526137",
       "sku": "ENS-4QIO",
       "slug": "7-li-kadife-gullu-buket",
@@ -1412,9 +1440,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878527434-u4gjq.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878587417-sdtqe.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878529645-pt7u0.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878589599-b9hk5.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28537,7 +28565,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878527417,
+  "updatedAt": 1798878587392,
   "members": [
     {
       "id": "bayi-1798839373305",
