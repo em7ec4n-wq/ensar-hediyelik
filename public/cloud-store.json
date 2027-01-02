@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884893674,
+  "updatedAt": 1798884947539,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33890,6 +33890,17 @@
           "stock": 99,
           "quantity": 20,
           "note": "Çoğunlukla kırmızı bikaç adet de pembe olsun"
+        },
+        {
+          "productId": "custom-1798878412945",
+          "slug": "ledli-3-ayicik-tek-gullu-buket89",
+          "sku": "ENS-IBS3",
+          "name": "Ledli 3 Ayıcık Tek Güllü Buket89",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878392420-p8gpi-IMG_1610.jpeg",
+          "unitPrice": 225,
+          "stock": 99,
+          "quantity": 20,
+          "note": "15 kırmızı 5 krem"
         }
       ]
     },
