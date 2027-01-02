@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901855188,
+  "updatedAt": 1798901866512,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -31124,6 +31124,16 @@
           "name": "Tamamı Güllü Kırmızı Buket",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877930911-7k3yg-IMG_1601.jpeg",
           "unitPrice": 580,
+          "stock": 99,
+          "quantity": 10
+        },
+        {
+          "productId": "custom-1798877865118",
+          "slug": "kopuk-ayicikli-ve-gullu-premium-buket4",
+          "sku": "ENS-PONC",
+          "name": "Köpük Ayıcıklı Ve Güllü Premium Buket4",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877852716-n9bd1-931BAD07-CD8F-435C-A312-16ACD09146FC.jpeg",
+          "unitPrice": 400,
           "stock": 99,
           "quantity": 10
         }
