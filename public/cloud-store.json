@@ -450,6 +450,32 @@
   ],
   "products": [
     {
+      "id": "custom-1798877939582",
+      "sku": "ENS-I7F9",
+      "slug": "tamami-gullu-kirmizi-buke7",
+      "name": "Tamamı Güllü Kırmızı Buke7",
+      "shortName": "Tamamı Güllü Kırmızı Buke7",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [],
+      "description": "",
+      "price": 0,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877930911-7k3yg-IMG_1601.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877930911-7k3yg-IMG_1601.jpeg"
+      ],
+      "imageAlt": "Tamamı Güllü Kırmızı Buke7 (ENS-I7F9)",
+      "isConceptImage": false,
+      "isNewArrival": false,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798877896919",
       "sku": "ENS-A8RR",
       "slug": "kopuk-ayicikli-ve-gullu-premium-buket8",
@@ -1106,9 +1132,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877898637-nbxxf.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877940937-8ikwq.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877899618-16xx2.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877942000-qny7b.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28231,7 +28257,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877898619,
+  "updatedAt": 1798877940922,
   "members": [
     {
       "id": "bayi-1798839373305",
