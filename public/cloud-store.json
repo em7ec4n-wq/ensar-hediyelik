@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798877865118",
+      "sku": "ENS-PONC",
+      "slug": "kopuk-ayicikli-ve-gullu-premium-buket4",
+      "name": "Köpük Ayıcıklı Ve Güllü Premium Buket4",
+      "shortName": "Köpük Ayıcıklı Ve Güllü Premium Buket4",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 400,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877852716-n9bd1-931BAD07-CD8F-435C-A312-16ACD09146FC.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877852716-n9bd1-931BAD07-CD8F-435C-A312-16ACD09146FC.jpeg"
+      ],
+      "imageAlt": "Köpük Ayıcıklı Ve Güllü Premium Buket4 (ENS-PONC)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798877826033",
       "sku": "ENS-1R42",
       "slug": "kopuk-ayicikli-ve-gullu-premium-buket1",
@@ -1050,9 +1078,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877827394-6bu7z.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877866502-y5x69.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877829033-3qwse.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877867488-5d0z8.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28175,7 +28203,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798877827376,
+  "updatedAt": 1798877866489,
   "members": [
     {
       "id": "bayi-1798839373305",
