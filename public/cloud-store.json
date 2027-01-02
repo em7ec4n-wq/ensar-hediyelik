@@ -450,24 +450,24 @@
   ],
   "products": [
     {
-      "id": "custom-1798878198332",
-      "sku": "ENS-PEV5",
-      "slug": "tamami-gullu-kirmizi-buket-kurdeleli-pembis",
-      "name": "Tamamı Güllü Kırmızı Buket Kurdeleli pembiş",
-      "shortName": "Tamamı Güllü Kırmızı Buket Kurdeleli pembiş",
+      "id": "custom-1798878298329",
+      "sku": "ENS-RM47",
+      "slug": "papatyali-2-ayicikli-buyuk-boy-buket",
+      "name": "Papatyalı 2 Ayıcıklı Büyük Boy Buket",
+      "shortName": "Papatyalı 2 Ayıcıklı Büyük Boy Buket",
       "categorySlug": "hediyelik-urunler",
       "extraCategorySlugs": [
         "sevgililer-gunu"
       ],
       "description": "",
-      "price": 580,
+      "price": 280,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878182162-tkqn8-IMG_1606.jpeg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878287831-f3dc8-IMG_1608.jpeg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878182162-tkqn8-IMG_1606.jpeg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878287831-f3dc8-IMG_1608.jpeg"
       ],
-      "imageAlt": "Tamamı Güllü Kırmızı Buket Kurdeleli pembiş (ENS-PEV5)",
+      "imageAlt": "Papatyalı 2 Ayıcıklı Büyük Boy Buket (ENS-RM47)",
       "isConceptImage": false,
       "isNewArrival": true,
       "occasions": [
@@ -28313,7 +28313,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878331596,
+  "updatedAt": 1798878334454,
   "members": [
     {
       "id": "bayi-1798839373305",
