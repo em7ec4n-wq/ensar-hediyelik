@@ -28957,8 +28957,18 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880598258,
+  "updatedAt": 1798880598829,
   "members": [
+    {
+      "id": "bayi-1798880598550",
+      "companyName": "Efulim kozmetik",
+      "contactName": "Berat çaybugün",
+      "phone": "5386855508",
+      "email": "",
+      "city": "Diyarbakır",
+      "password": "Efulim123!",
+      "createdAt": "2.01.2027"
+    },
     {
       "id": "bayi-1798880232045",
       "companyName": "busem oyuncak",
@@ -28967,89 +28977,7 @@
       "email": "",
       "city": "kayseri",
       "password": "sura2002",
-      "createdAt": "2.01.2027",
-      "cart": [
-        {
-          "productId": "custom-1798876475608",
-          "slug": "silindir-kutu-full-gullu-incili-sevgililer-gunu-ozel",
-          "sku": "ENS-KQDR",
-          "name": "silindir  Kutu Full Güllü & İncili ( Sevgililer Günü Özel )",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876410425-ciydr-IMG_1578.jpeg",
-          "unitPrice": 550,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1798876543462",
-          "slug": "silindir-kutu-icerisinde-full-gullu-incili-sevgililer-gunu-ozel",
-          "sku": "ENS-QGEN",
-          "name": "Silindir Kutu İçerisinde Full Güllü & İncili ( Sevgililer Günü Özel )",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876509414-jxwqh-IMG_1581.jpeg",
-          "unitPrice": 550,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1798876378069",
-          "slug": "yuvarlak-puf-ayicikli-kutu",
-          "sku": "ENS-3D28",
-          "name": "yuvarlak puf ayıcıklı kutu",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876184190-8qiyv-IMG_1576.jpeg",
-          "unitPrice": 650,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795801103021",
-          "slug": "sevgili-lux-isikli-ahsap",
-          "sku": "ENS-SXTL",
-          "name": "sevgili lüx ışıklı ahşap",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795801092902-rut9z-C4CFD05E-5E72-4F41-8B5F-06A4E3EF8504.png",
-          "unitPrice": 275,
-          "stock": 99,
-          "quantity": 3
-        },
-        {
-          "productId": "custom-1795460326827",
-          "slug": "lux-gullu-istiridye-kolye",
-          "sku": "22",
-          "name": "Lüx güllü istiridye kolye",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460275705-j5azw-5C6E219B-B184-4630-81BD-A74EBFC0DE42.png",
-          "unitPrice": 290,
-          "stock": 99,
-          "quantity": 7
-        },
-        {
-          "productId": "custom-1795795254816",
-          "slug": "dilek-sisesi",
-          "sku": "ENS-OOKR",
-          "name": "dilek şişesi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795795229076-o4fqq-IMG_9823.jpeg",
-          "unitPrice": 20,
-          "stock": 99,
-          "quantity": 1
-        },
-        {
-          "productId": "custom-1798876675866",
-          "slug": "silindir-kutuda-mor-papatya-ve-ayicik",
-          "sku": "ENS-GNV7",
-          "name": "Silindir Kutuda Mor Papatya ve Ayıcık",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876631999-65baw-IMG_1575.jpeg",
-          "unitPrice": 375,
-          "stock": 99,
-          "quantity": 2
-        },
-        {
-          "productId": "custom-1798877116795",
-          "slug": "pembe-ayicikli-ve-gullu-hosgeldin-bebek-hediyesi",
-          "sku": "ENS-B5BT",
-          "name": "Pembe Ayıcıklı Ve Güllü Hoşgeldin Bebek Hediyesi",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877138319-aeol6-IMG_1572.jpeg",
-          "unitPrice": 750,
-          "stock": 99,
-          "quantity": 2
-        }
-      ]
+      "createdAt": "2.01.2027"
     },
     {
       "id": "bayi-1798879791551",
