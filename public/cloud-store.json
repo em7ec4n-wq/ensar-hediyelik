@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884954722,
+  "updatedAt": 1798884955956,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33735,17 +33735,6 @@
       "password": "5422525249v",
       "createdAt": "4.12.2026",
       "cart": [
-        {
-          "productId": "custom-1796401077416",
-          "slug": "telefon-vamtuzu",
-          "sku": "ENS-SXWY",
-          "name": "telefon vamtuzu",
-          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
-          "unitPrice": 12,
-          "stock": 99,
-          "quantity": 100,
-          "note": "Renkler çoğunlukla siyah olsun neon renkler istemiyorum"
-        },
         {
           "productId": "custom-1795464181758",
           "slug": "kalp-el-isitici",
