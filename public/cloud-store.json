@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878298329",
+      "sku": "ENS-RM47",
+      "slug": "papatyali-2-ayicikli-buyuk-boy-buket",
+      "name": "Papatyalı 2 Ayıcıklı Büyük Boy Buket",
+      "shortName": "Papatyalı 2 Ayıcıklı Büyük Boy Buket",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 280,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878287831-f3dc8-IMG_1608.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878287831-f3dc8-IMG_1608.jpeg"
+      ],
+      "imageAlt": "Papatyalı 2 Ayıcıklı Büyük Boy Buket (ENS-RM47)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878254359",
       "sku": "ENS-82JZ",
       "slug": "lateks-gullu-aynali-buyuk-boy-buket",
@@ -1272,9 +1300,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878255656-7sgg8.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878299719-6duoc.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878256814-k3lmp.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878300931-kd7qq.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28397,7 +28425,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878255640,
+  "updatedAt": 1798878299703,
   "members": [
     {
       "id": "bayi-1798839373305",
