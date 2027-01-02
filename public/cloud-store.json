@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798879036436",
+      "sku": "ENS-51RB",
+      "slug": "karisik-cicekli-aranjman-canta-001",
+      "name": "Karışık Çiçekli Aranjman Çanta 001",
+      "shortName": "Karışık Çiçekli Aranjman Çanta 001",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879017939-jaun9-IMG_1620.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879017939-jaun9-IMG_1620.jpeg"
+      ],
+      "imageAlt": "Karışık Çiçekli Aranjman Çanta 001 (ENS-51RB)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878980451",
       "sku": "ENS-T3QU",
       "slug": "karisik-cicekli-aranjman-canta-mor",
@@ -1690,9 +1718,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878963057-c732v.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879037454-jdyll.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878964052-gw2mb.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879038522-jdo3p.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28815,7 +28843,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798879010992,
+  "updatedAt": 1798879037422,
   "members": [
     {
       "id": "bayi-1798839373305",
