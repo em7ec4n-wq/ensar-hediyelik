@@ -450,6 +450,34 @@
   ],
   "products": [
     {
+      "id": "custom-1798878961686",
+      "sku": "ENS-2YTF",
+      "slug": "karisik-cicekli-aranjman-canta-mor89",
+      "name": "Karışık Çiçekli Aranjman Çanta Mor89",
+      "shortName": "Karışık Çiçekli Aranjman Çanta Mor89",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 425,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878944632-92j0d-IMG_1622.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878944632-92j0d-IMG_1622.jpeg"
+      ],
+      "imageAlt": "Karışık Çiçekli Aranjman Çanta Mor89 (ENS-2YTF)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798878928698",
       "sku": "ENS-YBVE",
       "slug": "karisik-cicekli-aranjman-canta-mor-kirmizi",
@@ -1636,9 +1664,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878930444-8qhrv.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878963057-c732v.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878932669-60pws.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878964052-gw2mb.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28761,7 +28789,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798878930432,
+  "updatedAt": 1798878963002,
   "members": [
     {
       "id": "bayi-1798839373305",
