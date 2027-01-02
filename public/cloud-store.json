@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798884971554,
+  "updatedAt": 1798884970563,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33735,6 +33735,16 @@
       "password": "5422525249v",
       "createdAt": "4.12.2026",
       "cart": [
+        {
+          "productId": "custom-1795793294688",
+          "slug": "el-dekorlu-kupa-koli-60-adetli",
+          "sku": "ENS-L5KF",
+          "name": "el dekorlu kupa koli 60 adetli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795793266837-g7e8u-3832d9c8-8f3a-4d16-958a-2a521597d93a.jpeg",
+          "unitPrice": 4500,
+          "stock": 99,
+          "quantity": 1
+        },
         {
           "productId": "custom-1798878526137",
           "slug": "7-li-kadife-gullu-buket",
