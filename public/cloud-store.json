@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798901596725,
+  "updatedAt": 1798901654571,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -30966,6 +30966,16 @@
           "unitPrice": 600,
           "stock": 99,
           "quantity": 5
+        },
+        {
+          "productId": "custom-1798879065968",
+          "slug": "karisik-cicekli-aranjman-canta-007",
+          "sku": "ENS-1LWU",
+          "name": "Karışık Çiçekli Aranjman Çanta 007",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879050722-t6ody-IMG_1619.jpeg",
+          "unitPrice": 425,
+          "stock": 99,
+          "quantity": 10
         }
       ]
     },
