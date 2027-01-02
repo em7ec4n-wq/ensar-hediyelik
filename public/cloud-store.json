@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798896302623,
+  "updatedAt": 1798896360944,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37370,6 +37370,16 @@
           "unitPrice": 180,
           "stock": 99,
           "quantity": 6
+        },
+        {
+          "productId": "custom-1796227204578",
+          "slug": "erkek-set-2",
+          "sku": "ENS-N6HH",
+          "name": "erkek set",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796227194055-5iv7m-5914519A-5F24-4AC8-9DF7-4EF1D34EF218.png",
+          "unitPrice": 450,
+          "stock": 99,
+          "quantity": 4
         }
       ]
     },
