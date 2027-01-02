@@ -25163,6 +25163,206 @@
   ],
   "orders": [
     {
+      "id": "ENS-260439",
+      "createdAt": "2027-01-02T15:54:20.439Z",
+      "customerName": "Emre Taştepe",
+      "customerEmail": "",
+      "customerPhone": "05075512852",
+      "address": "Yenimahalle hamam Sokak no 40 Ä Mars kozmetik Emre Taştepe",
+      "city": "",
+      "paymentMethod": "kapida-odeme",
+      "items": [
+        {
+          "productId": "custom-1798879491799",
+          "sku": "ENS-XMNX",
+          "slug": "puffy-pelus-tavsanli-kumas-icerisinde-kirmizi-guller",
+          "name": "Puffy Peluş Tavşanlı Kumaş İçerisinde Kırmızı Güller",
+          "quantity": 2,
+          "unitPrice": 750
+        },
+        {
+          "productId": "custom-1798878254359",
+          "sku": "ENS-82JZ",
+          "slug": "lateks-gullu-aynali-buyuk-boy-buket",
+          "name": "Lateks Güllü & Aynalı Büyük Boy Buket",
+          "quantity": 6,
+          "unitPrice": 375
+        },
+        {
+          "productId": "custom-1798877116795",
+          "sku": "ENS-B5BT",
+          "slug": "pembe-ayicikli-ve-gullu-hosgeldin-bebek-hediyesi",
+          "name": "Pembe Ayıcıklı Ve Güllü Hoşgeldin Bebek Hediyesi",
+          "quantity": 2,
+          "unitPrice": 750
+        },
+        {
+          "productId": "custom-1798877217950",
+          "sku": "ENS-1Y2C",
+          "slug": "kalp-prizma-kutuda-tamami-gullu-ve-ledli",
+          "name": "Kalp Prizma Kutuda tamamı Güllü ve Ledli",
+          "quantity": 2,
+          "unitPrice": 550
+        },
+        {
+          "productId": "custom-1798876993817",
+          "sku": "ENS-RXTX",
+          "slug": "gullu-ayicikli-ledli-kalpli-prizma-kutu",
+          "name": "Güllü & Ayıcıklı & Ledli Kalpli Prizma Kutu",
+          "quantity": 7,
+          "unitPrice": 500
+        },
+        {
+          "productId": "custom-1798876913080",
+          "sku": "ENS-UOSX",
+          "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm-pembe",
+          "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm pembe",
+          "quantity": 10,
+          "unitPrice": 175
+        },
+        {
+          "productId": "custom-1798876868366",
+          "sku": "ENS-R2J2",
+          "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-1-aynali-ve-gullu-35-25cm",
+          "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, 1 AYNALI VE GÜLLÜ 35*25cm",
+          "quantity": 10,
+          "unitPrice": 175
+        },
+        {
+          "productId": "custom-1798876802058",
+          "sku": "ENS-IA3L",
+          "slug": "cerceve-dunyanin-en-guzel-kizi-yazili-aynali-ve-gullu-35-25cm",
+          "name": "ÇERÇEVE “DÜNYANIN EN GÜZEL KIZI” YAZILI, AYNALI VE GÜLLÜ 35*25cm",
+          "quantity": 10,
+          "unitPrice": 175
+        },
+        {
+          "productId": "custom-1798876378069",
+          "sku": "ENS-3D28",
+          "slug": "yuvarlak-puf-ayicikli-kutu",
+          "name": "yuvarlak puf ayıcıklı kutu",
+          "quantity": 6,
+          "unitPrice": 650
+        },
+        {
+          "productId": "custom-1797432937697",
+          "sku": "ENS-FTN1",
+          "slug": "lux-lale-bahce",
+          "name": "lüx lale bahçe",
+          "quantity": 4,
+          "unitPrice": 290
+        },
+        {
+          "productId": "custom-1796401077416",
+          "sku": "ENS-SXWY",
+          "slug": "telefon-vamtuzu",
+          "name": "telefon vamtuzu",
+          "quantity": 20,
+          "unitPrice": 12
+        },
+        {
+          "productId": "custom-1795683455735",
+          "sku": "ENS-BVGX",
+          "slug": "isikli-lale2",
+          "name": "ışıklı lale2",
+          "quantity": 2,
+          "unitPrice": 330
+        },
+        {
+          "productId": "custom-1795531582307",
+          "sku": "1111",
+          "slug": "kalp-sihirli-ayna",
+          "name": "Kalp sihirli ayna",
+          "quantity": 10,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1795531666079",
+          "sku": "003",
+          "slug": "yuvarlak-sihirli-ayna",
+          "name": "Yuvarlak sihirli ayna",
+          "quantity": 4,
+          "unitPrice": 160
+        },
+        {
+          "productId": "custom-1797282485910",
+          "sku": "ENS-8M7I",
+          "slug": "paket-12-adetlidir",
+          "name": "paket 12 adetlidir",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1797282530720",
+          "sku": "ENS-MS5E",
+          "slug": "mini-kar-kure-paket-karisik-12-adetli",
+          "name": "mini kar küre paket karışık 12 adetli",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1797282750121",
+          "sku": "ENS-U6J9",
+          "slug": "mini-boy-kar-kuresi-paketler-12-adetten-olusmaktadir",
+          "name": "mini boy kar küresi paketler 12 adetten oluşmaktadır",
+          "quantity": 1,
+          "unitPrice": 900
+        },
+        {
+          "productId": "custom-1795679752543",
+          "sku": "ENS-AY5O",
+          "slug": "sulu-kum-saati-8",
+          "name": "sulu kum saati 8",
+          "quantity": 2,
+          "unitPrice": 250
+        },
+        {
+          "productId": "custom-1795547694295",
+          "sku": "ENS-85RR",
+          "slug": "avokado-pelus-55-cm",
+          "name": "avokado peluş 55 cm",
+          "quantity": 4,
+          "unitPrice": 265
+        },
+        {
+          "productId": "custom-1795547433309",
+          "sku": "ENS-JDT6",
+          "slug": "fermuarli-surpriz-pelus-cilek-tabsan-50-cm",
+          "name": "fermuarlı sürpriz peluş çilek tabşan 50 cm",
+          "quantity": 6,
+          "unitPrice": 270
+        },
+        {
+          "productId": "custom-1795428042634",
+          "sku": "ENS-42633",
+          "slug": "penguen-pelus-30-cm-ens-42633",
+          "name": "Penguen peluş 30 cm",
+          "quantity": 2,
+          "unitPrice": 335
+        },
+        {
+          "productId": "custom-1795796090617",
+          "sku": "ENS-1YZC",
+          "slug": "isikli-cerceve",
+          "name": "ışıklı çerçeve",
+          "quantity": 10,
+          "unitPrice": 270
+        },
+        {
+          "productId": "custom-1795796045061",
+          "sku": "ENS-PEOZ",
+          "slug": "ahsap-isikli-cerceve-3",
+          "name": "ahşap ışıklı çerçeve 3",
+          "quantity": 5,
+          "unitPrice": 375
+        }
+      ],
+      "subtotal": 34425,
+      "shippingFee": 0,
+      "total": 34425,
+      "status": "Yeni"
+    },
+    {
       "id": "ENS-519641",
       "createdAt": "2027-01-02T10:25:19.641Z",
       "customerName": "Zümra takı",
@@ -29297,7 +29497,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798905145023,
+  "updatedAt": 1798905260885,
   "members": [
     {
       "id": "bayi-1798898586504",
