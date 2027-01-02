@@ -29173,7 +29173,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798885018689,
+  "updatedAt": 1798885072410,
   "members": [
     {
       "id": "bayi-1798884258948",
@@ -33766,6 +33766,17 @@
           "unitPrice": 375,
           "stock": 99,
           "quantity": 20
+        },
+        {
+          "productId": "custom-1798878254359",
+          "slug": "lateks-gullu-aynali-buyuk-boy-buket",
+          "sku": "ENS-82JZ",
+          "name": "Lateks Güllü & Aynalı Büyük Boy Buket",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798878243459-ptqo4-IMG_1607.jpeg",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 20,
+          "note": "Kırmızı 10 diğer renkler eşit olsun"
         }
       ]
     },
