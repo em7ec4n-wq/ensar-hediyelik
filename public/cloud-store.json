@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798904694008,
+  "updatedAt": 1798904699006,
   "members": [
     {
       "id": "bayi-1798898586504",
@@ -34655,6 +34655,16 @@
           "name": "Pembe Ayıcıklı Ve Güllü Hoşgeldin Bebek Hediyesi",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877138319-aeol6-IMG_1572.jpeg",
           "unitPrice": 750,
+          "stock": 99,
+          "quantity": 2
+        },
+        {
+          "productId": "custom-1798877217950",
+          "slug": "kalp-prizma-kutuda-tamami-gullu-ve-ledli",
+          "sku": "ENS-1Y2C",
+          "name": "Kalp Prizma Kutuda tamamı Güllü ve Ledli",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798877154609-5cd25-IMG_1579.jpeg",
+          "unitPrice": 550,
           "stock": 99,
           "quantity": 2
         }
