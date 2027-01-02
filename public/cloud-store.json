@@ -29173,18 +29173,8 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798883753181,
+  "updatedAt": 1798883872070,
   "members": [
-    {
-      "id": "bayi-1798883752134",
-      "companyName": "Elit Kitap Kırtasiye Oyuncak",
-      "contactName": "Ayyüce Sezer",
-      "phone": "05056507925",
-      "email": "",
-      "city": "Erdemli",
-      "password": "Ayyuce.95",
-      "createdAt": "02.01.2027"
-    },
     {
       "id": "bayi-1798882704169",
       "companyName": "Toptan Bayi",
@@ -33751,7 +33741,7 @@
           "sku": "ENS-SXWY",
           "name": "telefon vamtuzu",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1796401065173-7sza3-IMG_0433.jpeg",
-          "unitPrice": 10,
+          "unitPrice": 12,
           "stock": 99,
           "quantity": 100,
           "note": "Renkler çoğunlukla siyah olsun neon renkler istemiyorum"
@@ -33772,7 +33762,7 @@
           "sku": "001",
           "name": "İstiridye inci kolye",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795460018766-8qxwx-F262BD5C-F6C3-4D1B-9296-FF8BF6FA33D5.png",
-          "unitPrice": 85,
+          "unitPrice": 100,
           "stock": 99,
           "quantity": 10
         },
@@ -33855,7 +33845,7 @@
           "sku": "007",
           "name": "Atlı karınca",
           "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795530813403-de2xa-IMG_9363.jpeg",
-          "unitPrice": 145,
+          "unitPrice": 175,
           "stock": 99,
           "quantity": 6,
           "note": "Pembe"
