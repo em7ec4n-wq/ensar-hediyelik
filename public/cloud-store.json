@@ -29297,7 +29297,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798897482063,
+  "updatedAt": 1798897496966,
   "members": [
     {
       "id": "bayi-1798886570967",
@@ -37730,6 +37730,16 @@
           "unitPrice": 510,
           "stock": 99,
           "quantity": 2
+        },
+        {
+          "productId": "custom-1795624916297",
+          "slug": "buyuk-boy-silikpn-anahtarlik-12",
+          "sku": "ENS-8787",
+          "name": "büyük boy silikon anahtarlık 12",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1795628657886-swf33.jpg",
+          "unitPrice": 510,
+          "stock": 99,
+          "quantity": 1
         }
       ]
     },
