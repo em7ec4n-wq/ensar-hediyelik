@@ -450,6 +450,35 @@
   ],
   "products": [
     {
+      "id": "custom-1798879208054",
+      "sku": "ENS-JJSE",
+      "slug": "25cm-pelus-ayicik",
+      "name": "25Cm Peluş Ayıcık",
+      "shortName": "25Cm Peluş Ayıcık",
+      "categorySlug": "hediyelik-urunler",
+      "extraCategorySlugs": [
+        "peluslar",
+        "sevgililer-gunu"
+      ],
+      "description": "",
+      "price": 195,
+      "stock": 99,
+      "published": true,
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879185611-c6kuq-IMG_1626.jpeg",
+      "gallery": [
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879185611-c6kuq-IMG_1626.jpeg"
+      ],
+      "imageAlt": "25Cm Peluş Ayıcık (ENS-JJSE)",
+      "isConceptImage": false,
+      "isNewArrival": true,
+      "occasions": [
+        "Hediye"
+      ],
+      "giftTypes": [
+        "Hediyelik Ürünler"
+      ]
+    },
+    {
       "id": "custom-1798879162982",
       "sku": "ENS-4Z40",
       "slug": "40cm-buyuk-kafali-pelus-stick",
@@ -1774,9 +1803,9 @@
       "price": 450,
       "stock": 99,
       "published": true,
-      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879164436-9b63t.jpg",
+      "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879209397-tdh2p.jpg",
       "gallery": [
-        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879165553-dhmof.jpg"
+        "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798879210690-6dtxh.jpg"
       ],
       "imageAlt": "3 d kalem (ENS-S9FC)",
       "isConceptImage": false,
@@ -28899,7 +28928,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798879164423,
+  "updatedAt": 1798879209373,
   "members": [
     {
       "id": "bayi-1798839373305",
