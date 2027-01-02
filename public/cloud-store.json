@@ -28957,7 +28957,7 @@
       "status": "Yeni"
     }
   ],
-  "updatedAt": 1798880529561,
+  "updatedAt": 1798880576903,
   "members": [
     {
       "id": "bayi-1798880232045",
@@ -29028,6 +29028,16 @@
           "unitPrice": 20,
           "stock": 99,
           "quantity": 1
+        },
+        {
+          "productId": "custom-1798876675866",
+          "slug": "silindir-kutuda-mor-papatya-ve-ayicik",
+          "sku": "ENS-GNV7",
+          "name": "Silindir Kutuda Mor Papatya ve Ayıcık",
+          "image": "https://raw.githubusercontent.com/em7ec4n-wq/ensar-hediyelik/main/public/uploads/1798876631999-65baw-IMG_1575.jpeg",
+          "unitPrice": 375,
+          "stock": 99,
+          "quantity": 2
         }
       ]
     },
